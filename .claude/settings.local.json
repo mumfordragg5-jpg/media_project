@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"D:/work_file/media_project/output/2026-12-14_cat/\"; tail -c 400 \"C:/Users/wang/AppData/Local/Temp/oneclick2.log\" | tr -d '\\\\033' | tail -2 | cut -c1-140)"
+    ]
+  }
+}
