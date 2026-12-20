@@ -1,0 +1,9 @@
+# Deep pipeline download/frame/score cache
+cache/
+
+# Intermediate render scratch folders inside output/<run>/_work/
+output/*/_work/
+
+# Python bytecode
+__pycache__/
+*.py[cod]

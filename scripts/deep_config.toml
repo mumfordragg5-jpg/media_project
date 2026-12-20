@@ -1,0 +1,60 @@
+# Deep-mode pipeline settings (make_animal.bat → "cat --deep").
+# Everything here can be changed without touching code.
+
+[llm]
+# Script, storyboard, fact check and titles.
+script_model = "gemini-4-neon"
+# Frame relevance scoring (vision). Neon also works; a flash model is faster.
+vision_model = "gemini-4-neon"
+# Ken Burns fallback stills (AI close-up when no stock clip passes).
+image_models = ["gemini-nano-banana-3", "gemini-3.1-flash-image"]
+# Background music generation when assets/bgm/<mood>/ is empty.
+music_model = "lyria-3-clip-preview"
+
+[tts]
+# Pluggable: "edge" (default, free), "mpt" (any MoneyPrinterTurbo voice:
+# azure / elevenlabs / minimax / siliconflow / fish_audio ... as configured in
+# MoneyPrinterTurbo/config.toml). New providers: add a class in deep/tts.py.
+provider = "edge"
+rate = 1.08
+
+[tts.voices]
+en = "en-US-AndrewNeural"
+zh = "zh-CN-YunxiNeural"
+
+[footage]
+# Stock sources tried in order. Pexels needs a key: PEXELS_API_KEY env var or
+# pexels_api_keys in MoneyPrinterTurbo/config.toml.
+sources = ["pixabay", "pexels"]
+min_score = 7            # Gemini relevance score (0-10) a clip must reach
+max_candidates = 5       # clips scored per shot before giving up on stock
+frames_per_clip = 2
+score_workers = 3
+# AI still + Ken Burns when no stock clip reaches min_score.
+kenburns_fallback = true
+
+[audio]
+voice_lufs = -16.0
+bgm_gain_db = -21.0      # relative to voice
+sfx_gain_db = -10.0
+animal_sound_gain_db = -12.0
+final_lufs = -14.0
+
+[captions]
+safe_margin = 0.15       # left/right safe area (fraction of width each side)
+center_y = 0.60          # caption block vertical centre (fraction of height)
+en_max_words = 4
+zh_max_chars = 8
+font_en = "BeVietnamPro-Bold.ttf"
+font_zh = "MicrosoftYaHeiBold.ttc"
+font_size = 92
+emphasis_scale = 1.3
+color = "#FFFFFF"
+emphasis_color = "#FFE14D"
+stroke_color = "#000000"
+stroke_width = 7
+
+[video]
+width = 1080
+height = 1920
+fps = 30

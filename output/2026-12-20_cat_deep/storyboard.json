@@ -1,0 +1,1229 @@
+{
+  "mode": "deep",
+  "animal_en": "cat",
+  "animal_zh": "猫",
+  "angle": "Cats cannot focus clearly on objects right under their nose, so they sweep their whiskers forward to feel food up close.",
+  "topic_key": "cat-blurry-vision-under-nose-whiskers",
+  "evidence": {
+    "type": "observation",
+    "citation": "",
+    "confidence": 9
+  },
+  "fact_check": {
+    "ok": false,
+    "notes": "Corrected cat vision range in line 3 (best at mid-range, not far away), softened absolute phrasing in line 2, and aligned Chinese meaning with English in lines 2, 3, 7, and 8.",
+    "fixed_lines": [
+      2,
+      3,
+      7,
+      8
+    ]
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "durations": {
+    "zh": 41.3,
+    "en": 33.47
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\cat-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\cat-en.mp4"
+  },
+  "titles": {
+    "youtube_title": "Why Your Cat Can't See Treats Right Under Its Nose",
+    "youtube_description": "Cats evolved to track moving prey a few feet away, so anything right near their chin turns blurry. Because their eyes cannot focus up close, they push their whiskers forward to feel what they miss. Try it: quietly place one dry kibble beside your cat's front paws tonight and watch its whiskers fan forward as it sniffs for the snack.",
+    "youtube_tags": [
+      "shorts",
+      "cat facts",
+      "cat behavior",
+      "cat whiskers",
+      "cat vision",
+      "animal facts"
+    ],
+    "douyin_title": "零食就在爪边为啥看不见？猫咪近处根本对不上焦！",
+    "douyin_desc": "冻干掉在爪边，猫咪常低头乱闻甚至一脚踩过去，其实不是它笨！猫天生擅长盯稍远处的移动猎物，离嘴边太近反而对不上焦会变糊，只能把胡须往前探去摸。今晚悄悄放颗猫粮试试，你家猫找了多久才发现？",
+    "kuaishou_desc": "【猫咪凑太近其实根本看不清】把冻干掉在猫前爪旁，它为啥常低头闻地板甚至一脚踩过去？揭秘原因：1.猫天生擅长盯稍远处的移动猎物，近处小零食反而是短板；2.眼睛近处很难对焦，离嘴边太近的东西直接变糊；3.它们会把胡须往前探，靠触觉摸清眼前的东西。今晚悄悄在它前爪旁放一颗猫粮，看它嗅着找零食时胡须是不是往前张开了！你家猫找了多久才发现？",
+    "zh_tags": [
+      "动物冷知识",
+      "猫咪冷知识",
+      "养猫日常",
+      "猫咪行为",
+      "猫胡须"
+    ],
+    "pinned_comment_en": "Try quietly placing one dry kibble beside your cat's front paws tonight! How long did it take your cat to find it?",
+    "pinned_comment_zh": "今晚悄悄在猫咪前爪旁放一颗猫粮试试！你家猫闻了多久才找到？评论区报个时间～"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "Your cat cannot focus right under its nose.",
+      "zh": "猫咪凑太近，其实根本看不清。",
+      "emphasis_en": "cannot focus",
+      "emphasis_zh": "根本看不清",
+      "visual": "Extreme close-up of a curious tabby cat's face, focusing sharply on its pink nose and long white whiskers as it looks straight into the lens.",
+      "must_show": "nose and whiskers",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_65437_hd.mp4",
+        "score": 9,
+        "reason": "Sharp close-up of tuxedo cat looking at lens with pink nose and whiskers clearly visible.",
+        "clip": {
+          "source": "pixabay",
+          "id": "65437",
+          "page_url": "https://pixabay.com/videos/id-65437/",
+          "author": "Kmeel_com",
+          "tags": "cat, tuxedo cat, feline, mammal, pet, domestic cat, close-up, portrait, face, eye, green eye, animal, whisker, muzzle, nose, pink nose, black fur, white fur, black-and-white, gaze, curiosity, dark background",
+          "duration": 8.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2021/02/17/65437-514139131_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/02/17/65437-514139131_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "cat nose close up"
+        },
+        "focus_time": 5.4421031,
+        "subject_x": 0.52,
+        "tried": [
+          {
+            "clip": "pixabay:65437",
+            "score": 9,
+            "reason": "Sharp close-up of tuxedo cat looking at lens with pink nose and whiskers clearly visible."
+          },
+          {
+            "clip": "pixabay:143890",
+            "score": 8,
+            "reason": "Extreme close-up clearly shows cat's nose and white whiskers, though black cat isn't looking straight into lens."
+          },
+          {
+            "clip": "pixabay:70679",
+            "score": 4,
+            "reason": "Generic full-body shot of a sitting cat; not a close-up and whiskers are barely visible."
+          },
+          {
+            "clip": "pixabay:65439",
+            "score": 4,
+            "reason": "Close-up focuses on cat's eyes; nose is cropped off at bottom edge and cheek whiskers are not visible."
+          },
+          {
+            "clip": "pixabay:65441",
+            "score": 4,
+            "reason": "Generic full-body shot of a sitting cat rather than a close-up; whiskers are barely visible."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "Drop a treat by your cat's front paws and watch closely.",
+      "zh": "把冻干掉在它前爪旁边，仔细看它的反应。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot of an owner's hand gently dropping a small dry cat treat onto a wooden floor right beside a sitting cat's front paws.",
+      "must_show": "cat and owner dropping treat near front paws",
+      "framing": "medium",
+      "animal_sound": "meow",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_01_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Exact match: clear medium shot of hand dropping dry treat beside sitting cat's front paws on wooden floor.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:210511",
+            "score": 4,
+            "reason": "Shows a cat sitting on a woman's lap outdoors; missing owner dropping a treat near paws."
+          },
+          {
+            "clip": "pixabay:155780",
+            "score": 4,
+            "reason": "Owner hand-feeds a tube treat directly to cat's mouth; no treat dropped and front paws not visible."
+          },
+          {
+            "clip": "pixabay:129459",
+            "score": 4,
+            "reason": "Shows a black cat lying on the floor, with no owner hand or treat being dropped."
+          },
+          {
+            "clip": "pixabay:133587",
+            "score": 4,
+            "reason": "Shows cats eating from bowls on a rug, not an owner dropping a treat by front paws."
+          },
+          {
+            "clip": "pixabay:217857",
+            "score": 4,
+            "reason": "Generic shot of a sleeping cat; missing owner, hand, and treat being dropped near paws."
+          },
+          {
+            "clip": "pixabay:127621",
+            "score": 4,
+            "reason": "Generic shot of a cat sleeping on a bed; missing owner's hand dropping a treat near paws."
+          },
+          {
+            "clip": "pixabay:210515",
+            "score": 3,
+            "reason": "Shows a cat outdoors being brushed with a grooming glove; no treat is dropped near its paws."
+          },
+          {
+            "clip": "pixabay:65438",
+            "score": 3,
+            "reason": "Generic close-up of a cat on a black background; no paws, owner's hand, floor, or treat visible."
+          },
+          {
+            "clip": "pixabay:51358",
+            "score": 3,
+            "reason": "Shows a black cat inside a Halloween pumpkin with no owner, hand, or treat."
+          },
+          {
+            "clip": "pixabay:39009",
+            "score": 2,
+            "reason": "Blurry close-up of sleeping white cat; missing owner's hand, treat, wooden floor, and sitting cat's front paws."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "Your cat often sniffs the floor and may even step right over it.",
+      "zh": "它常常会低头闻地板，甚至可能一脚踩过去。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot of a cat lowering its head to sniff around the wooden floor, looking slightly confused and stepping right past a tiny kibble.",
+      "must_show": "cat sniffing floor near paws",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_02_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Exact match: clear medium shot of cat lowering head to sniff wooden floor near paws and tiny kibble.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:94319",
+            "score": 4,
+            "reason": "Cat is crouched on a wooden table licking lips and blinking, not sniffing the floor near its paws."
+          },
+          {
+            "clip": "pixabay:98654",
+            "score": 4,
+            "reason": "Cat is lying on wooden floor staring ahead, not sniffing the floor near paws or stepping."
+          },
+          {
+            "clip": "pixabay:206713",
+            "score": 4,
+            "reason": "Cat is lying down being groomed with a glove, not actively sniffing the floor or stepping over kibble."
+          },
+          {
+            "clip": "pixabay:137613",
+            "score": 3,
+            "reason": "Black cat is sniffing a Christmas tree and tinsel instead of sniffing the floor near its paws."
+          },
+          {
+            "clip": "pixabay:131163",
+            "score": 3,
+            "reason": "Cat is lying down grooming and looking up, not sniffing the floor or stepping over kibble."
+          },
+          {
+            "clip": "pixabay:110751",
+            "score": 3,
+            "reason": "Cat is on piano keys preparing to jump off, not sniffing a floor."
+          },
+          {
+            "clip": "pixabay:206721",
+            "score": 3,
+            "reason": "Cat is lying down being brushed with a grooming glove, not sniffing the floor or stepping."
+          },
+          {
+            "clip": "pixabay:39903",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          },
+          {
+            "clip": "pixabay:78066",
+            "score": 0,
+            "reason": "download/frames failed: download failed: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一"
+          },
+          {
+            "clip": "pixabay:129459",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 4,
+      "role": "explanation",
+      "en": "Cats evolved to track moving prey a few feet away, not tiny snacks up close.",
+      "zh": "猫天生擅长盯稍远处的移动猎物，近处的小零食反而是短板。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Wide outdoor shot of a cat crouched low in sunlit grass, eyes locked intensely on something moving far away.",
+      "must_show": "whole cat stalking and looking into distance",
+      "framing": "wide",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_03_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Wide sunlit outdoor shot clearly shows the whole cat crouched low stalking and staring intensely ahead.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:147960",
+            "score": 5,
+            "reason": "Tight shot of cat in grass, not wide framing of whole cat stalking; second frame is blurry."
+          },
+          {
+            "clip": "pixabay:64547",
+            "score": 4,
+            "reason": "Indoor close-up of cat looking out window; missing wide outdoor framing, sunlit grass, and whole cat stalking."
+          },
+          {
+            "clip": "pixabay:94787",
+            "score": 4,
+            "reason": "Cat sits upright partially hidden in grass instead of whole cat crouched low and stalking."
+          },
+          {
+            "clip": "pixabay:133961",
+            "score": 4,
+            "reason": "Cat sits on tree stump behind leaves looking down; not stalking low in grass or looking into distance."
+          },
+          {
+            "clip": "pixabay:142391",
+            "score": 4,
+            "reason": "Indoor close-up of cat looking out window; missing wide outdoor shot of whole cat stalking in grass."
+          },
+          {
+            "clip": "pixabay:165303",
+            "score": 4,
+            "reason": "Cat is standing in grass grooming and looking aside, not crouched low or stalking prey."
+          },
+          {
+            "clip": "pixabay:202831",
+            "score": 4,
+            "reason": "Cat sits upright on a wooden fence rather than crouching low and stalking prey in sunlit grass."
+          },
+          {
+            "clip": "pixabay:241180",
+            "score": 4,
+            "reason": "Cat peeking over dark window ledge; missing wide outdoor sunlit grass and whole-body stalking action."
+          },
+          {
+            "clip": "pixabay:21160",
+            "score": 3,
+            "reason": "Dim outdoor shot of cat standing and walking away; not crouched, stalking, or intensely watching distant prey."
+          },
+          {
+            "clip": "pixabay:168347",
+            "score": 2,
+            "reason": "Indoor close-up of cat looking at a tablet, not wide outdoor shot stalking in grass."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "Their eyes cannot focus up close, so anything near their chin turns blurry.",
+      "zh": "眼睛近处很难对焦，离嘴边太近的东西直接变糊。",
+      "emphasis_en": "turns blurry",
+      "emphasis_zh": "直接变糊",
+      "visual": "Close-up of a cat's large bright green eyes looking forward while the space right beneath its chin falls softly out of focus.",
+      "must_show": "eyes",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_217508_hd.mp4",
+        "score": 9,
+        "reason": "Close-up of cat's green eyes looking forward with soft focus below chin; slight shadow on left eye.",
+        "clip": {
+          "source": "pixabay",
+          "id": "217508",
+          "page_url": "https://pixabay.com/videos/id-217508/",
+          "author": "xBriantcx",
+          "tags": "cat, domestic-cat, feline, pet, mammal, animal, gray, white, green-eyes, whiskers, portrait, close-up, short-haired, alert, gaze, head-turn, dark-background, studio-lighting, cat-face, live-animal, head-motion",
+          "duration": 11.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2024/06/20/217508_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2024/06/20/217508_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "cat face close up"
+        },
+        "focus_time": 3.3233199,
+        "subject_x": 0.53,
+        "tried": [
+          {
+            "clip": "pixabay:217508",
+            "score": 9,
+            "reason": "Close-up of cat's green eyes looking forward with soft focus below chin; slight shadow on left eye."
+          },
+          {
+            "clip": "pixabay:65123",
+            "score": 9,
+            "reason": "Close-up of cat with bright green eyes sharply in focus and softly blurred area beneath chin."
+          },
+          {
+            "clip": "pixabay:3732",
+            "score": 6,
+            "reason": "Close-up shows cat eyes looking forward, but eyes are pale blue and squinted rather than bright green, slightly soft."
+          },
+          {
+            "clip": "pixabay:48578",
+            "score": 4,
+            "reason": "Generic full-body shot of a black cat; eyes are too small and distant for the required close-up."
+          },
+          {
+            "clip": "pixabay:227104",
+            "score": 4,
+            "reason": "Generic full-body shot of a cat with blue eyes, not a close-up of eyes."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "Instead, they push their whiskers forward to feel what their eyes miss.",
+      "zh": "所以它们会把胡须往前探，靠触觉摸清眼前的东西。",
+      "emphasis_en": "whiskers forward",
+      "emphasis_zh": "胡须往前探",
+      "visual": "Side-profile close-up of a cat's long whiskers sweeping forward around its muzzle as it investigates a small object on the floor.",
+      "must_show": "whiskers pushed forward",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_05_1.png",
+        "score": 8,
+        "reason": "AI still + Ken Burns: Sharp close-up profile clearly shows cat's whiskers swept forward, though no investigated floor object is visible.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:65438",
+            "score": 4,
+            "reason": "Generic cat close-up on black background; whiskers are relaxed and barely visible, not pushed forward."
+          },
+          {
+            "clip": "pixabay:182225",
+            "score": 4,
+            "reason": "Cat is sleeping with relaxed whiskers; generic medium shot, not pushing whiskers forward or investigating anything."
+          },
+          {
+            "clip": "pixabay:167029",
+            "score": 4,
+            "reason": "Generic close-up of a cat; whiskers are relaxed and swept back, not pushed forward to investigate anything."
+          },
+          {
+            "clip": "pixabay:191286",
+            "score": 4,
+            "reason": "Generic close-up of cat resting; whiskers are faint and not clearly pushed forward investigating an object."
+          },
+          {
+            "clip": "pixabay:130424",
+            "score": 4,
+            "reason": "Generic front-facing shot of resting cat; whiskers are neutral, not pushed forward or investigating an object."
+          },
+          {
+            "clip": "pixabay:49505",
+            "score": 4,
+            "reason": "Cat eats grass in side profile, but whiskers pushed forward are not clearly visible."
+          },
+          {
+            "clip": "pixabay:65439",
+            "score": 4,
+            "reason": "Front close-up focuses on eyes; muzzle whiskers are cropped out and not shown pushing forward."
+          },
+          {
+            "clip": "pixabay:39009",
+            "score": 2,
+            "reason": "White cat is resting; whiskers are barely visible and not pushed forward, with heavy foreground blur."
+          },
+          {
+            "clip": "pixabay:102434",
+            "score": 0,
+            "reason": "Shows leopards instead of a domestic cat and lacks a close-up of whiskers pushed forward."
+          },
+          {
+            "clip": "pixabay:225320",
+            "score": 0,
+            "reason": "Shows a resting lioness instead of a domestic cat, and whiskers are not pushed forward."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 7,
+      "role": "try_it",
+      "en": "Try this tonight: quietly place one dry kibble beside your cat's front paws.",
+      "zh": "今晚试试，悄悄在它前爪旁边放一颗猫粮。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium over-the-shoulder shot of a person quietly setting a single dry kibble on a cozy living room floor beside their resting cat's paws.",
+      "must_show": "cat and owner placing kibble near paws",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_06_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Person clearly placing one kibble beside resting cat's front paws in cozy living room.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:206711",
+            "score": 3,
+            "reason": "Shows owner brushing cat with a grooming glove instead of placing kibble near its paws."
+          },
+          {
+            "clip": "pixabay:210515",
+            "score": 3,
+            "reason": "Shows person brushing a leashed cat outdoors on grass, not placing kibble indoors."
+          },
+          {
+            "clip": "pixabay:210511",
+            "score": 3,
+            "reason": "Cat sits on owner's lap outdoors; missing kibble placement near paws and indoor floor setting."
+          },
+          {
+            "clip": "pixabay:210527",
+            "score": 3,
+            "reason": "Cat is outdoors in a carrier on grass; lacks indoor setting, paws, and owner placing kibble."
+          },
+          {
+            "clip": "pixabay:15336",
+            "score": 3,
+            "reason": "Shows a cat outdoors on a snowy fence; missing indoor setting and owner placing kibble near paws."
+          },
+          {
+            "clip": "pixabay:187893",
+            "score": 3,
+            "reason": "Outdoor shot of cat on leash behind person's feet; missing indoor setting and owner placing kibble."
+          },
+          {
+            "clip": "pixabay:210529",
+            "score": 3,
+            "reason": "Cat on leash in grass between legs; missing indoor setting and owner placing kibble near paws."
+          },
+          {
+            "clip": "pixabay:210518",
+            "score": 3,
+            "reason": "Outdoor leashed cat petted with a glove; misses indoor setting and placing kibble near paws."
+          },
+          {
+            "clip": "pixabay:210514",
+            "score": 3,
+            "reason": "Cat is outdoors on a leash being groomed with a glove; no living room or kibble placed."
+          },
+          {
+            "clip": "pixabay:200622",
+            "score": 0,
+            "reason": "Dog is the main foreground subject; no owner or kibble shown near the cat."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Watch its whiskers fan forward as it sniffs around for the snack.",
+      "zh": "看它一边嗅着找零食，胡须是不是也往前张开了。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Low-angle close-up of the cat's muzzle as its whiskers fan forward and its nose twitches while sniffing the floor to find the kibble.",
+      "must_show": "nose and whiskers sniffing",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_cat_deep\\_work\\still_07_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Exact low-angle close-up of cat's nose and forward-fanned whiskers sniffing kibble on wooden floor.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:70679",
+            "score": 4,
+            "reason": "Generic medium studio shot of a cat sitting still; not a close-up and not sniffing the floor."
+          },
+          {
+            "clip": "pixabay:65437",
+            "score": 4,
+            "reason": "Close-up of cat staring at camera; shows nose and whiskers, but no sniffing action or floor."
+          },
+          {
+            "clip": "pixabay:143890",
+            "score": 4,
+            "reason": "Close-up shows cat's nose and whiskers, but cat is lying down looking up rather than sniffing the floor."
+          },
+          {
+            "clip": "pixabay:65439",
+            "score": 4,
+            "reason": "Close-up focuses on staring eyes; muzzle and cheek whiskers are cropped out and cat is not sniffing."
+          },
+          {
+            "clip": "pixabay:65441",
+            "score": 4,
+            "reason": "Generic medium shot of sitting cat; not a close-up and does not show sniffing or whiskers fanning."
+          },
+          {
+            "clip": "pixabay:168334",
+            "score": 4,
+            "reason": "Generic medium shot of a crouching cat looking around, not a close-up of sniffing the floor."
+          },
+          {
+            "clip": "pixabay:94319",
+            "score": 4,
+            "reason": "Wide full-body shot on table; not a close-up and does not show nose sniffing or whiskers fanning forward."
+          },
+          {
+            "clip": "pixabay:137613",
+            "score": 2,
+            "reason": "Very dark rear-side view of black cat inspecting Christmas tree; nose and whiskers are hidden, not sniffing floor."
+          },
+          {
+            "clip": "pixabay:142005",
+            "score": 0,
+            "reason": "download/frames failed: download failed: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一"
+          },
+          {
+            "clip": "pixabay:39903",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 9,
+      "role": "question",
+      "en": "How long did it take your cat to find the kibble?",
+      "zh": "你家猫找了多久才发现那颗猫粮？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot of the cat finally chewing the kibble and looking up expectantly at the camera with wide curious eyes.",
+      "must_show": "cat face looking up",
+      "framing": "medium",
+      "animal_sound": "purr",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_131987_hd.mp4",
+        "score": 8,
+        "reason": "Black cat clearly looking up expectantly and licking lips; close-up framing and no visible kibble slightly reduce match.",
+        "clip": {
+          "source": "pixabay",
+          "id": "131987",
+          "page_url": "https://pixabay.com/videos/id-131987/",
+          "author": "Dx21",
+          "tags": "black cat, domestic cat, feline, pet, animal, curious, looking up, gaze, light eye, whisker, fur, collar, close-up, portrait, indoors, home, alert, fluffy, mammal, white background",
+          "duration": 18.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2022/09/20/131987-751915295_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/09/20/131987-751915295_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "cat looking up"
+        },
+        "focus_time": 5.6681625,
+        "subject_x": 0.55,
+        "tried": [
+          {
+            "clip": "pixabay:131987",
+            "score": 8,
+            "reason": "Black cat clearly looking up expectantly and licking lips; close-up framing and no visible kibble slightly reduce match."
+          },
+          {
+            "clip": "pixabay:141630",
+            "score": 6,
+            "reason": "Extreme close-up instead of medium shot; cat licks lips and looks slightly up, lighting is somewhat dark."
+          },
+          {
+            "clip": "pixabay:4915",
+            "score": 5,
+            "reason": "Cat looks up with wide eyes, but footage is blurry, too tight, and shows no kibble chewing."
+          },
+          {
+            "clip": "pixabay:150872",
+            "score": 4,
+            "reason": "Generic close-up of kitten in foliage; not chewing kibble, not looking up, and not medium framing."
+          },
+          {
+            "clip": "pixabay:3732",
+            "score": 4,
+            "reason": "Close-up of grumpy cat staring ahead; not chewing kibble or looking up with wide curious eyes."
+          },
+          {
+            "clip": "pixabay:104467",
+            "score": 4,
+            "reason": "Black-and-white close-up of cat looking straight/down; not chewing kibble or looking up with wide curious eyes."
+          },
+          {
+            "clip": "pixabay:94093",
+            "score": 4,
+            "reason": "Close-up side profile of cat looking out a window; not looking up, chewing, or facing the camera."
+          },
+          {
+            "clip": "pixabay:157363",
+            "score": 4,
+            "reason": "Cat stares calmly straight ahead; not chewing kibble or looking up with wide curious eyes."
+          },
+          {
+            "clip": "pixabay:160708",
+            "score": 3,
+            "reason": "Cat rubs face on a bar and yawns; not chewing kibble or looking up expectantly at camera."
+          },
+          {
+            "clip": "pixabay:118218",
+            "score": 0,
+            "reason": "download/frames failed: download failed: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一"
+          }
+        ],
+        "has_audio": false
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 12.39,
+          "mood": "suspense"
+        },
+        {
+          "start": 12.39,
+          "end": 28.72,
+          "mood": "curious"
+        },
+        {
+          "start": 28.72,
+          "end": 41.3,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 1.72,
+          "kind": "pop"
+        },
+        {
+          "time": 3.52,
+          "kind": "whoosh"
+        },
+        {
+          "time": 12.39,
+          "kind": "riser"
+        },
+        {
+          "time": 21.57,
+          "kind": "pop"
+        },
+        {
+          "time": 24.79,
+          "kind": "pop"
+        },
+        {
+          "time": 28.6,
+          "kind": "whoosh"
+        },
+        {
+          "time": 37.51,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 9.72,
+          "mood": "suspense"
+        },
+        {
+          "start": 9.72,
+          "end": 22.5,
+          "mood": "curious"
+        },
+        {
+          "start": 22.5,
+          "end": 33.47,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 0.56,
+          "kind": "pop"
+        },
+        {
+          "time": 2.75,
+          "kind": "whoosh"
+        },
+        {
+          "time": 9.72,
+          "kind": "riser"
+        },
+        {
+          "time": 17.4,
+          "kind": "pop"
+        },
+        {
+          "time": 19.96,
+          "kind": "pop"
+        },
+        {
+          "time": 22.38,
+          "kind": "whoosh"
+        },
+        {
+          "time": 30.65,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 1.37,
+        "text": "猫咪凑太近",
+        "emphasis": false
+      },
+      {
+        "start": 1.37,
+        "end": 1.72,
+        "text": "其实",
+        "emphasis": false
+      },
+      {
+        "start": 1.72,
+        "end": 2.85,
+        "text": "根本看不清",
+        "emphasis": true
+      },
+      {
+        "start": 3.74,
+        "end": 5.24,
+        "text": "把冻干掉在它前爪",
+        "emphasis": false
+      },
+      {
+        "start": 5.24,
+        "end": 6.04,
+        "text": "旁边",
+        "emphasis": false
+      },
+      {
+        "start": 6.04,
+        "end": 7.33,
+        "text": "仔细看它的反应",
+        "emphasis": false
+      },
+      {
+        "start": 8.1,
+        "end": 9.14,
+        "text": "它常常会低头闻",
+        "emphasis": false
+      },
+      {
+        "start": 9.14,
+        "end": 9.89,
+        "text": "地板",
+        "emphasis": false
+      },
+      {
+        "start": 9.89,
+        "end": 10.96,
+        "text": "甚至可能一脚踩",
+        "emphasis": false
+      },
+      {
+        "start": 10.96,
+        "end": 11.58,
+        "text": "过去",
+        "emphasis": false
+      },
+      {
+        "start": 12.48,
+        "end": 14.06,
+        "text": "猫天生擅长盯稍",
+        "emphasis": false
+      },
+      {
+        "start": 14.06,
+        "end": 15.34,
+        "text": "远处的移动猎物",
+        "emphasis": false
+      },
+      {
+        "start": 15.34,
+        "end": 16.81,
+        "text": "近处的小零食反而",
+        "emphasis": false
+      },
+      {
+        "start": 16.81,
+        "end": 17.6,
+        "text": "是短板",
+        "emphasis": false
+      },
+      {
+        "start": 18.36,
+        "end": 20.08,
+        "text": "眼睛近处很难对焦",
+        "emphasis": false
+      },
+      {
+        "start": 20.08,
+        "end": 21.57,
+        "text": "离嘴边太近的东西",
+        "emphasis": false
+      },
+      {
+        "start": 21.57,
+        "end": 22.83,
+        "text": "直接变糊",
+        "emphasis": true
+      },
+      {
+        "start": 23.59,
+        "end": 24.79,
+        "text": "所以它们会把",
+        "emphasis": false
+      },
+      {
+        "start": 24.79,
+        "end": 26.11,
+        "text": "胡须往前探",
+        "emphasis": true
+      },
+      {
+        "start": 26.11,
+        "end": 27.3,
+        "text": "靠触觉摸清眼前的",
+        "emphasis": false
+      },
+      {
+        "start": 27.3,
+        "end": 27.92,
+        "text": "东西",
+        "emphasis": false
+      },
+      {
+        "start": 28.81,
+        "end": 29.91,
+        "text": "今晚试试",
+        "emphasis": false
+      },
+      {
+        "start": 29.91,
+        "end": 31.38,
+        "text": "悄悄在它前爪旁边",
+        "emphasis": false
+      },
+      {
+        "start": 31.38,
+        "end": 32.47,
+        "text": "放一颗猫粮",
+        "emphasis": false
+      },
+      {
+        "start": 33.22,
+        "end": 34.15,
+        "text": "看它一边嗅着找",
+        "emphasis": false
+      },
+      {
+        "start": 34.15,
+        "end": 34.93,
+        "text": "零食",
+        "emphasis": false
+      },
+      {
+        "start": 34.93,
+        "end": 36.06,
+        "text": "胡须是不是也往前",
+        "emphasis": false
+      },
+      {
+        "start": 36.06,
+        "end": 36.85,
+        "text": "张开了",
+        "emphasis": false
+      },
+      {
+        "start": 37.73,
+        "end": 39.2,
+        "text": "你家猫找了多久才",
+        "emphasis": false
+      },
+      {
+        "start": 39.2,
+        "end": 40.33,
+        "text": "发现那颗猫粮",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 0.56,
+        "text": "Your cat",
+        "emphasis": false
+      },
+      {
+        "start": 0.56,
+        "end": 1.3,
+        "text": "CANNOT FOCUS",
+        "emphasis": true
+      },
+      {
+        "start": 1.3,
+        "end": 2.55,
+        "text": "right under its nose",
+        "emphasis": false
+      },
+      {
+        "start": 2.97,
+        "end": 3.64,
+        "text": "Drop a treat by",
+        "emphasis": false
+      },
+      {
+        "start": 3.64,
+        "end": 4.79,
+        "text": "your cat's front paws",
+        "emphasis": false
+      },
+      {
+        "start": 4.79,
+        "end": 5.85,
+        "text": "and watch closely",
+        "emphasis": false
+      },
+      {
+        "start": 6.14,
+        "end": 7.22,
+        "text": "Your cat often sniffs",
+        "emphasis": false
+      },
+      {
+        "start": 7.22,
+        "end": 8.08,
+        "text": "the floor and may",
+        "emphasis": false
+      },
+      {
+        "start": 8.08,
+        "end": 8.99,
+        "text": "even step right over",
+        "emphasis": false
+      },
+      {
+        "start": 8.99,
+        "end": 9.4,
+        "text": "it",
+        "emphasis": false
+      },
+      {
+        "start": 9.82,
+        "end": 10.82,
+        "text": "Cats evolved to track",
+        "emphasis": false
+      },
+      {
+        "start": 10.82,
+        "end": 11.57,
+        "text": "moving prey a few",
+        "emphasis": false
+      },
+      {
+        "start": 11.57,
+        "end": 12.47,
+        "text": "feet away",
+        "emphasis": false
+      },
+      {
+        "start": 12.47,
+        "end": 13.4,
+        "text": "not tiny snacks up",
+        "emphasis": false
+      },
+      {
+        "start": 13.4,
+        "end": 14.17,
+        "text": "close",
+        "emphasis": false
+      },
+      {
+        "start": 14.45,
+        "end": 15.56,
+        "text": "Their eyes cannot focus",
+        "emphasis": false
+      },
+      {
+        "start": 15.56,
+        "end": 16.32,
+        "text": "up close",
+        "emphasis": false
+      },
+      {
+        "start": 16.32,
+        "end": 17.13,
+        "text": "so anything near their",
+        "emphasis": false
+      },
+      {
+        "start": 17.13,
+        "end": 17.4,
+        "text": "chin",
+        "emphasis": false
+      },
+      {
+        "start": 17.4,
+        "end": 18.39,
+        "text": "TURNS BLURRY",
+        "emphasis": true
+      },
+      {
+        "start": 18.67,
+        "end": 19.48,
+        "text": "Instead",
+        "emphasis": false
+      },
+      {
+        "start": 19.48,
+        "end": 19.96,
+        "text": "they push their",
+        "emphasis": false
+      },
+      {
+        "start": 19.96,
+        "end": 20.72,
+        "text": "WHISKERS FORWARD",
+        "emphasis": true
+      },
+      {
+        "start": 20.72,
+        "end": 21.32,
+        "text": "to feel what their",
+        "emphasis": false
+      },
+      {
+        "start": 21.32,
+        "end": 22.19,
+        "text": "eyes miss",
+        "emphasis": false
+      },
+      {
+        "start": 22.6,
+        "end": 23.61,
+        "text": "Try this tonight",
+        "emphasis": false
+      },
+      {
+        "start": 23.61,
+        "end": 24.73,
+        "text": "quietly place one dry",
+        "emphasis": false
+      },
+      {
+        "start": 24.73,
+        "end": 25.79,
+        "text": "kibble beside your cat's",
+        "emphasis": false
+      },
+      {
+        "start": 25.79,
+        "end": 26.81,
+        "text": "front paws",
+        "emphasis": false
+      },
+      {
+        "start": 27.08,
+        "end": 28.18,
+        "text": "Watch its whiskers fan",
+        "emphasis": false
+      },
+      {
+        "start": 28.18,
+        "end": 29.21,
+        "text": "forward as it sniffs",
+        "emphasis": false
+      },
+      {
+        "start": 29.21,
+        "end": 30.45,
+        "text": "around for the snack",
+        "emphasis": false
+      },
+      {
+        "start": 30.87,
+        "end": 31.46,
+        "text": "How long did it",
+        "emphasis": false
+      },
+      {
+        "start": 31.46,
+        "end": 32.05,
+        "text": "take your cat to",
+        "emphasis": false
+      },
+      {
+        "start": 32.05,
+        "end": 32.99,
+        "text": "find the kibble",
+        "emphasis": false
+      }
+    ]
+  }
+}

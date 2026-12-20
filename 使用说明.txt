@@ -1,34 +1,30 @@
-动物冷知识短视频 · 一键生成说明
+动物冷知识短视频 · 一键生成说明（普通模式 + 深度模式）
 
 【怎么用】
-1. 双击 D:\work_file\media_project\make_animal.bat
-2. 输入英文动物名，比如 cat、dog、penguin、dolphin、lion，回车
-3. 等 10～20 分钟（会同时生成中文版和英文版；网络慢时会更久）
-4. 完成后，视频和标题在 D:\work_file\media_project\output\<日期>_<动物>\ 里：
-   - <动物>-zh.mp4   中文版，配好字幕，发抖音、快手
-   - <动物>-en.mp4   英文版，发 YouTube Shorts
-   - <动物>-titles.txt  建议标题和话题标签
-   窗口会回到输入状态，可以接着生成下一个动物，不输直接回车就退出。
+1. 双击 D:\work_file\media_project\make_animal.bat（或在终端直接带参数调用）
+2. 输入动物名和模式，回车：
+   - cat                                -> 中文普通模式（5个冷知识）+ 英文深度模式（单点讲透）
+   - cat --deep                         -> 中英文均走深度模式（单点讲透，共享分镜和验收素材）
+   - cat --deep --topic "why cats purr" -> 深度模式指定具体角度
+   - cat --classic                      -> 中英文均走原版普通模式（5个冷知识）
+   - cat --deep --lang en               -> 只生成英文深度版
+3. 完成后，文件在 D:\work_file\media_project\output\<日期>_<动物>[_deep]\ 里：
+   - <动物>-en.mp4       英文版（YouTube Shorts）
+   - <动物>-zh.mp4       中文版（抖音/快手）
+   - <动物>-titles.txt   根据最终文案生成的标题、简介、标签和置顶评论
+   - storyboard.json     深度模式完整分镜、素材视觉评分、音效与配乐记录
 
-【为什么输入英文】
-窗口是 Windows 命令提示符，直接输入中文容易乱码。英文名会自动翻译成中文，
-中文版的选题、配音、字幕仍是中文。
+【深度模式做了什么】
+1. 固定 5 段结构（35~45秒）：反常识钩子 -> 实验/观察 -> 原理解释 -> 观众小测试 -> 互动提问
+2. 防重与防幻觉：记录 output\_topic_history.json 避免重复选题；内置二次事实核查，不编造不存在的论文或大学
+3. 多源素材 + 视觉验收：Pixabay + Pexels 搜索，FFmpeg 抽帧交 Gemini 按分镜打分（0-10，<7 过滤）；特写实在搜不到时自动触发“AI 特写静图 + FFmpeg Ken Burns 推拉”兜底
+4. 本地音效与分段 BGM：
+   - assets\sfx\{whoosh,pop,riser}\  自动踩点转场/关键词弹出/悬疑推进并音量归一化
+   - assets\bgm\{suspense,curious,playful}\  按段落情绪切换配乐，人声自动闪避，成品 -14 LUFS 归一化
+   - assets\animal_sounds\<animal>\<sound>\  动物原声宁缺毋滥，可放合法素材
+5. 字幕排版：左右留 15% 安全区，英文每屏 2~4 词，关键词自动变色放大弹跳
+6. 可插拔 TTS：默认 Edge TTS（en-US-AndrewNeural / zh-CN-YunxiNeural），可在 scripts\deep_config.toml 切换 [tts] provider
 
-【发布前注意】
-- 国内平台（抖音、快手）上传时勾选「AI 生成」标识
-- 标题里的说法和冷知识事实，发布前自己扫一眼
-- 同一个选题发多个平台没问题，但别一天连发好几条相似内容，容易被判定为低质
-
-【想改设置】
-打开 D:\work_file\media_project\scripts\make_animal_video.py：
-- 文案长度、钩子写法：ZH_PROMPT / EN_PROMPT
-- 配音（云希/Andrew）、语速、字幕颜色和大小：BASE 和 zh_params / en_params
-- 只生成中文或只生成英文：把 main() 里循环中不需要的那一项删掉
-
-【常见问题】
-- 提示某语言生成失败：多半是网络断了，再跑一次即可（会自动重试 3 次）
-- 素材搜索设置改过之后：删掉 MoneyPrinterTurbo\storage\cache_material_search 里的
-  所有文件，否则会用 24 小时前的旧搜索结果
-- Gemini 报 quota / 429：API 余额或频率限制，去 Google AI Studio 看一下
-- 模型设置：MoneyPrinterTurbo\config.toml 里的 llm_provider = "gemini"，
-  gemini_model_name（现在是 gemini-4-neon）
+【补充 Pexels 素材源】
+在 MoneyPrinterTurbo\config.toml 的 pexels_api_keys 里填入免费 Pexels API Key，
+或设置环境变量 PEXELS_API_KEY，深度模式就会自动启用 Pixabay + Pexels 双源检索。
