@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "video",
+    "candidate_index": 106,
+    "score": 10,
+    "focus_time": 6.5,
+    "subject_x": 0.5,
+    "reason": "Pixabay #39117 (14s) clean centered close-up of thick golden honey pouring smoothly into a glass jar."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 9,
+    "focus_time": 15.0,
+    "subject_x": 0.5,
+    "reason": "Pixabay #130813 (38s, native vertical 720x1280) crisp close-up of honeybee foraging nectar on pink dahlia flower."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 12.0,
+    "subject_x": 0.5,
+    "reason": "Pixabay #90293 (24s, 2560x1440) busy worker honeybees flying in and walking into a sunlit wooden beehive entrance."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 10,
+    "focus_time": 7.0,
+    "subject_x": 0.45,
+    "reason": "Pixabay #273478 (14s) razor-sharp macro of two honeybees working mouth-to-mouth over glistening golden honeycomb."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 9,
+    "focus_time": 5.0,
+    "subject_x": 0.44,
+    "reason": "Pixabay #273485 (10s) macro close-up of honeybee with luminous translucent wings poised over golden honeycomb hexagons."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 1,
+    "score": 9,
+    "focus_time": 20.0,
+    "subject_x": 0.38,
+    "reason": "Pixabay #178826 (35s) solitary golden honeybee on soft pink anemone flower in warm sunlight."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 105,
+    "score": 9,
+    "focus_time": 9.4,
+    "subject_x": 0.55,
+    "reason": "Pixabay #39125 (13s) close-up of hand scooping fresh golden honey directly off natural beeswax honeycomb."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 13.0,
+    "subject_x": 0.52,
+    "reason": "Pixabay #169772 (26s, 2560x1440) sunlit meadow of glowing yellow wildflowers with honeybees buzzing between blossoms."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 3,
+    "score": 10,
+    "focus_time": 7.0,
+    "subject_x": 0.48,
+    "reason": "Pixabay #267036 (14s) amber macro close-up of a golden honeybee beside a shimmering pool of pure liquid honey and comb."
+  }
+]

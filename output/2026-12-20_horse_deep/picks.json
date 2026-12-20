@@ -1,0 +1,72 @@
+[
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 7.0,
+    "subject_x": 0.58,
+    "reason": "Pixabay #173154 (14s, 2560x1440) calm wild horse standing completely still on straight locked legs in sunlit pasture."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 8,
+    "focus_time": 8.0,
+    "subject_x": 0.42,
+    "reason": "Pixabay #237725 (17s, 2560x1440) white pony standing quietly dozing upright inside a sunlit wooden stable."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/sleeping_chestnut_horse_1797781960208.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 portrait of peaceful chestnut horse with eyes softly closed in warm barn light."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 101,
+    "score": 8,
+    "focus_time": 9.0,
+    "subject_x": 0.48,
+    "reason": "Pixabay #210915 (18s) pinto horse standing rock-still side-view clearly showing straight locked front and hind legs."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 1,
+    "score": 10,
+    "focus_time": 6.5,
+    "subject_x": 0.5,
+    "reason": "Pixabay #206140 (13s, native vertical 1440x2560) chestnut herd galloping swiftly across open sunlit grassland."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 101,
+    "score": 10,
+    "focus_time": 20.0,
+    "subject_x": 0.48,
+    "reason": "Pixabay #62016 (50s, 2560x1440) real chestnut Icelandic horse lying completely flat on its side asleep on green pasture."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 1,
+    "score": 9,
+    "focus_time": 13.4,
+    "subject_x": 0.52,
+    "reason": "Pixabay #86428 (19s, 2560x1440) rear view of a calm horse in a paddock clearly framing its two hind legs and hooves."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 105,
+    "score": 9,
+    "focus_time": 6.1,
+    "subject_x": 0.36,
+    "reason": "Pixabay #41156 (20s) black horse standing in bright pasture clearly showing one hind hoof cocked lightly on its toe tip while the other legs stay locked."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 3.5,
+    "subject_x": 0.5,
+    "reason": "Pixabay #143040 (9s, native vertical 720x1280) playful bay horse peeking out of a stable stall looking straight into the camera."
+  }
+]

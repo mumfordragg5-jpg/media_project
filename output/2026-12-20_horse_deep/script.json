@@ -1,0 +1,180 @@
+{
+  "animal_en": "horse",
+  "animal_zh": "马",
+  "angle": "Horses can doze standing up by locking their leg joints via the stay apparatus, yet they still must lie down briefly to enter deep REM sleep.",
+  "topic_key": "horse-sleep-standing-stay-apparatus-rem",
+  "evidence": {
+    "type": "observation",
+    "citation": "Equine anatomy and sleep physiology consensus (stay apparatus tendon-ligament locking system; recumbency required for REM sleep muscle atonia).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: accurate equine stay apparatus mechanism and REM sleep requirement; no fabricated studies or percentages; safe paddock observation tip; EN/ZH aligned."
+  },
+  "lines": [
+    {
+      "role": "hook",
+      "en": "Horses lock their legs to sleep standing up.",
+      "zh": "马能把腿关节锁住，直接站着睡觉。",
+      "emphasis_en": "lock their legs",
+      "emphasis_zh": "腿关节锁住",
+      "visual": "Calm horse standing still in a sunlit pasture with lowered head and half-closed eyes",
+      "must_show": "horse standing calmly dozing",
+      "framing": "medium",
+      "queries": [
+        "horse standing pasture",
+        "horse sleeping standing",
+        "calm brown horse field",
+        "horse resting"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 photograph of a calm chestnut horse standing upright in a quiet golden-hour meadow with head slightly lowered and eyes gently half-closed in peaceful rest, natural light, centered subject, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "Walk past a quiet stable or pasture and you will see horses dozing upright.",
+      "zh": "路过安静的马厩或草场，你常能看到马站着打盹。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Wide shot of horses standing peacefully in a green paddock or barn",
+      "must_show": "horses standing quietly in field or stable",
+      "framing": "wide",
+      "queries": [
+        "horses in pasture",
+        "horse stable quiet",
+        "horse field morning",
+        "horses standing grass"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 peaceful morning shot of two horses standing quietly in a misty green paddock beside a wooden fence, relaxed lowered heads, warm natural light, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "Their heads droop, their eyes close—yet they never wobble or collapse.",
+      "zh": "它们脑袋低垂、闭着眼睛，却完全不会晃倒。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a horse's calm resting face with eyes softly closed",
+      "must_show": "horse face resting with closed eyes",
+      "framing": "close-up",
+      "queries": [
+        "horse face close up",
+        "horse eyes close up",
+        "horse sleeping face",
+        "brown horse portrait"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up portrait of a gentle bay horse with its eyes peacefully closed and ears relaxed to the side in soft warm barn light, crisp coat detail, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Built into their legs is a tendon-and-ligament system called the stay apparatus.",
+      "zh": "马腿里藏着一套叫静力装置的肌腱和韧带结构。",
+      "emphasis_en": "stay apparatus",
+      "emphasis_zh": "静力装置",
+      "visual": "Close-up of a horse's sturdy straight legs and hooves standing firm on pasture ground",
+      "must_show": "horse legs and hooves standing",
+      "framing": "close-up",
+      "queries": [
+        "horse legs hooves",
+        "horse hooves close up",
+        "horse standing legs",
+        "horse feet grass"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 low-angle close-up photograph of a strong brown horse's straight front and hind legs and hooves standing steadily on sunlit pasture grass, sharp anatomical detail of tendons and knees, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "It clicks their knee joints upright so they can nap while staying ready to bolt.",
+      "zh": "它能把膝关节稳稳卡住，让马几乎不费力就能随时起跑逃生。",
+      "emphasis_en": "ready to bolt",
+      "emphasis_zh": "随时起跑",
+      "visual": "Dynamic shot of a horse galloping swiftly across an open field",
+      "must_show": "horse running fast",
+      "framing": "wide",
+      "queries": [
+        "horse running field",
+        "horse galloping",
+        "wild horse running",
+        "brown horse running"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 action shot of a chestnut horse breaking into a swift gallop across an open sunlit meadow with hooves kicking up grass, sharp crisp motion, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Still, they must lie down briefly to enter deep sleep—because dreaming relaxes every muscle.",
+      "zh": "不过真要进入深度睡眠还是得躺下，因为做梦时全身肌肉会彻底放松。",
+      "emphasis_en": "must lie down",
+      "emphasis_zh": "还是得躺下",
+      "visual": "Calm horse lying down resting peacefully on straw or green grass",
+      "must_show": "horse lying down resting",
+      "framing": "medium",
+      "queries": [
+        "horse lying down",
+        "horse sleeping grass",
+        "horse resting ground",
+        "horse on grass"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 photograph of a bay horse lying peacefully on its side on soft green pasture grass in warm afternoon sun, deeply asleep and relaxed, centered framing, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Next time you spot a resting horse, look down at its back hooves.",
+      "zh": "下次看到一匹安静站着的马，低头看看它的两条后腿。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium side shot of a horse standing relaxed with one hind hoof cocked resting on its toe",
+      "must_show": "horse standing with one hind hoof cocked on toe",
+      "framing": "medium",
+      "queries": [
+        "horse standing side view",
+        "horse paddock",
+        "horse grazing field",
+        "brown horse standing"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 side-view candid photograph of a brown horse dozing peacefully in a sunny paddock with one hind hoof clearly cocked and resting lightly on its toe while the other three legs stand straight and locked, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "You will often see one hind hoof cocked gently on its toe while the other legs stay locked.",
+      "zh": "你常会发现它一只后蹄轻轻踮着地，其余三条腿纹丝不动地撑着全身。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a horse's hind legs with one hoof resting lightly on its tip",
+      "must_show": "horse hind hoof resting on toe",
+      "framing": "close-up",
+      "queries": [
+        "horse hoof close up",
+        "horse legs close up",
+        "horse standing grass",
+        "horse farm"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of a horse's hind legs on packed dirt and grass, clearly showing one hind hoof cocked gently on its toe tip in classic resting posture while the opposite leg stands firm, natural daylight, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "question",
+      "en": "If you could nap standing up without falling, where would you use it?",
+      "zh": "如果你也能锁住腿站着睡不倒，你最想在哪个场合补觉？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Warm front portrait of a friendly horse looking curiously into the camera",
+      "must_show": "horse looking straight at camera",
+      "framing": "close-up",
+      "queries": [
+        "horse looking at camera",
+        "friendly horse portrait",
+        "white horse face",
+        "horse portrait close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up portrait of a friendly brown horse with a white blaze looking straight into the camera with soft curious eyes and perked ears in golden sunlight, shallow depth of field, no text",
+      "animal_sound": "none"
+    }
+  ],
+  "_animal": "horse"
+}

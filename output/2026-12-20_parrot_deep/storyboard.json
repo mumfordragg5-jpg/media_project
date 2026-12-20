@@ -1,0 +1,907 @@
+{
+  "mode": "deep_antigravity",
+  "gemini_api_calls": 0,
+  "animal_en": "parrot",
+  "animal_zh": "鹦鹉",
+  "angle": "Parrots can mimic clear human speech without vocal cords or lips, using a chest organ called the syrinx and an unusually thick, agile tongue.",
+  "topic_key": "parrot-talks-without-vocal-cords-syrinx-tongue",
+  "evidence": {
+    "type": "observation",
+    "citation": "Avian bioacoustics consensus (parrots lack vocal cords and lips; sound originates in the syrinx and is articulated by a thick muscular tongue).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: accurate avian anatomy (syrinx at tracheal bifurcation + muscular tongue shaping formants; no vocal cords or lips); no fabricated studies or numbers; safe viewing tip; EN/ZH aligned."
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "durations": {
+    "zh": 45.07,
+    "en": 36.62
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\parrot-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\parrot-en.mp4"
+  },
+  "qa_sheets": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\_work\\qa_zh.jpg",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\_work\\qa_en.jpg"
+  },
+  "titles": {
+    "youtube_title": "How Parrots Talk Clearly Without Vocal Cords",
+    "youtube_description": "Parrots can mimic words, laughs, and phone rings—even though they have no lips and no human-style vocal cords. Sound starts deep in their chest inside an organ called the syrinx, and a thick, muscular tongue shapes the vowels. Try it: next time you hear a parrot talk, watch its subtle throat movement and quick tongue flicks inside its beak.",
+    "youtube_tags": [
+      "shorts",
+      "parrotfacts",
+      "talkingparrot",
+      "birdfacts",
+      "animalfacts",
+      "parrots"
+    ],
+    "douyin_title": "鹦鹉居然没有声带！它到底是怎么清晰学人说话的？",
+    "douyin_desc": "鹦鹉既没有嘴唇，喉咙里也没有声带，却能学说话、笑声甚至手机铃声！秘密藏在胸腔深处的鸣管，加上一条又厚又灵活的肌肉舌头。下次听鹦鹉学舌，记得盯紧它的喉咙和舌头！你听过鹦鹉学过最搞笑的话是什么？",
+    "kuaishou_desc": "【鹦鹉没有声带也能清晰学说话？】凑近看学舌的鹦鹉会发现怪事：它能学人声、笑声甚至手机铃声，嘴巴却不像人那样动嘴唇！揭秘原因：1.鹦鹉既没嘴唇也没有人类那样的声带；2.声音其实发自胸腔深处的鸣管；3.再靠又厚又灵活的肌肉舌头精准调出元音和清脆音节。下次听鹦鹉说话别光听声，盯紧它的喉咙起伏和喙里的舌头！你听过鹦鹉学过最搞笑的一句话是什么？",
+    "zh_tags": [
+      "动物冷知识",
+      "鹦鹉",
+      "鸟类科普",
+      "萌宠日常",
+      "涨知识"
+    ],
+    "pinned_comment_en": "What is the funniest word or sound you have ever heard a parrot mimic?",
+    "pinned_comment_zh": "你听过鹦鹉学过最搞笑、最像真人的一句话是什么？评论区分享一下！"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "Parrots talk clearly without a single vocal cord.",
+      "zh": "鹦鹉能清晰学人说话，其实根本没有声带。",
+      "emphasis_en": "vocal cord",
+      "emphasis_zh": "根本没有声带",
+      "visual": "Close-up of a colorful macaw or African grey parrot opening its curved beak as if speaking",
+      "must_show": "parrot face and beak open",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\_work\\still_00.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 close-up of African grey parrot perched indoors with curved dark beak slightly open as if speaking.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "Watch a talking parrot up close and you will notice something strange.",
+      "zh": "凑近看一只正在学舌的鹦鹉，你会发现件怪事。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium close-up of a vibrant green or blue-and-gold parrot perched looking alertly",
+      "must_show": "parrot head and upper body",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_46026_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #46026 (15s) scarlet macaw turning head alertly toward camera in lush tropical setting.",
+        "clip": {
+          "source": "pixabay",
+          "id": "46026",
+          "page_url": "https://pixabay.com/videos/id-46026/",
+          "author": "robert_arangol",
+          "tags": "scarlet macaw, parrot, bird, animal, wildlife, tropical, rainforest, red feather, blue feather, green feather, beak, close-up, portrait, head-turn, gaze, foliage, jungle, exotic, avian, eye, red, colorful",
+          "duration": 15.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2020/07/30/46026-447087782_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2020/07/30/46026-447087782_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "macaw parrot"
+        },
+        "focus_time": 7.5,
+        "subject_x": 0.48,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "It copies words, laughs, and even phone rings—yet its beak barely moves like lips.",
+      "zh": "它能模仿说话、笑声甚至手机铃声，可嘴巴几乎不像人那样动嘴唇。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a parrot squawking or calling with throat feathers subtly puffing",
+      "must_show": "parrot beak and throat",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_171242_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #171242 (13s) blue-and-yellow macaw calling/vocalizing with parted beak.",
+        "clip": {
+          "source": "pixabay",
+          "id": "171242",
+          "page_url": "https://pixabay.com/videos/id-171242/",
+          "author": "Eaktas06",
+          "tags": "parrot, macaw, blue-and-yellow macaw, bird, exotic bird, bird portrait, close-up, beak, plumage, blue plumage, yellow plumage, orange, green foliage, tropical greenery, tropical, wildlife, nature, perched, colorful, Ara ararauna, head turn",
+          "duration": 13.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2023/07/12/171242-846731159_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2023/07/12/171242-846731159_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "parrot head close up"
+        },
+        "focus_time": 4.1,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 4,
+      "role": "explanation",
+      "en": "Parrots have no lips and no human-style vocal cords in their throat.",
+      "zh": "鹦鹉既没有嘴唇，喉咙里也没有人类那样的声带。",
+      "emphasis_en": "no lips",
+      "emphasis_zh": "没有嘴唇",
+      "visual": "Sharp side profile close-up of a parrot's curved beak and smooth feathered neck",
+      "must_show": "parrot beak profile",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_44015_hd.mp4",
+        "score": 10,
+        "reason": "Pixabay #44015 (20s, 2560x1440) razor-sharp side profile close-up of macaw beak and smooth feathered neck.",
+        "clip": {
+          "source": "pixabay",
+          "id": "44015",
+          "page_url": "https://pixabay.com/videos/id-44015/",
+          "author": "RoyBuri",
+          "tags": "parrot, macaw, blue-and-yellow macaw, bird, tropical bird, close-up, portrait, feather, plumage, beak, eye, colorful, blue, yellow, green, wildlife, exotic, nature, bokeh, profile",
+          "duration": 20.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2020/07/06/44015-437624485_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2020/07/06/44015-437624485_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "colorful parrot close up"
+        },
+        "focus_time": 6.0,
+        "subject_x": 0.42,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "Instead, sound starts deep in their chest inside an organ called the syrinx.",
+      "zh": "它们的声音来自胸腔深处一个叫鸣管的器官。",
+      "emphasis_en": "the syrinx",
+      "emphasis_zh": "鸣管",
+      "visual": "Medium shot of a bright parrot perched upright showing its chest and neck clearly",
+      "must_show": "parrot chest and upright posture",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_251278_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #251278 (9s, native vertical 1440x2730) vibrant blue-and-yellow macaw perched upright showing broad chest and neck.",
+        "clip": {
+          "source": "pixabay",
+          "id": "251278",
+          "page_url": "https://pixabay.com/videos/id-251278/",
+          "author": "VamsiAnisetti",
+          "tags": "blue-and-yellow macaw, parrot, bird, blue-and-yellow, blue, yellow, feather, plumage, beak, branch, perch, wildlife, tropical, exotic, colorful, long-tail, head-turn, nature, animal, tree, portrait",
+          "duration": 9.0,
+          "width": 1440,
+          "height": 2730,
+          "preview_url": "https://cdn.pixabay.com/video/2025/01/07/251278_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2025/01/07/251278_large.mp4",
+          "hd_width": 2160,
+          "hd_height": 4096,
+          "query": "macaw perched branch"
+        },
+        "focus_time": 4.5,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "Then they shape vowels and sharp sounds using a thick, muscular tongue.",
+      "zh": "再靠一条又厚又灵活的肌肉舌头，精准调出元音和清脆音节。",
+      "emphasis_en": "muscular tongue",
+      "emphasis_zh": "灵活的肌肉舌头",
+      "visual": "Macro close-up of a parrot's open beak clearly showing its thick rounded tongue inside",
+      "must_show": "parrot open beak and thick tongue",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep\\_work\\still_05.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 macro close-up of green Amazon parrot with open beak clearly displaying its thick rounded muscular tongue.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 7,
+      "role": "try_it",
+      "en": "Next time you hear a parrot talk in person or in a video, watch closely.",
+      "zh": "下次现场或在视频里听到鹦鹉学舌时，别光听声音。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a curious pet parrot perched on a stand looking toward a person",
+      "must_show": "pet parrot indoors looking alert",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_143247_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #143247 (8s, native vertical 720x1280) adorable pet cockatiel indoors in warm light looking alert.",
+        "clip": {
+          "source": "pixabay",
+          "id": "143247",
+          "page_url": "https://pixabay.com/videos/id-143247/",
+          "author": "DesignScape",
+          "tags": "cockatiel, parrot, bird, pet, white, yellow, orange cheek, crest, feather, beak, eye, close-up, pet bird, orange, fleece blanket, indoor, window, sunlight, animal portrait, looking at camera, cute",
+          "duration": 8.0,
+          "width": 720,
+          "height": 1280,
+          "preview_url": "https://cdn.pixabay.com/video/2022/12/16/143247-781991249_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/12/16/143247-781991249_large.mp4",
+          "hd_width": 1080,
+          "hd_height": 1920,
+          "query": "cockatiel parrot"
+        },
+        "focus_time": 4.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Look past the beak at the subtle throat movement and quick tongue flicks inside.",
+      "zh": "试着盯紧它喉咙微微的起伏，以及喙里面快速轻动的舌头。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Extreme close-up of a parrot's lower beak and throat feathers in bright light",
+      "must_show": "parrot beak and neck close-up",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_44016_hd.mp4",
+        "score": 8,
+        "reason": "Pixabay #44016 (13s, 2560x1440) crisp close-up of macaw lower beak and throat moving up close.",
+        "clip": {
+          "source": "pixabay",
+          "id": "44016",
+          "page_url": "https://pixabay.com/videos/id-44016/",
+          "author": "RoyBuri",
+          "tags": "blue-and-yellow macaw, macaw, parrot, bird, feeding, eating, seed, beak, feather, plumage, blue, yellow, orange, green, close-up, tropical, exotic, wildlife, animal, food, terracotta-dish, eye",
+          "duration": 13.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2020/07/06/44016-437624489_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2020/07/06/44016-437624489_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "amazon parrot close up"
+        },
+        "focus_time": 9.4,
+        "subject_x": 0.52,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 9,
+      "role": "question",
+      "en": "What is the funniest phrase you have ever heard a parrot copy?",
+      "zh": "你听过鹦鹉学过最搞笑的一句话是什么？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Expressive front-facing portrait of a cute colorful parrot tilting its head at the camera",
+      "must_show": "parrot looking at camera with head tilt",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_20774_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #20774 (18s, 2560x1440) expressive green Amazon parrot facing camera with slight head tilt.",
+        "clip": {
+          "source": "pixabay",
+          "id": "20774",
+          "page_url": "https://pixabay.com/videos/id-20774/",
+          "author": "TRAPHITHO",
+          "tags": "parrot, bird, amazon-parrot, wildlife, beak, green-plumage, yellow-crown, blue-forehead, yellow-cheek, perch, tree, branch, tropical-foliage, close-up, portrait, looking-at-camera, resting, nature, animal, plumage",
+          "duration": 18.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2019/01/18/20774-312426379_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2019/01/18/20774-312426379_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "parrot portrait"
+        },
+        "focus_time": 5.5,
+        "subject_x": 0.48,
+        "tried": [],
+        "has_audio": true
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 15.48,
+          "mood": "suspense"
+        },
+        {
+          "start": 15.48,
+          "end": 30.59,
+          "mood": "curious"
+        },
+        {
+          "start": 30.59,
+          "end": 45.07,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 2.23,
+          "kind": "pop"
+        },
+        {
+          "time": 4.05,
+          "kind": "whoosh"
+        },
+        {
+          "time": 15.48,
+          "kind": "riser"
+        },
+        {
+          "time": 16.07,
+          "kind": "pop"
+        },
+        {
+          "time": 22.79,
+          "kind": "pop"
+        },
+        {
+          "time": 26.12,
+          "kind": "pop"
+        },
+        {
+          "time": 30.47,
+          "kind": "whoosh"
+        },
+        {
+          "time": 40.92,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 12.05,
+          "mood": "suspense"
+        },
+        {
+          "start": 12.05,
+          "end": 24.61,
+          "mood": "curious"
+        },
+        {
+          "start": 24.61,
+          "end": 36.62,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 1.85,
+          "kind": "pop"
+        },
+        {
+          "time": 2.92,
+          "kind": "whoosh"
+        },
+        {
+          "time": 12.05,
+          "kind": "riser"
+        },
+        {
+          "time": 12.71,
+          "kind": "pop"
+        },
+        {
+          "time": 19.31,
+          "kind": "pop"
+        },
+        {
+          "time": 23.25,
+          "kind": "pop"
+        },
+        {
+          "time": 24.49,
+          "kind": "whoosh"
+        },
+        {
+          "time": 33.1,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 1.1,
+        "text": "鹦鹉能清晰学人",
+        "emphasis": false
+      },
+      {
+        "start": 1.1,
+        "end": 1.9,
+        "text": "说话",
+        "emphasis": false
+      },
+      {
+        "start": 1.9,
+        "end": 2.23,
+        "text": "其实",
+        "emphasis": false
+      },
+      {
+        "start": 2.23,
+        "end": 3.36,
+        "text": "根本没有声带",
+        "emphasis": true
+      },
+      {
+        "start": 4.26,
+        "end": 5.25,
+        "text": "凑近看一只正在",
+        "emphasis": false
+      },
+      {
+        "start": 5.25,
+        "end": 6.45,
+        "text": "学舌的鹦鹉",
+        "emphasis": false
+      },
+      {
+        "start": 6.45,
+        "end": 7.97,
+        "text": "你会发现件怪事",
+        "emphasis": false
+      },
+      {
+        "start": 8.72,
+        "end": 10.01,
+        "text": "它能模仿说话",
+        "emphasis": false
+      },
+      {
+        "start": 10.01,
+        "end": 12.28,
+        "text": "笑声甚至手机铃声",
+        "emphasis": false
+      },
+      {
+        "start": 12.28,
+        "end": 13.61,
+        "text": "可嘴巴几乎不像人",
+        "emphasis": false
+      },
+      {
+        "start": 13.61,
+        "end": 14.71,
+        "text": "那样动嘴唇",
+        "emphasis": false
+      },
+      {
+        "start": 15.58,
+        "end": 16.07,
+        "text": "鹦鹉既",
+        "emphasis": false
+      },
+      {
+        "start": 16.07,
+        "end": 17.18,
+        "text": "没有嘴唇",
+        "emphasis": true
+      },
+      {
+        "start": 17.18,
+        "end": 18.6,
+        "text": "喉咙里也没有人类",
+        "emphasis": false
+      },
+      {
+        "start": 18.6,
+        "end": 19.5,
+        "text": "那样的声带",
+        "emphasis": false
+      },
+      {
+        "start": 20.26,
+        "end": 21.38,
+        "text": "它们的声音来自",
+        "emphasis": false
+      },
+      {
+        "start": 21.38,
+        "end": 22.79,
+        "text": "胸腔深处一个叫",
+        "emphasis": false
+      },
+      {
+        "start": 22.79,
+        "end": 23.13,
+        "text": "鸣管",
+        "emphasis": true
+      },
+      {
+        "start": 23.13,
+        "end": 23.94,
+        "text": "的器官",
+        "emphasis": false
+      },
+      {
+        "start": 24.69,
+        "end": 26.12,
+        "text": "再靠一条又厚又",
+        "emphasis": false
+      },
+      {
+        "start": 26.12,
+        "end": 27.45,
+        "text": "灵活的肌肉舌头",
+        "emphasis": true
+      },
+      {
+        "start": 27.45,
+        "end": 28.78,
+        "text": "精准调出元音和",
+        "emphasis": false
+      },
+      {
+        "start": 28.78,
+        "end": 29.78,
+        "text": "清脆音节",
+        "emphasis": false
+      },
+      {
+        "start": 30.68,
+        "end": 32.24,
+        "text": "下次现场或在视频",
+        "emphasis": false
+      },
+      {
+        "start": 32.24,
+        "end": 34.01,
+        "text": "里听到鹦鹉学舌时",
+        "emphasis": false
+      },
+      {
+        "start": 34.01,
+        "end": 35.16,
+        "text": "别光听声音",
+        "emphasis": false
+      },
+      {
+        "start": 35.91,
+        "end": 37.01,
+        "text": "试着盯紧它喉咙",
+        "emphasis": false
+      },
+      {
+        "start": 37.01,
+        "end": 38.23,
+        "text": "微微的起伏",
+        "emphasis": false
+      },
+      {
+        "start": 38.23,
+        "end": 39.21,
+        "text": "以及喙里面快速",
+        "emphasis": false
+      },
+      {
+        "start": 39.21,
+        "end": 40.25,
+        "text": "轻动的舌头",
+        "emphasis": false
+      },
+      {
+        "start": 41.14,
+        "end": 42.28,
+        "text": "你听过鹦鹉学过最",
+        "emphasis": false
+      },
+      {
+        "start": 42.28,
+        "end": 43.47,
+        "text": "搞笑的一句话是",
+        "emphasis": false
+      },
+      {
+        "start": 43.47,
+        "end": 44.1,
+        "text": "什么",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 1.43,
+        "text": "Parrots talk clearly without",
+        "emphasis": false
+      },
+      {
+        "start": 1.43,
+        "end": 1.85,
+        "text": "a single",
+        "emphasis": false
+      },
+      {
+        "start": 1.85,
+        "end": 2.71,
+        "text": "VOCAL CORD",
+        "emphasis": true
+      },
+      {
+        "start": 3.14,
+        "end": 4.12,
+        "text": "Watch a talking parrot",
+        "emphasis": false
+      },
+      {
+        "start": 4.12,
+        "end": 4.96,
+        "text": "up close and you",
+        "emphasis": false
+      },
+      {
+        "start": 4.96,
+        "end": 6.48,
+        "text": "will notice something strange",
+        "emphasis": false
+      },
+      {
+        "start": 6.76,
+        "end": 8.0,
+        "text": "It copies words",
+        "emphasis": false
+      },
+      {
+        "start": 8.0,
+        "end": 8.6,
+        "text": "laughs",
+        "emphasis": false
+      },
+      {
+        "start": 8.6,
+        "end": 9.8,
+        "text": "and even phone rings",
+        "emphasis": false
+      },
+      {
+        "start": 9.8,
+        "end": 10.57,
+        "text": "yet its beak barely",
+        "emphasis": false
+      },
+      {
+        "start": 10.57,
+        "end": 11.74,
+        "text": "moves like lips",
+        "emphasis": false
+      },
+      {
+        "start": 12.15,
+        "end": 12.71,
+        "text": "Parrots have",
+        "emphasis": false
+      },
+      {
+        "start": 12.71,
+        "end": 13.41,
+        "text": "NO LIPS",
+        "emphasis": true
+      },
+      {
+        "start": 13.41,
+        "end": 14.66,
+        "text": "and no human-style vocal",
+        "emphasis": false
+      },
+      {
+        "start": 14.66,
+        "end": 15.83,
+        "text": "cords in their throat",
+        "emphasis": false
+      },
+      {
+        "start": 16.11,
+        "end": 17.02,
+        "text": "Instead",
+        "emphasis": false
+      },
+      {
+        "start": 17.02,
+        "end": 17.86,
+        "text": "sound starts deep in",
+        "emphasis": false
+      },
+      {
+        "start": 17.86,
+        "end": 18.76,
+        "text": "their chest inside an",
+        "emphasis": false
+      },
+      {
+        "start": 18.76,
+        "end": 19.31,
+        "text": "organ called",
+        "emphasis": false
+      },
+      {
+        "start": 19.31,
+        "end": 20.24,
+        "text": "THE SYRINX",
+        "emphasis": true
+      },
+      {
+        "start": 20.52,
+        "end": 21.49,
+        "text": "Then they shape vowels",
+        "emphasis": false
+      },
+      {
+        "start": 21.49,
+        "end": 22.5,
+        "text": "and sharp sounds using",
+        "emphasis": false
+      },
+      {
+        "start": 22.5,
+        "end": 23.25,
+        "text": "a thick",
+        "emphasis": false
+      },
+      {
+        "start": 23.25,
+        "end": 24.29,
+        "text": "MUSCULAR TONGUE",
+        "emphasis": true
+      },
+      {
+        "start": 24.71,
+        "end": 25.46,
+        "text": "Next time you hear",
+        "emphasis": false
+      },
+      {
+        "start": 25.46,
+        "end": 26.21,
+        "text": "a parrot talk in",
+        "emphasis": false
+      },
+      {
+        "start": 26.21,
+        "end": 26.95,
+        "text": "person or in a",
+        "emphasis": false
+      },
+      {
+        "start": 26.95,
+        "end": 27.64,
+        "text": "video",
+        "emphasis": false
+      },
+      {
+        "start": 27.64,
+        "end": 28.61,
+        "text": "watch closely",
+        "emphasis": false
+      },
+      {
+        "start": 28.88,
+        "end": 29.76,
+        "text": "Look past the beak",
+        "emphasis": false
+      },
+      {
+        "start": 29.76,
+        "end": 30.6,
+        "text": "at the subtle throat",
+        "emphasis": false
+      },
+      {
+        "start": 30.6,
+        "end": 31.79,
+        "text": "movement and quick tongue",
+        "emphasis": false
+      },
+      {
+        "start": 31.79,
+        "end": 32.9,
+        "text": "flicks inside",
+        "emphasis": false
+      },
+      {
+        "start": 33.32,
+        "end": 34.16,
+        "text": "What is the funniest",
+        "emphasis": false
+      },
+      {
+        "start": 34.16,
+        "end": 34.9,
+        "text": "phrase you have ever",
+        "emphasis": false
+      },
+      {
+        "start": 34.9,
+        "end": 36.13,
+        "text": "heard a parrot copy",
+        "emphasis": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "animal_en": "parrot",
+  "animal_zh": "鹦鹉",
+  "angle": "Parrots can mimic clear human speech without vocal cords or lips, using a chest organ called the syrinx and an unusually thick, agile tongue.",
+  "topic_key": "parrot-talks-without-vocal-cords-syrinx-tongue",
+  "evidence": {
+    "type": "observation",
+    "citation": "Avian bioacoustics consensus (parrots lack vocal cords and lips; sound originates in the syrinx and is articulated by a thick muscular tongue).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: accurate avian anatomy (syrinx at tracheal bifurcation + muscular tongue shaping formants; no vocal cords or lips); no fabricated studies or numbers; safe viewing tip; EN/ZH aligned."
+  },
+  "lines": [
+    {
+      "role": "hook",
+      "en": "Parrots talk clearly without a single vocal cord.",
+      "zh": "鹦鹉能清晰学人说话，其实根本没有声带。",
+      "emphasis_en": "vocal cord",
+      "emphasis_zh": "根本没有声带",
+      "visual": "Close-up of a colorful macaw or African grey parrot opening its curved beak as if speaking",
+      "must_show": "parrot face and beak open",
+      "framing": "close-up",
+      "queries": [
+        "parrot beak close up",
+        "talking parrot close up",
+        "african grey parrot",
+        "macaw parrot face"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up photograph of an African grey parrot perched indoors opening its curved dark beak slightly as if speaking, expressive bright eye, natural soft window light, centered framing, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "Watch a talking parrot up close and you will notice something strange.",
+      "zh": "凑近看一只正在学舌的鹦鹉，你会发现件怪事。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium close-up of a vibrant green or blue-and-gold parrot perched looking alertly",
+      "must_show": "parrot head and upper body",
+      "framing": "medium",
+      "queries": [
+        "parrot perched close up",
+        "macaw parrot",
+        "green parrot close up",
+        "cockatoo parrot"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 medium close-up of a colorful blue-and-gold macaw parrot perched on a natural wooden branch turning its head attentively toward the camera, sunlit natural bokeh, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "It copies words, laughs, and even phone rings—yet its beak barely moves like lips.",
+      "zh": "它能模仿说话、笑声甚至手机铃声，可嘴巴几乎不像人那样动嘴唇。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a parrot squawking or calling with throat feathers subtly puffing",
+      "must_show": "parrot beak and throat",
+      "framing": "close-up",
+      "queries": [
+        "parrot singing",
+        "parrot calling",
+        "parrot talking",
+        "parrot head close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of a bright green Amazon parrot with slightly puffed throat feathers and parted beak mid-call in warm natural daylight, sharp feather detail, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Parrots have no lips and no human-style vocal cords in their throat.",
+      "zh": "鹦鹉既没有嘴唇，喉咙里也没有人类那样的声带。",
+      "emphasis_en": "no lips",
+      "emphasis_zh": "没有嘴唇",
+      "visual": "Sharp side profile close-up of a parrot's curved beak and smooth feathered neck",
+      "must_show": "parrot beak profile",
+      "framing": "close-up",
+      "queries": [
+        "parrot profile close up",
+        "macaw beak close up",
+        "parrot side view",
+        "colorful parrot close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 side-profile macro close-up of a scarlet macaw's smooth curved beak and feathered throat against soft sunlit foliage, crisp focus, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Instead, sound starts deep in their chest inside an organ called the syrinx.",
+      "zh": "它们的声音来自胸腔深处一个叫鸣管的器官。",
+      "emphasis_en": "the syrinx",
+      "emphasis_zh": "鸣管",
+      "visual": "Medium shot of a bright parrot perched upright showing its chest and neck clearly",
+      "must_show": "parrot chest and upright posture",
+      "framing": "medium",
+      "queries": [
+        "parrot chest feathers",
+        "macaw perched branch",
+        "cockatoo white parrot",
+        "parrot branch"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 photograph of a vibrant macaw parrot standing tall on a wooden perch showing its broad feathered chest and neck in soft natural daylight, crisp detail, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Then they shape vowels and sharp sounds using a thick, muscular tongue.",
+      "zh": "再靠一条又厚又灵活的肌肉舌头，精准调出元音和清脆音节。",
+      "emphasis_en": "muscular tongue",
+      "emphasis_zh": "灵活的肌肉舌头",
+      "visual": "Macro close-up of a parrot's open beak clearly showing its thick rounded tongue inside",
+      "must_show": "parrot open beak and thick tongue",
+      "framing": "close-up",
+      "queries": [
+        "parrot tongue",
+        "parrot open beak",
+        "macaw eating close up",
+        "parrot mouth"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro close-up of a friendly parrot with its curved beak open wide enough to clearly show its thick rounded fleshy pink-grey tongue inside, natural warm light, sharp focus, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Next time you hear a parrot talk in person or in a video, watch closely.",
+      "zh": "下次现场或在视频里听到鹦鹉学舌时，别光听声音。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a curious pet parrot perched on a stand looking toward a person",
+      "must_show": "pet parrot indoors looking alert",
+      "framing": "medium",
+      "queries": [
+        "pet parrot indoor",
+        "budgie parrot close up",
+        "cockatiel parrot",
+        "parrot home"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 indoor photograph of a pet African grey parrot perched on a wooden play stand leaning forward curiously toward the viewer in a cozy sunlit living room, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Look past the beak at the subtle throat movement and quick tongue flicks inside.",
+      "zh": "试着盯紧它喉咙微微的起伏，以及喙里面快速轻动的舌头。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Extreme close-up of a parrot's lower beak and throat feathers in bright light",
+      "must_show": "parrot beak and neck close-up",
+      "framing": "close-up",
+      "queries": [
+        "parrot close up",
+        "colorful macaw close up",
+        "amazon parrot close up",
+        "parrot feathers face"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 extreme close-up of a bright green parrot's slightly parted beak and sunlit throat feathers showing a tiny glimpse of its moving tongue, shallow depth of field, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "question",
+      "en": "What is the funniest phrase you have ever heard a parrot copy?",
+      "zh": "你听过鹦鹉学过最搞笑的一句话是什么？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Expressive front-facing portrait of a cute colorful parrot tilting its head at the camera",
+      "must_show": "parrot looking at camera with head tilt",
+      "framing": "close-up",
+      "queries": [
+        "cute parrot looking at camera",
+        "parrot portrait",
+        "colorful parrot",
+        "cockatiel looking"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up portrait of a cheerful colorful sun conure parrot tilting its head playfully while looking straight into the camera with bright sparkling eyes, warm soft bokeh, no text",
+      "animal_sound": "none"
+    }
+  ],
+  "_animal": "parrot"
+}

@@ -1,0 +1,1025 @@
+{
+  "mode": "deep_antigravity",
+  "gemini_api_calls": 0,
+  "animal_en": "bee",
+  "animal_zh": "蜜蜂",
+  "angle": "One single teaspoon of honey takes roughly twelve worker honeybees their entire lifetimes of nectar foraging, enzyme processing, and wing-fanning.",
+  "topic_key": "bee-one-teaspoon-honey-twelve-lives",
+  "evidence": {
+    "type": "observation",
+    "citation": "Apiculture & honeybee foraging physiology consensus (one worker honeybee makes ~1/12 teaspoon of honey over its summer lifespan; nectar inverted by enzymes and dehydrated by wing-fanning).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: well-established apiculture ratio (~1/12 tsp per worker bee -> ~12 bees per teaspoon), accurate enzyme + wing-fanning honey-making process; no fabricated papers; safe mindful observation prompt; EN/ZH aligned."
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "durations": {
+    "zh": 50.42,
+    "en": 41.92
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_bee_deep\\bee-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_bee_deep\\bee-en.mp4"
+  },
+  "qa_sheets": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_bee_deep\\_work\\qa_zh.jpg",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_bee_deep\\_work\\qa_en.jpg"
+  },
+  "titles": {
+    "youtube_title": "One Teaspoon of Honey Takes 12 Bees Their Whole Lives",
+    "youtube_description": "A single worker honeybee produces only about one-twelfth of a teaspoon of honey across her entire lifetime—flying nonstop between flowers, passing nectar mouth-to-mouth with natural enzymes, and fanning her wings to evaporate water into thick golden honey. Next time you scoop a teaspoon of honey into tea or onto toast, pause and picture twelve bees flying thousands of flower trips just to fill it.",
+    "youtube_tags": [
+      "shorts",
+      "beefacts",
+      "honeybees",
+      "honey",
+      "animalfacts",
+      "naturefacts"
+    ],
+    "douyin_title": "你吃的一小勺蜂蜜，要12只蜜蜂忙活一整辈子！",
+    "douyin_desc": "一只工蜂短短几周的生命里不停采花蜜，回巢口对口加酶转化，再拼命扇翅膀吹干水分，一辈子也只能酿出约十二分之一茶匙蜂蜜！下次舀蜂蜜时不妨停一秒，以后再看这一小勺蜂蜜，是不是觉得珍贵多了？",
+    "kuaishou_desc": "【一小勺蜂蜜=12只蜜蜂一整辈子！】你往茶杯里随手舀的一小勺蜂蜜，背后有多不容易？1.工蜂在短短几周夏天里不停飞花丛，每趟只吸回几滴稀花蜜；2.回巢后内勤蜂口对口传递加天然酶转化糖分；3.再拼命扇动翅膀蒸发水分浓缩成蜂蜜，一只工蜂一辈子只酿约十二分之一茶匙！下次舀蜂蜜不妨停一秒，你会不会觉得它突然珍贵了很多？",
+    "zh_tags": [
+      "动物冷知识",
+      "蜜蜂",
+      "蜂蜜",
+      "自然科普",
+      "涨知识"
+    ],
+    "pinned_comment_en": "Be honest—will you ever drizzle a spoonful of honey the same way again?",
+    "pinned_comment_zh": "以后再舀一勺蜂蜜时，你会不会突然舍不得浪费哪怕一滴？评论区聊聊！"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "One teaspoon of honey takes twelve bees their whole lives.",
+      "zh": "你吃的一小勺蜂蜜，要十二只蜜蜂忙活一整辈子。",
+      "emphasis_en": "twelve bees",
+      "emphasis_zh": "十二只蜜蜂",
+      "visual": "Macro shot of golden honey dripping smoothly from a teaspoon with bees or honeycomb behind",
+      "must_show": "teaspoon of golden honey and honeybee or honeycomb",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_39117_hd.mp4",
+        "score": 10,
+        "reason": "Pixabay #39117 (14s) clean centered close-up of thick golden honey pouring smoothly into a glass jar.",
+        "clip": {
+          "source": "pixabay",
+          "id": "39117",
+          "page_url": "https://pixabay.com/videos/id-39117/",
+          "author": "Josh_Malic",
+          "tags": "honey, pouring, glass jar, liquid, food, sweet, close-up, macro, golden, amber, viscous, stream, drip, stone, rock, outdoor, nature, green, natural, texture",
+          "duration": 14.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2020/05/15/39117-421020218_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2020/05/15/39117-421020218_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "honey spoon"
+        },
+        "focus_time": 6.5,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "A worker honeybee spends her short summer weeks flying nonstop from flower to flower.",
+      "zh": "一只工蜂在短短几周的夏天里，每天不停穿梭在花丛之间。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Macro close-up of a honeybee collecting nectar on a bright flower",
+      "must_show": "honeybee on flower collecting nectar",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_130813_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #130813 (38s, native vertical 720x1280) crisp close-up of honeybee foraging nectar on pink dahlia flower.",
+        "clip": {
+          "source": "pixabay",
+          "id": "130813",
+          "page_url": "https://pixabay.com/videos/id-130813/",
+          "author": "Marysia60",
+          "tags": "dahlia, flower, bee, insect, pollination, nectar, pollen, nectar-collecting, macro, close-up, pink, yellow, petal, garden, blossom, bloom, nature, foliage, botanical, foraging",
+          "duration": 38.0,
+          "width": 720,
+          "height": 1280,
+          "preview_url": "https://cdn.pixabay.com/video/2022/09/10/130813-748347275_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/09/10/130813-748347275_large.mp4",
+          "hd_width": 1080,
+          "hd_height": 1920,
+          "query": "bee collecting nectar"
+        },
+        "focus_time": 15.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "On every trip she sips tiny drops of watery nectar and hauls them back to the hive.",
+      "zh": "每飞一趟，它只能吸回几滴稀薄的花蜜运回蜂巢。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of honeybees landing and walking on a wooden beehive entrance or honeycomb",
+      "must_show": "honeybees returning to beehive",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_90293_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #90293 (24s, 2560x1440) busy worker honeybees flying in and walking into a sunlit wooden beehive entrance.",
+        "clip": {
+          "source": "pixabay",
+          "id": "90293",
+          "page_url": "https://pixabay.com/videos/id-90293/",
+          "author": "NickyPe",
+          "tags": "honeybee, bee, beehive, hive entrance, beekeeping, apiary, pollinator, insect, flight, flying, crawling, bee colony, worker bee, wooden beehive, wood, yellow, close-up, nature, honey, hive opening",
+          "duration": 24.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2021/09/30/90293-619556506_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/09/30/90293-619556506_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "bees beehive entrance"
+        },
+        "focus_time": 12.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 4,
+      "role": "explanation",
+      "en": "Inside, house bees pass that nectar mouth-to-mouth, adding natural enzymes to transform its sugars.",
+      "zh": "回到巢里，内勤蜂口对口传递花蜜，加入天然酶转化糖分。",
+      "emphasis_en": "natural enzymes",
+      "emphasis_zh": "天然酶",
+      "visual": "Macro close-up of honeybees clustered closely working over golden hexagonal honeycomb cells",
+      "must_show": "bees working on honeycomb cells",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_273478_hd.mp4",
+        "score": 10,
+        "reason": "Pixabay #273478 (14s) razor-sharp macro of two honeybees working mouth-to-mouth over glistening golden honeycomb.",
+        "clip": {
+          "source": "pixabay",
+          "id": "273478",
+          "page_url": "https://pixabay.com/videos/id-273478/",
+          "author": "RaimundoMaciel",
+          "tags": "bees, honeycomb, honey, beekeeping",
+          "duration": 14.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2025/04/22/273478_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2025/04/22/273478_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "honeycomb bees close up"
+        },
+        "focus_time": 7.0,
+        "subject_x": 0.45,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "Then they fan their wings nonstop to evaporate water until thick golden honey forms.",
+      "zh": "接着它们拼命扇动翅膀吹干水分，把稀花蜜浓缩成浓稠蜂蜜。",
+      "emphasis_en": "fan their wings",
+      "emphasis_zh": "扇动翅膀",
+      "visual": "Close-up of a honeybee fanning its blurred translucent wings rapidly over open honeycomb cells",
+      "must_show": "bee fanning wings on honeycomb",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_273485_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #273485 (10s) macro close-up of honeybee with luminous translucent wings poised over golden honeycomb hexagons.",
+        "clip": {
+          "source": "pixabay",
+          "id": "273485",
+          "page_url": "https://pixabay.com/videos/id-273485/",
+          "author": "RaimundoMaciel",
+          "tags": "honeybee, worker bee, honeycomb, honey, beehive, beekeeping, bee, insect, pollinator, nectar, feeding, macro, close-up, wax, apiary, golden, nature, agriculture, Brazil, Ceará",
+          "duration": 10.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2025/04/22/273485_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2025/04/22/273485_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "honeybee honeycomb"
+        },
+        "focus_time": 5.0,
+        "subject_x": 0.44,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "Across her entire lifetime, one worker bee makes only about one-twelfth of a teaspoon.",
+      "zh": "算下来，一只工蜂忙完一辈子，也只能酿出约十二分之一茶匙蜂蜜。",
+      "emphasis_en": "one-twelfth",
+      "emphasis_zh": "十二分之一",
+      "visual": "Close-up of a single golden honeybee resting on a flower petal in warm golden sunlight",
+      "must_show": "single honeybee close-up",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_178826_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #178826 (35s) solitary golden honeybee on soft pink anemone flower in warm sunlight.",
+        "clip": {
+          "source": "pixabay",
+          "id": "178826",
+          "page_url": "https://pixabay.com/videos/id-178826/",
+          "author": "NickyPe",
+          "tags": "flower, bee, anemone, pink, insect, nectar, honeybee, blossom, nature, slow-motion, pollination, wildlife, petal, bloom, garden, natural, summer, close-up, outdoor, delicate",
+          "duration": 35.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2023/09/02/178826-860734645_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2023/09/02/178826-860734645_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "single honeybee close up"
+        },
+        "focus_time": 20.0,
+        "subject_x": 0.38,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 7,
+      "role": "try_it",
+      "en": "Next time you scoop a teaspoon of honey into your tea or onto toast, pause for a second.",
+      "zh": "下次你往茶杯或面包上舀一勺蜂蜜时，不妨停一秒看一眼。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Warm sunlit close-up of a small spoon dripping rich golden honey into a glass mug of tea",
+      "must_show": "teaspoon dripping golden honey",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_39125_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #39125 (13s) close-up of hand scooping fresh golden honey directly off natural beeswax honeycomb.",
+        "clip": {
+          "source": "pixabay",
+          "id": "39125",
+          "page_url": "https://pixabay.com/videos/id-39125/",
+          "author": "Josh_Malic",
+          "tags": "honeycomb, honey, hand, close-up, beeswax, macro, beekeeping, beekeeper, honeycomb-frame, uncapping, uncapping-fork, scraper, honey-extraction, apiary, beehive, wax, comb, golden, agriculture, manual-work",
+          "duration": 13.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "honey spoon"
+        },
+        "focus_time": 9.4,
+        "subject_x": 0.55,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Look at that tiny spoonful and picture twelve bees flying thousands of flower trips just to fill it.",
+      "zh": "就这一小勺，背后是十二只蜜蜂飞遍成千上万朵花换来的。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Bright sunlit meadow full of wildflowers with honeybees flying between blossoms",
+      "must_show": "honeybees visiting wildflowers in meadow",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_169772_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #169772 (26s, 2560x1440) sunlit meadow of glowing yellow wildflowers with honeybees buzzing between blossoms.",
+        "clip": {
+          "source": "pixabay",
+          "id": "169772",
+          "page_url": "https://pixabay.com/videos/id-169772/",
+          "author": "KIMDAEJEUNG",
+          "tags": "flower, wildflower, yellow, bee, pollination, nectar, petal, stem, meadow, nature, summer, breeze, wind, swaying, close-up, macro, bokeh, green, pollen",
+          "duration": 26.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2023/07/02/169772-841733266_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2023/07/02/169772-841733266_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "bees wildflowers meadow"
+        },
+        "focus_time": 13.0,
+        "subject_x": 0.52,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 9,
+      "role": "question",
+      "en": "Will you ever look at a spoonful of honey the same way again?",
+      "zh": "以后再舀一勺蜂蜜时，你会不会突然觉得它珍贵了很多？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Stunning macro portrait of a golden honeybee perched on glistening honeycomb facing camera",
+      "must_show": "honeybee macro portrait on honeycomb",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_267036_hd.mp4",
+        "score": 10,
+        "reason": "Pixabay #267036 (14s) amber macro close-up of a golden honeybee beside a shimmering pool of pure liquid honey and comb.",
+        "clip": {
+          "source": "pixabay",
+          "id": "267036",
+          "page_url": "https://pixabay.com/videos/id-267036/",
+          "author": "RaimundoMaciel",
+          "tags": "honeybee, bee, worker-bee, honey, honeycomb, wax, feeding, foraging, insect, pollinator, macro, close-up, golden, sticky, wood, nature, apiculture, sweet, honey-production, honeycomb-cell",
+          "duration": 14.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2025/03/24/267036_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2025/03/24/267036_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "honeybee macro face"
+        },
+        "focus_time": 7.0,
+        "subject_x": 0.48,
+        "tried": [],
+        "has_audio": false
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 15.27,
+          "mood": "suspense"
+        },
+        {
+          "start": 15.27,
+          "end": 33.76,
+          "mood": "curious"
+        },
+        {
+          "start": 33.76,
+          "end": 50.42,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 1.88,
+          "kind": "pop"
+        },
+        {
+          "time": 4.77,
+          "kind": "whoosh"
+        },
+        {
+          "time": 15.27,
+          "kind": "riser"
+        },
+        {
+          "time": 19.13,
+          "kind": "pop"
+        },
+        {
+          "time": 22.63,
+          "kind": "pop"
+        },
+        {
+          "time": 31.28,
+          "kind": "pop"
+        },
+        {
+          "time": 33.64,
+          "kind": "whoosh"
+        },
+        {
+          "time": 44.62,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 12.94,
+          "mood": "suspense"
+        },
+        {
+          "start": 12.94,
+          "end": 28.33,
+          "mood": "curious"
+        },
+        {
+          "start": 28.33,
+          "end": 41.92,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 1.48,
+          "kind": "pop"
+        },
+        {
+          "time": 3.4,
+          "kind": "whoosh"
+        },
+        {
+          "time": 12.94,
+          "kind": "riser"
+        },
+        {
+          "time": 15.97,
+          "kind": "pop"
+        },
+        {
+          "time": 18.94,
+          "kind": "pop"
+        },
+        {
+          "time": 26.51,
+          "kind": "pop"
+        },
+        {
+          "time": 28.21,
+          "kind": "whoosh"
+        },
+        {
+          "time": 38.52,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 1.73,
+        "text": "你吃的一小勺蜂蜜",
+        "emphasis": false
+      },
+      {
+        "start": 1.73,
+        "end": 1.98,
+        "text": "要",
+        "emphasis": false
+      },
+      {
+        "start": 1.88,
+        "end": 2.85,
+        "text": "十二只蜜蜂",
+        "emphasis": true
+      },
+      {
+        "start": 2.85,
+        "end": 4.1,
+        "text": "忙活一整辈子",
+        "emphasis": false
+      },
+      {
+        "start": 4.98,
+        "end": 6.49,
+        "text": "一只工蜂在短短几",
+        "emphasis": false
+      },
+      {
+        "start": 6.49,
+        "end": 7.58,
+        "text": "周的夏天里",
+        "emphasis": false
+      },
+      {
+        "start": 7.58,
+        "end": 8.73,
+        "text": "每天不停穿梭在",
+        "emphasis": false
+      },
+      {
+        "start": 8.73,
+        "end": 9.78,
+        "text": "花丛之间",
+        "emphasis": false
+      },
+      {
+        "start": 10.52,
+        "end": 11.61,
+        "text": "每飞一趟",
+        "emphasis": false
+      },
+      {
+        "start": 11.61,
+        "end": 12.63,
+        "text": "它只能吸回几滴",
+        "emphasis": false
+      },
+      {
+        "start": 12.63,
+        "end": 13.68,
+        "text": "稀薄的花蜜运回",
+        "emphasis": false
+      },
+      {
+        "start": 13.68,
+        "end": 14.47,
+        "text": "蜂巢",
+        "emphasis": false
+      },
+      {
+        "start": 15.36,
+        "end": 16.53,
+        "text": "回到巢里",
+        "emphasis": false
+      },
+      {
+        "start": 16.53,
+        "end": 17.98,
+        "text": "内勤蜂口对口传递",
+        "emphasis": false
+      },
+      {
+        "start": 17.98,
+        "end": 18.7,
+        "text": "花蜜",
+        "emphasis": false
+      },
+      {
+        "start": 18.7,
+        "end": 19.13,
+        "text": "加入",
+        "emphasis": false
+      },
+      {
+        "start": 19.13,
+        "end": 19.64,
+        "text": "天然酶",
+        "emphasis": true
+      },
+      {
+        "start": 19.64,
+        "end": 20.63,
+        "text": "转化糖分",
+        "emphasis": false
+      },
+      {
+        "start": 21.38,
+        "end": 22.63,
+        "text": "接着它们拼命",
+        "emphasis": false
+      },
+      {
+        "start": 22.63,
+        "end": 23.38,
+        "text": "扇动翅膀",
+        "emphasis": true
+      },
+      {
+        "start": 23.38,
+        "end": 24.43,
+        "text": "吹干水分",
+        "emphasis": false
+      },
+      {
+        "start": 24.43,
+        "end": 25.69,
+        "text": "把稀花蜜浓缩成",
+        "emphasis": false
+      },
+      {
+        "start": 25.69,
+        "end": 26.65,
+        "text": "浓稠蜂蜜",
+        "emphasis": false
+      },
+      {
+        "start": 27.4,
+        "end": 28.42,
+        "text": "算下来",
+        "emphasis": false
+      },
+      {
+        "start": 28.42,
+        "end": 29.33,
+        "text": "一只工蜂忙完",
+        "emphasis": false
+      },
+      {
+        "start": 29.33,
+        "end": 30.16,
+        "text": "一辈子",
+        "emphasis": false
+      },
+      {
+        "start": 30.16,
+        "end": 31.28,
+        "text": "也只能酿出约",
+        "emphasis": false
+      },
+      {
+        "start": 31.28,
+        "end": 32.03,
+        "text": "十二分之一",
+        "emphasis": true
+      },
+      {
+        "start": 32.03,
+        "end": 32.96,
+        "text": "茶匙蜂蜜",
+        "emphasis": false
+      },
+      {
+        "start": 33.85,
+        "end": 35.19,
+        "text": "下次你往茶杯或",
+        "emphasis": false
+      },
+      {
+        "start": 35.19,
+        "end": 36.54,
+        "text": "面包上舀一勺蜂蜜",
+        "emphasis": false
+      },
+      {
+        "start": 36.54,
+        "end": 37.13,
+        "text": "时",
+        "emphasis": false
+      },
+      {
+        "start": 37.13,
+        "end": 38.61,
+        "text": "不妨停一秒看一眼",
+        "emphasis": false
+      },
+      {
+        "start": 39.34,
+        "end": 40.46,
+        "text": "就这一小勺",
+        "emphasis": false
+      },
+      {
+        "start": 40.46,
+        "end": 41.8,
+        "text": "背后是十二只蜜蜂",
+        "emphasis": false
+      },
+      {
+        "start": 41.8,
+        "end": 43.2,
+        "text": "飞遍成千上万朵花",
+        "emphasis": false
+      },
+      {
+        "start": 43.2,
+        "end": 43.95,
+        "text": "换来的",
+        "emphasis": false
+      },
+      {
+        "start": 44.83,
+        "end": 45.85,
+        "text": "以后再舀一勺蜂蜜",
+        "emphasis": false
+      },
+      {
+        "start": 45.85,
+        "end": 46.61,
+        "text": "时",
+        "emphasis": false
+      },
+      {
+        "start": 46.61,
+        "end": 48.12,
+        "text": "你会不会突然觉得",
+        "emphasis": false
+      },
+      {
+        "start": 48.12,
+        "end": 49.45,
+        "text": "它珍贵了很多",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 1.22,
+        "text": "One teaspoon of honey",
+        "emphasis": false
+      },
+      {
+        "start": 1.22,
+        "end": 1.48,
+        "text": "takes",
+        "emphasis": false
+      },
+      {
+        "start": 1.48,
+        "end": 2.04,
+        "text": "TWELVE BEES",
+        "emphasis": true
+      },
+      {
+        "start": 2.04,
+        "end": 3.2,
+        "text": "their whole lives",
+        "emphasis": false
+      },
+      {
+        "start": 3.62,
+        "end": 4.77,
+        "text": "A worker honeybee spends",
+        "emphasis": false
+      },
+      {
+        "start": 4.77,
+        "end": 5.84,
+        "text": "her short summer weeks",
+        "emphasis": false
+      },
+      {
+        "start": 5.84,
+        "end": 7.21,
+        "text": "flying nonstop from flower",
+        "emphasis": false
+      },
+      {
+        "start": 7.21,
+        "end": 8.05,
+        "text": "to flower",
+        "emphasis": false
+      },
+      {
+        "start": 8.34,
+        "end": 9.15,
+        "text": "On every trip she",
+        "emphasis": false
+      },
+      {
+        "start": 9.15,
+        "end": 10.16,
+        "text": "sips tiny drops of",
+        "emphasis": false
+      },
+      {
+        "start": 10.16,
+        "end": 11.42,
+        "text": "watery nectar and hauls",
+        "emphasis": false
+      },
+      {
+        "start": 11.42,
+        "end": 11.94,
+        "text": "them back to the",
+        "emphasis": false
+      },
+      {
+        "start": 11.94,
+        "end": 12.61,
+        "text": "hive",
+        "emphasis": false
+      },
+      {
+        "start": 13.04,
+        "end": 13.8,
+        "text": "Inside",
+        "emphasis": false
+      },
+      {
+        "start": 13.8,
+        "end": 14.68,
+        "text": "house bees pass that",
+        "emphasis": false
+      },
+      {
+        "start": 14.68,
+        "end": 15.75,
+        "text": "nectar mouth-to-mouth",
+        "emphasis": false
+      },
+      {
+        "start": 15.75,
+        "end": 16.0,
+        "text": "adding",
+        "emphasis": false
+      },
+      {
+        "start": 15.97,
+        "end": 16.82,
+        "text": "NATURAL ENZYMES",
+        "emphasis": true
+      },
+      {
+        "start": 16.82,
+        "end": 18.35,
+        "text": "to transform its sugars",
+        "emphasis": false
+      },
+      {
+        "start": 18.63,
+        "end": 18.94,
+        "text": "Then they",
+        "emphasis": false
+      },
+      {
+        "start": 18.94,
+        "end": 19.66,
+        "text": "FAN THEIR WINGS",
+        "emphasis": true
+      },
+      {
+        "start": 19.66,
+        "end": 21.2,
+        "text": "nonstop to evaporate water",
+        "emphasis": false
+      },
+      {
+        "start": 21.2,
+        "end": 22.26,
+        "text": "until thick golden honey",
+        "emphasis": false
+      },
+      {
+        "start": 22.26,
+        "end": 23.03,
+        "text": "forms",
+        "emphasis": false
+      },
+      {
+        "start": 23.3,
+        "end": 25.09,
+        "text": "Across her entire lifetime",
+        "emphasis": false
+      },
+      {
+        "start": 25.09,
+        "end": 25.99,
+        "text": "one worker bee makes",
+        "emphasis": false
+      },
+      {
+        "start": 25.99,
+        "end": 26.51,
+        "text": "only about",
+        "emphasis": false
+      },
+      {
+        "start": 26.51,
+        "end": 27.0,
+        "text": "ONE-TWELFTH",
+        "emphasis": true
+      },
+      {
+        "start": 27.0,
+        "end": 28.01,
+        "text": "of a teaspoon",
+        "emphasis": false
+      },
+      {
+        "start": 28.43,
+        "end": 29.24,
+        "text": "Next time you scoop",
+        "emphasis": false
+      },
+      {
+        "start": 29.24,
+        "end": 30.19,
+        "text": "a teaspoon of honey",
+        "emphasis": false
+      },
+      {
+        "start": 30.19,
+        "end": 31.15,
+        "text": "into your tea or",
+        "emphasis": false
+      },
+      {
+        "start": 31.15,
+        "end": 31.95,
+        "text": "onto toast",
+        "emphasis": false
+      },
+      {
+        "start": 31.95,
+        "end": 33.13,
+        "text": "pause for a second",
+        "emphasis": false
+      },
+      {
+        "start": 33.42,
+        "end": 34.24,
+        "text": "Look at that tiny",
+        "emphasis": false
+      },
+      {
+        "start": 34.24,
+        "end": 35.62,
+        "text": "spoonful and picture twelve",
+        "emphasis": false
+      },
+      {
+        "start": 35.62,
+        "end": 36.71,
+        "text": "bees flying thousands of",
+        "emphasis": false
+      },
+      {
+        "start": 36.71,
+        "end": 37.63,
+        "text": "flower trips just to",
+        "emphasis": false
+      },
+      {
+        "start": 37.63,
+        "end": 38.31,
+        "text": "fill it",
+        "emphasis": false
+      },
+      {
+        "start": 38.74,
+        "end": 39.35,
+        "text": "Will you ever look",
+        "emphasis": false
+      },
+      {
+        "start": 39.35,
+        "end": 40.08,
+        "text": "at a spoonful of",
+        "emphasis": false
+      },
+      {
+        "start": 40.08,
+        "end": 40.81,
+        "text": "honey the same way",
+        "emphasis": false
+      },
+      {
+        "start": 40.81,
+        "end": 41.44,
+        "text": "again",
+        "emphasis": false
+      }
+    ]
+  }
+}

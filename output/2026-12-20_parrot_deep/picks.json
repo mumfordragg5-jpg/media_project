@@ -1,0 +1,70 @@
+[
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/african_grey_parrot_closeup_1797781962108.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 close-up of African grey parrot perched indoors with curved dark beak slightly open as if speaking."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 9,
+    "focus_time": 7.5,
+    "subject_x": 0.48,
+    "reason": "Pixabay #46026 (15s) scarlet macaw turning head alertly toward camera in lush tropical setting."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 4.1,
+    "subject_x": 0.5,
+    "reason": "Pixabay #171242 (13s) blue-and-yellow macaw calling/vocalizing with parted beak."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 10,
+    "focus_time": 6.0,
+    "subject_x": 0.42,
+    "reason": "Pixabay #44015 (20s, 2560x1440) razor-sharp side profile close-up of macaw beak and smooth feathered neck."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 9,
+    "focus_time": 4.5,
+    "subject_x": 0.5,
+    "reason": "Pixabay #251278 (9s, native vertical 1440x2730) vibrant blue-and-yellow macaw perched upright showing broad chest and neck."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/amazon_parrot_open_beak_tongue_1797781960657.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 macro close-up of green Amazon parrot with open beak clearly displaying its thick rounded muscular tongue."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 1,
+    "score": 9,
+    "focus_time": 4.0,
+    "subject_x": 0.5,
+    "reason": "Pixabay #143247 (8s, native vertical 720x1280) adorable pet cockatiel indoors in warm light looking alert."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 3,
+    "score": 8,
+    "focus_time": 9.4,
+    "subject_x": 0.52,
+    "reason": "Pixabay #44016 (13s, 2560x1440) crisp close-up of macaw lower beak and throat moving up close."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 5.5,
+    "subject_x": 0.48,
+    "reason": "Pixabay #20774 (18s, 2560x1440) expressive green Amazon parrot facing camera with slight head tilt."
+  }
+]

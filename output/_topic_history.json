@@ -22,5 +22,29 @@
     "angle": "Carrots are too sugary to be a rabbit's main diet; rabbits have continuously growing teeth and need rough fibrous hay to grind them down.",
     "youtube_title": "Why Carrots Are Actually Candy to a Rabbit",
     "output": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep"
+  },
+  {
+    "date": "2026-12-20",
+    "animal": "parrot",
+    "topic_key": "parrot-talks-without-vocal-cords-syrinx-tongue",
+    "angle": "Parrots can mimic clear human speech without vocal cords or lips, using a chest organ called the syrinx and an unusually thick, agile tongue.",
+    "youtube_title": "How Parrots Talk Clearly Without Vocal Cords",
+    "output": "D:\\work_file\\media_project\\output\\2026-12-20_parrot_deep"
+  },
+  {
+    "date": "2026-12-21",
+    "animal": "horse",
+    "topic_key": "horse-sleep-standing-stay-apparatus-rem",
+    "angle": "Horses can doze standing up by locking their leg joints via the stay apparatus, yet they still must lie down briefly to enter deep REM sleep.",
+    "youtube_title": "How Horses Lock Their Legs to Sleep Standing Up",
+    "output": "D:\\work_file\\media_project\\output\\2026-12-20_horse_deep"
+  },
+  {
+    "date": "2026-12-21",
+    "animal": "bee",
+    "topic_key": "bee-one-teaspoon-honey-twelve-lives",
+    "angle": "One single teaspoon of honey takes roughly twelve worker honeybees their entire lifetimes of nectar foraging, enzyme processing, and wing-fanning.",
+    "youtube_title": "One Teaspoon of Honey Takes 12 Bees Their Whole Lives",
+    "output": "D:\\work_file\\media_project\\output\\2026-12-20_bee_deep"
   }
 ]

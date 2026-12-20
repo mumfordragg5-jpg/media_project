@@ -1,0 +1,180 @@
+{
+  "animal_en": "bee",
+  "animal_zh": "蜜蜂",
+  "angle": "One single teaspoon of honey takes roughly twelve worker honeybees their entire lifetimes of nectar foraging, enzyme processing, and wing-fanning.",
+  "topic_key": "bee-one-teaspoon-honey-twelve-lives",
+  "evidence": {
+    "type": "observation",
+    "citation": "Apiculture & honeybee foraging physiology consensus (one worker honeybee makes ~1/12 teaspoon of honey over its summer lifespan; nectar inverted by enzymes and dehydrated by wing-fanning).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: well-established apiculture ratio (~1/12 tsp per worker bee -> ~12 bees per teaspoon), accurate enzyme + wing-fanning honey-making process; no fabricated papers; safe mindful observation prompt; EN/ZH aligned."
+  },
+  "lines": [
+    {
+      "role": "hook",
+      "en": "One teaspoon of honey takes twelve bees their whole lives.",
+      "zh": "你吃的一小勺蜂蜜，要十二只蜜蜂忙活一整辈子。",
+      "emphasis_en": "twelve bees",
+      "emphasis_zh": "十二只蜜蜂",
+      "visual": "Macro shot of golden honey dripping smoothly from a teaspoon with bees or honeycomb behind",
+      "must_show": "teaspoon of golden honey and honeybee or honeycomb",
+      "framing": "close-up",
+      "queries": [
+        "bee honey",
+        "honeybee honeycomb",
+        "bee on honeycomb",
+        "honey bee close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro photograph of thick golden honey glistening on a small metal teaspoon held near a natural golden beeswax honeycomb with a real honeybee perched on the comb edge, warm sunlit bokeh, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "A worker honeybee spends her short summer weeks flying nonstop from flower to flower.",
+      "zh": "一只工蜂在短短几周的夏天里，每天不停穿梭在花丛之间。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Macro close-up of a honeybee collecting nectar on a bright flower",
+      "must_show": "honeybee on flower collecting nectar",
+      "framing": "close-up",
+      "queries": [
+        "honey bee flower",
+        "bee collecting nectar",
+        "bee pollen flower close up",
+        "honeybee flower"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro wildlife photograph of a fuzzy golden honeybee sipping nectar deep inside a bright yellow wildflower, tiny pollen grains on its legs, crisp sunlit focus, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "On every trip she sips tiny drops of watery nectar and hauls them back to the hive.",
+      "zh": "每飞一趟，它只能吸回几滴稀薄的花蜜运回蜂巢。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of honeybees landing and walking on a wooden beehive entrance or honeycomb",
+      "must_show": "honeybees returning to beehive",
+      "framing": "medium",
+      "queries": [
+        "bees beehive entrance",
+        "honeybees hive",
+        "bees flying hive",
+        "bee colony"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of golden honeybees with pollen-dusted legs returning and walking into a warm sunlit wooden beehive entrance, shallow depth of field, natural photography, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Inside, house bees pass that nectar mouth-to-mouth, adding natural enzymes to transform its sugars.",
+      "zh": "回到巢里，内勤蜂口对口传递花蜜，加入天然酶转化糖分。",
+      "emphasis_en": "natural enzymes",
+      "emphasis_zh": "天然酶",
+      "visual": "Macro close-up of honeybees clustered closely working over golden hexagonal honeycomb cells",
+      "must_show": "bees working on honeycomb cells",
+      "framing": "close-up",
+      "queries": [
+        "bees on honeycomb",
+        "honeycomb bees close up",
+        "honeybees wax comb",
+        "beehive frame bees"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro photograph of honeybees clustered closely on glistening hexagonal golden honeycomb cells filled with shining liquid nectar, warm natural light, sharp detail, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Then they fan their wings nonstop to evaporate water until thick golden honey forms.",
+      "zh": "接着它们拼命扇动翅膀吹干水分，把稀花蜜浓缩成浓稠蜂蜜。",
+      "emphasis_en": "fan their wings",
+      "emphasis_zh": "扇动翅膀",
+      "visual": "Close-up of a honeybee fanning its blurred translucent wings rapidly over open honeycomb cells",
+      "must_show": "bee fanning wings on honeycomb",
+      "framing": "close-up",
+      "queries": [
+        "bee wings close up",
+        "honeybee honeycomb",
+        "bee macro",
+        "bees hive close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro close-up of a honeybee perched on open golden honeycomb cells rapidly fanning its translucent wings with slight natural motion blur as golden nectar gleams inside the wax hexagons, warm light, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Across her entire lifetime, one worker bee makes only about one-twelfth of a teaspoon.",
+      "zh": "算下来，一只工蜂忙完一辈子，也只能酿出约十二分之一茶匙蜂蜜。",
+      "emphasis_en": "one-twelfth",
+      "emphasis_zh": "十二分之一",
+      "visual": "Close-up of a single golden honeybee resting on a flower petal in warm golden sunlight",
+      "must_show": "single honeybee close-up",
+      "framing": "close-up",
+      "queries": [
+        "single honeybee close up",
+        "bee macro flower",
+        "honey bee portrait",
+        "bee sunlight"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro close-up of a single solitary golden honeybee resting on a sunlit flower petal, intricate wing veins and fuzzy thorax in crisp focus, warm soft bokeh, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Next time you scoop a teaspoon of honey into your tea or onto toast, pause for a second.",
+      "zh": "下次你往茶杯或面包上舀一勺蜂蜜时，不妨停一秒看一眼。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Warm sunlit close-up of a small spoon dripping rich golden honey into a glass mug of tea",
+      "must_show": "teaspoon dripping golden honey",
+      "framing": "close-up",
+      "queries": [
+        "bee honey spoon",
+        "honeycomb bee",
+        "bee nectar",
+        "honeybee"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of a small silver teaspoon lifting a glowing ribbon of thick golden honey over a warm glass cup of tea on a sunlit wooden kitchen table, crisp natural morning light, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Look at that tiny spoonful and picture twelve bees flying thousands of flower trips just to fill it.",
+      "zh": "就这一小勺，背后是十二只蜜蜂飞遍成千上万朵花换来的。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Bright sunlit meadow full of wildflowers with honeybees flying between blossoms",
+      "must_show": "honeybees visiting wildflowers in meadow",
+      "framing": "medium",
+      "queries": [
+        "bees wildflowers meadow",
+        "honeybee flying flower",
+        "bee lavender flower",
+        "bees garden flowers"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 sunlit photograph of golden honeybees hovering and foraging among a dense field of bright wildflowers in golden afternoon light, crisp foreground bee and dreamy floral depth, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "question",
+      "en": "Will you ever look at a spoonful of honey the same way again?",
+      "zh": "以后再舀一勺蜂蜜时，你会不会突然觉得它珍贵了很多？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Stunning macro portrait of a golden honeybee perched on glistening honeycomb facing camera",
+      "must_show": "honeybee macro portrait on honeycomb",
+      "framing": "close-up",
+      "queries": [
+        "honeybee macro face",
+        "bee on honey",
+        "bee close up",
+        "honeybee portrait"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro close-up portrait of a golden honeybee perched on glistening amber honeycomb looking curiously toward the lens with detailed compound eyes and fuzzy golden hairs, warm golden light, no text",
+      "animal_sound": "none"
+    }
+  ],
+  "_animal": "bee"
+}
