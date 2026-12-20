@@ -1,0 +1,845 @@
+{
+  "mode": "deep_antigravity",
+  "gemini_api_calls": 0,
+  "animal_en": "rabbit",
+  "animal_zh": "兔子",
+  "angle": "Carrots are too sugary to be a rabbit's main diet; rabbits have continuously growing teeth and need rough fibrous hay to grind them down.",
+  "topic_key": "rabbit-carrots-are-candy-teeth-grow-forever",
+  "evidence": {
+    "type": "observation",
+    "citation": "Veterinary & lagomorph dental physiology consensus (elodont continuously growing teeth; high-fiber grass/hay diet).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: no fabricated studies or numbers; accurate rabbit dental biology (continuously growing elodont teeth, lateral grinding on fibrous hay) and safe treat guidance; EN/ZH aligned."
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "durations": {
+    "zh": 46.29,
+    "en": 36.83
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\rabbit-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\rabbit-en.mp4"
+  },
+  "qa_sheets": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\qa_zh.jpg",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\qa_en.jpg"
+  },
+  "titles": {
+    "youtube_title": "Why Carrots Are Actually Candy to a Rabbit",
+    "youtube_description": "Cartoons make it look like rabbits live on carrots, but carrots are packed with natural sugar. Even wilder: a rabbit's teeth never stop growing, so they need rough, fibrous hay to grind sideways and file those teeth down. Try it: next time you see a rabbit eating hay, watch its lower jaw move side-to-side—and keep carrots as a tiny occasional treat.",
+    "youtube_tags": [
+      "shorts",
+      "rabbitfacts",
+      "bunnycare",
+      "animalfacts",
+      "rabbits",
+      "petfacts"
+    ],
+    "douyin_title": "兔子其实不该天天吃胡萝卜！原因竟然和牙齿有关",
+    "douyin_desc": "动画片把我们都骗了！胡萝卜天然糖分太高，对兔子更像糖果；而且兔子牙齿一辈子都在长，必须靠粗糙干草横向磨牙才能磨平。你小时候是不是也以为兔子主食就是胡萝卜？",
+    "kuaishou_desc": "【胡萝卜对兔子其实更像糖果！】动画片里兔子天天抱大胡萝卜啃，可野外兔子大部分时间都在吃青草！原因很硬核：1.胡萝卜天然糖分太高，兔子脆弱的肠道扛不住天天吃；2.兔子牙齿一辈子都在长，从不停止；3.只有粗纤维干草能逼着下巴横向磨牙把牙磨平。下次看兔子吃草记得盯紧它的下巴，胡萝卜只适合偶尔切一小片当零食！你小时候也被动画片骗了吗？",
+    "zh_tags": [
+      "动物冷知识",
+      "兔子冷知识",
+      "萌宠科普",
+      "养兔知识",
+      "涨知识"
+    ],
+    "pinned_comment_en": "Be honest—did cartoons convince you that rabbits eat carrots all day too?",
+    "pinned_comment_zh": "说实话，你小时候是不是也被动画片骗了，以为兔子主食就是胡萝卜？评论区举个手～"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "Carrots are basically candy to a rabbit.",
+      "zh": "胡萝卜对兔子来说，其实更像糖果。",
+      "emphasis_en": "basically candy",
+      "emphasis_zh": "更像糖果",
+      "visual": "Close-up of a cute domestic rabbit sniffing a bright orange carrot slice with curious eyes",
+      "must_show": "rabbit face and carrot",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_00.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 close-up of brown domestic rabbit sniffing bright orange carrot slice on wood table (stock candidates were green-screen or lacked carrots).",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "Cartoons show bunnies munching giant carrots all day, every single day.",
+      "zh": "动画片里，兔子总是一整天抱着大胡萝卜啃。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium close-up of a fluffy rabbit nibbling eagerly on a whole orange carrot",
+      "must_show": "rabbit munching a carrot",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_01.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 photo of fluffy white-and-tan rabbit holding and munching a whole orange carrot with leafy top.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "Yet wild rabbits rarely dig up roots—they spend hours grazing on grass.",
+      "zh": "可野外的兔子很少刨根茎吃，它们大部分时间都在嚼青草。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Wide outdoor shot of a wild brown rabbit calmly grazing on green meadow grass",
+      "must_show": "wild rabbit eating grass outdoors",
+      "framing": "wide",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_120231_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #120231 (14s) real footage of wild brown baby rabbit grazing in lush green grass; full head and body stay centered inside 9:16 crop.",
+        "clip": {
+          "source": "pixabay",
+          "id": "120231",
+          "page_url": "https://pixabay.com/videos/id-120231/",
+          "author": "scitech",
+          "tags": "rabbit, bunny, baby rabbit, wild animal, mammal, lagomorph, grass, grazing, nibbling, eating, close-up, wildlife, nature, spring, green, fur, ear, meadow, cute, juvenile, brown",
+          "duration": 14.0,
+          "width": 1366,
+          "height": 635,
+          "preview_url": "https://cdn.pixabay.com/video/2022/06/13/120231-720504861_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/06/13/120231-720504861_large.mp4",
+          "hd_width": 2048,
+          "hd_height": 953,
+          "query": "wild rabbit eating grass"
+        },
+        "focus_time": 7.0,
+        "subject_x": 0.44,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 4,
+      "role": "explanation",
+      "en": "Carrots pack far more natural sugar than a rabbit's delicate gut expects.",
+      "zh": "胡萝卜的天然糖分太高，兔子脆弱的肠道根本扛不住天天吃。",
+      "emphasis_en": "natural sugar",
+      "emphasis_zh": "天然糖分太高",
+      "visual": "Close-up of fresh sliced orange carrots next to a curious rabbit looking down at them",
+      "must_show": "rabbit near carrots",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_03.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 close-up of soft-grey rabbit curiously inspecting glistening cut orange carrot chunks.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "Even more surprising: a rabbit's teeth never stop growing its entire life.",
+      "zh": "更关键的是，兔子的牙齿一辈子都在长，从不停止。",
+      "emphasis_en": "never stop growing",
+      "emphasis_zh": "一辈子都在长",
+      "visual": "Macro close-up of a rabbit's mouth and front incisor teeth visible while nibbling",
+      "must_show": "rabbit front teeth and muzzle",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_04.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 macro close-up clearly showing rabbit's two white front incisor teeth mid-nibble on a green stem.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "Tough, fibrous hay forces their jaw to grind sideways and file those teeth down.",
+      "zh": "只有粗糙的干草，才能逼着它横向磨牙，把牙齿磨平。",
+      "emphasis_en": "grind sideways",
+      "emphasis_zh": "横向磨牙",
+      "visual": "Close-up of a rabbit chewing long dry golden hay stalks",
+      "must_show": "rabbit eating dry hay",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_113202_hd.mp4",
+        "score": 8,
+        "reason": "Pixabay #113202 (2560x1440) crisp close-up of brown rabbit chewing dry golden hay right beside a hay rack.",
+        "clip": {
+          "source": "pixabay",
+          "id": "113202",
+          "page_url": "https://pixabay.com/videos/id-113202/",
+          "author": "RoyBuri",
+          "tags": "rabbit, bunny, mammal, pet, animal, fur, ear, hay, straw, cage, hutch, nest, group, young animal, brown, white, resting, nuzzling, close-up, domestic animal, wire enclosure, cute",
+          "duration": 10.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2022/04/07/113202-697220696_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/04/07/113202-697220696_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "bunny hay"
+        },
+        "focus_time": 5.0,
+        "subject_x": 0.6,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 7,
+      "role": "try_it",
+      "en": "Next time you watch a rabbit eat hay, look closely at its lower jaw.",
+      "zh": "下次看兔子吃草时，凑近盯一下它的下巴。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Side-angle close-up of a rabbit's cheek and lower jaw while chewing leafy grass or hay",
+      "must_show": "rabbit side face and lower jaw chewing",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_204411_hd.mp4",
+        "score": 9,
+        "reason": "Pixabay #204411 (2560x1440) sharp macro close-up of lop-eared rabbit's face and lower jaw actively chewing.",
+        "clip": {
+          "source": "pixabay",
+          "id": "204411",
+          "page_url": "https://pixabay.com/videos/id-204411/",
+          "author": "19168820",
+          "tags": "rabbit, bunny, lop-eared, chewing, nibbling, eating, nose, whisker, fur, ear, muzzle, mammal, animal, pet, close-up, portrait, brown, gray, cute, face, eye, domestic",
+          "duration": 6.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2024/03/16/204411-924209338_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2024/03/16/204411-924209338_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "rabbit chewing close up"
+        },
+        "focus_time": 3.0,
+        "subject_x": 0.38,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Notice that smooth side-to-side chewing motion—and keep sweet carrots as a tiny treat.",
+      "zh": "你会看到它左右平磨的动作，胡萝卜只适合偶尔切一小片当零食。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Warm medium shot of a hand offering a tiny coin-sized carrot slice to a rabbit surrounded by leafy greens and hay",
+      "must_show": "rabbit with tiny carrot piece and leafy greens or hay",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_07.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 candid shot of hand offering tiny coin-sized carrot slice beside abundant timothy hay and leafy herbs.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 9,
+      "role": "question",
+      "en": "Did cartoons trick you into thinking rabbits live on carrots too?",
+      "zh": "你小时候是不是也被动画片骗了，以为兔子主食就是胡萝卜？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Adorable front-facing portrait of a curious rabbit looking straight into the camera with ears perked up",
+      "must_show": "rabbit face looking at camera with perked ears",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_rabbit_deep\\_work\\still_08.jpg",
+        "score": 10,
+        "reason": "Antigravity Nano Banana 9:16 front-facing curious portrait of rabbit with perked ears looking straight at camera.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 13.95,
+          "mood": "suspense"
+        },
+        {
+          "start": 13.95,
+          "end": 30.32,
+          "mood": "curious"
+        },
+        {
+          "start": 30.32,
+          "end": 46.29,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 1.94,
+          "kind": "pop"
+        },
+        {
+          "time": 3.62,
+          "kind": "whoosh"
+        },
+        {
+          "time": 13.95,
+          "kind": "riser"
+        },
+        {
+          "time": 14.59,
+          "kind": "pop"
+        },
+        {
+          "time": 21.7,
+          "kind": "pop"
+        },
+        {
+          "time": 27.23,
+          "kind": "pop"
+        },
+        {
+          "time": 30.2,
+          "kind": "whoosh"
+        },
+        {
+          "time": 40.39,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 11.24,
+          "mood": "suspense"
+        },
+        {
+          "start": 11.24,
+          "end": 24.35,
+          "mood": "curious"
+        },
+        {
+          "start": 24.35,
+          "end": 36.83,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 0.69,
+          "kind": "pop"
+        },
+        {
+          "time": 2.7,
+          "kind": "whoosh"
+        },
+        {
+          "time": 11.24,
+          "kind": "riser"
+        },
+        {
+          "time": 12.46,
+          "kind": "pop"
+        },
+        {
+          "time": 17.53,
+          "kind": "pop"
+        },
+        {
+          "time": 21.81,
+          "kind": "pop"
+        },
+        {
+          "time": 24.23,
+          "kind": "whoosh"
+        },
+        {
+          "time": 33.17,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 1.59,
+        "text": "胡萝卜对兔子来说",
+        "emphasis": false
+      },
+      {
+        "start": 1.59,
+        "end": 1.94,
+        "text": "其实",
+        "emphasis": false
+      },
+      {
+        "start": 1.94,
+        "end": 2.93,
+        "text": "更像糖果",
+        "emphasis": true
+      },
+      {
+        "start": 3.83,
+        "end": 4.99,
+        "text": "动画片里",
+        "emphasis": false
+      },
+      {
+        "start": 4.99,
+        "end": 6.42,
+        "text": "兔子总是一整天抱",
+        "emphasis": false
+      },
+      {
+        "start": 6.42,
+        "end": 7.49,
+        "text": "着大胡萝卜啃",
+        "emphasis": false
+      },
+      {
+        "start": 8.24,
+        "end": 9.81,
+        "text": "可野外的兔子很少",
+        "emphasis": false
+      },
+      {
+        "start": 9.81,
+        "end": 10.89,
+        "text": "刨根茎吃",
+        "emphasis": false
+      },
+      {
+        "start": 10.89,
+        "end": 12.2,
+        "text": "它们大部分时间都",
+        "emphasis": false
+      },
+      {
+        "start": 12.2,
+        "end": 13.16,
+        "text": "在嚼青草",
+        "emphasis": false
+      },
+      {
+        "start": 14.04,
+        "end": 14.59,
+        "text": "胡萝卜的",
+        "emphasis": false
+      },
+      {
+        "start": 14.59,
+        "end": 16.04,
+        "text": "天然糖分太高",
+        "emphasis": true
+      },
+      {
+        "start": 16.04,
+        "end": 17.26,
+        "text": "兔子脆弱的肠道",
+        "emphasis": false
+      },
+      {
+        "start": 17.26,
+        "end": 18.81,
+        "text": "根本扛不住天天吃",
+        "emphasis": false
+      },
+      {
+        "start": 19.56,
+        "end": 20.68,
+        "text": "更关键的是",
+        "emphasis": false
+      },
+      {
+        "start": 20.68,
+        "end": 21.7,
+        "text": "兔子的牙齿",
+        "emphasis": false
+      },
+      {
+        "start": 21.7,
+        "end": 22.82,
+        "text": "一辈子都在长",
+        "emphasis": true
+      },
+      {
+        "start": 22.82,
+        "end": 23.9,
+        "text": "从不停止",
+        "emphasis": false
+      },
+      {
+        "start": 24.64,
+        "end": 26.13,
+        "text": "只有粗糙的干草",
+        "emphasis": false
+      },
+      {
+        "start": 26.13,
+        "end": 27.23,
+        "text": "才能逼着它",
+        "emphasis": false
+      },
+      {
+        "start": 27.23,
+        "end": 28.31,
+        "text": "横向磨牙",
+        "emphasis": true
+      },
+      {
+        "start": 28.31,
+        "end": 29.53,
+        "text": "把牙齿磨平",
+        "emphasis": false
+      },
+      {
+        "start": 30.42,
+        "end": 32.05,
+        "text": "下次看兔子吃草时",
+        "emphasis": false
+      },
+      {
+        "start": 32.05,
+        "end": 32.92,
+        "text": "凑近盯一下它的",
+        "emphasis": false
+      },
+      {
+        "start": 32.92,
+        "end": 33.56,
+        "text": "下巴",
+        "emphasis": false
+      },
+      {
+        "start": 34.3,
+        "end": 35.35,
+        "text": "你会看到它",
+        "emphasis": false
+      },
+      {
+        "start": 35.35,
+        "end": 36.87,
+        "text": "左右平磨的动作",
+        "emphasis": false
+      },
+      {
+        "start": 36.87,
+        "end": 38.18,
+        "text": "胡萝卜只适合偶尔",
+        "emphasis": false
+      },
+      {
+        "start": 38.18,
+        "end": 39.72,
+        "text": "切一小片当零食",
+        "emphasis": false
+      },
+      {
+        "start": 40.61,
+        "end": 42.08,
+        "text": "你小时候是不是也",
+        "emphasis": false
+      },
+      {
+        "start": 42.08,
+        "end": 43.32,
+        "text": "被动画片骗了",
+        "emphasis": false
+      },
+      {
+        "start": 43.32,
+        "end": 44.53,
+        "text": "以为兔子主食就是",
+        "emphasis": false
+      },
+      {
+        "start": 44.53,
+        "end": 45.33,
+        "text": "胡萝卜",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 0.69,
+        "text": "Carrots are",
+        "emphasis": false
+      },
+      {
+        "start": 0.69,
+        "end": 1.59,
+        "text": "BASICALLY CANDY",
+        "emphasis": true
+      },
+      {
+        "start": 1.59,
+        "end": 2.49,
+        "text": "to a rabbit",
+        "emphasis": false
+      },
+      {
+        "start": 2.92,
+        "end": 4.14,
+        "text": "Cartoons show bunnies munching",
+        "emphasis": false
+      },
+      {
+        "start": 4.14,
+        "end": 5.33,
+        "text": "giant carrots all day",
+        "emphasis": false
+      },
+      {
+        "start": 5.33,
+        "end": 6.36,
+        "text": "every single day",
+        "emphasis": false
+      },
+      {
+        "start": 6.64,
+        "end": 7.94,
+        "text": "Yet wild rabbits rarely",
+        "emphasis": false
+      },
+      {
+        "start": 7.94,
+        "end": 8.92,
+        "text": "dig up roots they",
+        "emphasis": false
+      },
+      {
+        "start": 8.92,
+        "end": 10.09,
+        "text": "spend hours grazing on",
+        "emphasis": false
+      },
+      {
+        "start": 10.09,
+        "end": 10.91,
+        "text": "grass",
+        "emphasis": false
+      },
+      {
+        "start": 11.34,
+        "end": 12.46,
+        "text": "Carrots pack far more",
+        "emphasis": false
+      },
+      {
+        "start": 12.46,
+        "end": 13.22,
+        "text": "NATURAL SUGAR",
+        "emphasis": true
+      },
+      {
+        "start": 13.22,
+        "end": 14.18,
+        "text": "than a rabbit's delicate",
+        "emphasis": false
+      },
+      {
+        "start": 14.18,
+        "end": 15.24,
+        "text": "gut expects",
+        "emphasis": false
+      },
+      {
+        "start": 15.51,
+        "end": 16.82,
+        "text": "Even more surprising",
+        "emphasis": false
+      },
+      {
+        "start": 16.82,
+        "end": 17.53,
+        "text": "a rabbit's teeth",
+        "emphasis": false
+      },
+      {
+        "start": 17.53,
+        "end": 18.34,
+        "text": "NEVER STOP GROWING",
+        "emphasis": true
+      },
+      {
+        "start": 18.34,
+        "end": 19.55,
+        "text": "its entire life",
+        "emphasis": false
+      },
+      {
+        "start": 19.82,
+        "end": 20.44,
+        "text": "Tough",
+        "emphasis": false
+      },
+      {
+        "start": 20.44,
+        "end": 21.49,
+        "text": "fibrous hay forces their",
+        "emphasis": false
+      },
+      {
+        "start": 21.49,
+        "end": 21.81,
+        "text": "jaw to",
+        "emphasis": false
+      },
+      {
+        "start": 21.81,
+        "end": 22.61,
+        "text": "GRIND SIDEWAYS",
+        "emphasis": true
+      },
+      {
+        "start": 22.61,
+        "end": 23.45,
+        "text": "and file those teeth",
+        "emphasis": false
+      },
+      {
+        "start": 23.45,
+        "end": 24.04,
+        "text": "down",
+        "emphasis": false
+      },
+      {
+        "start": 24.45,
+        "end": 25.2,
+        "text": "Next time you watch",
+        "emphasis": false
+      },
+      {
+        "start": 25.2,
+        "end": 26.28,
+        "text": "a rabbit eat hay",
+        "emphasis": false
+      },
+      {
+        "start": 26.28,
+        "end": 27.06,
+        "text": "look closely at its",
+        "emphasis": false
+      },
+      {
+        "start": 27.06,
+        "end": 27.9,
+        "text": "lower jaw",
+        "emphasis": false
+      },
+      {
+        "start": 28.19,
+        "end": 29.8,
+        "text": "Notice that smooth side-to-side",
+        "emphasis": false
+      },
+      {
+        "start": 29.8,
+        "end": 31.06,
+        "text": "chewing motion and keep",
+        "emphasis": false
+      },
+      {
+        "start": 31.06,
+        "end": 32.0,
+        "text": "sweet carrots as a",
+        "emphasis": false
+      },
+      {
+        "start": 32.0,
+        "end": 32.97,
+        "text": "tiny treat",
+        "emphasis": false
+      },
+      {
+        "start": 33.39,
+        "end": 34.37,
+        "text": "Did cartoons trick you",
+        "emphasis": false
+      },
+      {
+        "start": 34.37,
+        "end": 35.38,
+        "text": "into thinking rabbits live",
+        "emphasis": false
+      },
+      {
+        "start": 35.38,
+        "end": 36.35,
+        "text": "on carrots too",
+        "emphasis": false
+      }
+    ]
+  }
+}

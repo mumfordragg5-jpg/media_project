@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_00_1797780174587.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 close-up of brown domestic rabbit sniffing bright orange carrot slice on wood table (stock candidates were green-screen or lacked carrots)."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_01_v2_1797780183258.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 photo of fluffy white-and-tan rabbit holding and munching a whole orange carrot with leafy top."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 2,
+    "score": 9,
+    "focus_time": 7.0,
+    "subject_x": 0.44,
+    "reason": "Pixabay #120231 (14s) real footage of wild brown baby rabbit grazing in lush green grass; full head and body stay centered inside 9:16 crop."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_03_v2_1797780191534.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 close-up of soft-grey rabbit curiously inspecting glistening cut orange carrot chunks."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_04_v3_1797780206353.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 macro close-up clearly showing rabbit's two white front incisor teeth mid-nibble on a green stem."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 4,
+    "score": 8,
+    "focus_time": 5.0,
+    "subject_x": 0.6,
+    "reason": "Pixabay #113202 (2560x1440) crisp close-up of brown rabbit chewing dry golden hay right beside a hay rack."
+  },
+  {
+    "kind": "video",
+    "candidate_index": 1,
+    "score": 9,
+    "focus_time": 3.0,
+    "subject_x": 0.38,
+    "reason": "Pixabay #204411 (2560x1440) sharp macro close-up of lop-eared rabbit's face and lower jaw actively chewing."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_07_1797780172083.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 candid shot of hand offering tiny coin-sized carrot slice beside abundant timothy hay and leafy herbs."
+  },
+  {
+    "kind": "kenburns",
+    "still_path": "C:/Users/wang/.gemini/antigravity/brain/09a44a4d-e63b-4d44-9708-1809c582d88f/still_08_1797780164844.jpg",
+    "score": 10,
+    "reason": "Antigravity Nano Banana 9:16 front-facing curious portrait of rabbit with perked ears looking straight at camera."
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "animal_en": "rabbit",
+  "animal_zh": "兔子",
+  "angle": "Carrots are too sugary to be a rabbit's main diet; rabbits have continuously growing teeth and need rough fibrous hay to grind them down.",
+  "topic_key": "rabbit-carrots-are-candy-teeth-grow-forever",
+  "evidence": {
+    "type": "observation",
+    "citation": "Veterinary & lagomorph dental physiology consensus (elodont continuously growing teeth; high-fiber grass/hay diet).",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": true,
+    "notes": "Self-verified by Antigravity: no fabricated studies or numbers; accurate rabbit dental biology (continuously growing elodont teeth, lateral grinding on fibrous hay) and safe treat guidance; EN/ZH aligned."
+  },
+  "lines": [
+    {
+      "role": "hook",
+      "en": "Carrots are basically candy to a rabbit.",
+      "zh": "胡萝卜对兔子来说，其实更像糖果。",
+      "emphasis_en": "basically candy",
+      "emphasis_zh": "更像糖果",
+      "visual": "Close-up of a cute domestic rabbit sniffing a bright orange carrot slice with curious eyes",
+      "must_show": "rabbit face and carrot",
+      "framing": "close-up",
+      "queries": [
+        "rabbit eating carrot",
+        "bunny carrot close up",
+        "rabbit carrot",
+        "cute rabbit face"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up photograph of a fluffy brown domestic rabbit sniffing a fresh bright orange carrot on a wooden tabletop, soft natural window light, crisp fur and whisker detail, centered subject, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "Cartoons show bunnies munching giant carrots all day, every single day.",
+      "zh": "动画片里，兔子总是一整天抱着大胡萝卜啃。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium close-up of a fluffy rabbit nibbling eagerly on a whole orange carrot",
+      "must_show": "rabbit munching a carrot",
+      "framing": "medium",
+      "queries": [
+        "bunny eating carrot",
+        "rabbit eating carrot close up",
+        "white rabbit carrot",
+        "rabbit eating"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 medium close-up of a fluffy white-and-tan rabbit sitting upright holding and nibbling a large fresh orange carrot with green leafy top in bright natural daylight, centered framing, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "observation",
+      "en": "Yet wild rabbits rarely dig up roots—they spend hours grazing on grass.",
+      "zh": "可野外的兔子很少刨根茎吃，它们大部分时间都在嚼青草。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Wide outdoor shot of a wild brown rabbit calmly grazing on green meadow grass",
+      "must_show": "wild rabbit eating grass outdoors",
+      "framing": "wide",
+      "queries": [
+        "wild rabbit eating grass",
+        "rabbit grazing meadow",
+        "brown rabbit grass",
+        "rabbit in field"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 wildlife photograph of a wild brown rabbit calmly grazing on lush green meadow grass in soft morning sunlight, natural shallow depth of field, centered subject, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Carrots pack far more natural sugar than a rabbit's delicate gut expects.",
+      "zh": "胡萝卜的天然糖分太高，兔子脆弱的肠道根本扛不住天天吃。",
+      "emphasis_en": "natural sugar",
+      "emphasis_zh": "天然糖分太高",
+      "visual": "Close-up of fresh sliced orange carrots next to a curious rabbit looking down at them",
+      "must_show": "rabbit near carrots",
+      "framing": "close-up",
+      "queries": [
+        "rabbit carrots",
+        "bunny sniffing carrot",
+        "rabbit food vegetables",
+        "rabbit close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of a small grey domestic rabbit looking curiously at freshly cut bright orange carrot chunks glistening with natural moisture on a clean wooden surface, soft daylight, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Even more surprising: a rabbit's teeth never stop growing its entire life.",
+      "zh": "更关键的是，兔子的牙齿一辈子都在长，从不停止。",
+      "emphasis_en": "never stop growing",
+      "emphasis_zh": "一辈子都在长",
+      "visual": "Macro close-up of a rabbit's mouth and front incisor teeth visible while nibbling",
+      "must_show": "rabbit front teeth and muzzle",
+      "framing": "close-up",
+      "queries": [
+        "rabbit teeth close up",
+        "rabbit mouth chewing",
+        "bunny nose mouth close up",
+        "rabbit chewing close up"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 macro close-up of a cute domestic rabbit mid-nibble with its two clean white front incisor teeth clearly visible beneath its pink nose and whiskers, warm natural light, sharp focus, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "explanation",
+      "en": "Tough, fibrous hay forces their jaw to grind sideways and file those teeth down.",
+      "zh": "只有粗糙的干草，才能逼着它横向磨牙，把牙齿磨平。",
+      "emphasis_en": "grind sideways",
+      "emphasis_zh": "横向磨牙",
+      "visual": "Close-up of a rabbit chewing long dry golden hay stalks",
+      "must_show": "rabbit eating dry hay",
+      "framing": "close-up",
+      "queries": [
+        "rabbit eating hay",
+        "bunny hay",
+        "rabbit straw eating",
+        "rabbit chewing grass"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 close-up of a brown-and-white domestic rabbit vigorously chewing long stalks of coarse golden-green timothy hay, crisp texture of hay strands sticking out from its mouth, natural daylight, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Next time you watch a rabbit eat hay, look closely at its lower jaw.",
+      "zh": "下次看兔子吃草时，凑近盯一下它的下巴。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Side-angle close-up of a rabbit's cheek and lower jaw while chewing leafy grass or hay",
+      "must_show": "rabbit side face and lower jaw chewing",
+      "framing": "close-up",
+      "queries": [
+        "rabbit chewing close up",
+        "bunny eating grass close up",
+        "rabbit face eating",
+        "rabbit eating leaves"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 side-profile close-up of a fluffy rabbit chewing long blades of grass and hay, focusing clearly on its rounded cheek and lower jaw moving sideways, sunlit indoor/garden setting, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "try_it",
+      "en": "Notice that smooth side-to-side chewing motion—and keep sweet carrots as a tiny treat.",
+      "zh": "你会看到它左右平磨的动作，胡萝卜只适合偶尔切一小片当零食。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Warm medium shot of a hand offering a tiny coin-sized carrot slice to a rabbit surrounded by leafy greens and hay",
+      "must_show": "rabbit with tiny carrot piece and leafy greens or hay",
+      "framing": "medium",
+      "queries": [
+        "hand feeding rabbit",
+        "rabbit eating leafy greens",
+        "pet rabbit vegetables",
+        "feeding bunny"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 medium shot of a person's hand gently offering a tiny coin-sized thin slice of orange carrot to a happy pet rabbit sitting beside a generous pile of fresh green timothy hay and leafy herbs on a cozy rug, natural light, no text",
+      "animal_sound": "none"
+    },
+    {
+      "role": "question",
+      "en": "Did cartoons trick you into thinking rabbits live on carrots too?",
+      "zh": "你小时候是不是也被动画片骗了，以为兔子主食就是胡萝卜？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Adorable front-facing portrait of a curious rabbit looking straight into the camera with ears perked up",
+      "must_show": "rabbit face looking at camera with perked ears",
+      "framing": "close-up",
+      "queries": [
+        "cute rabbit looking at camera",
+        "bunny portrait close up",
+        "rabbit ears close up",
+        "cute bunny face"
+      ],
+      "still_prompt": "Candid photorealistic vertical 9:16 portrait of an adorable fluffy rabbit sitting upright looking directly into the camera with bright expressive eyes and tall perked ears, soft warm bokeh background, no text",
+      "animal_sound": "none"
+    }
+  ],
+  "_animal": "rabbit"
+}
