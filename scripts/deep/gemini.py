@@ -56,8 +56,10 @@ def generate_json(prompt: str | list, model: str | None = None, temperature: flo
             return _parse_json(response.text)
         except Exception as exc:  # network, quota, bad JSON
             last = exc
-            log(f"[warn] gemini {model} attempt {attempt}/{RETRIES}: {str(exc)[:200]}")
-            time.sleep(2 * attempt)
+            msg = str(exc)
+            log(f"[warn] gemini {model} attempt {attempt}/{RETRIES}: {msg[:200]}")
+            delay = 6 * attempt if "429" in msg or "RESOURCE_EXHAUSTED" in msg else 2 * attempt
+            time.sleep(delay)
     raise RuntimeError(f"Gemini call failed: {last}")
 
 
@@ -81,6 +83,7 @@ Score 0-10 how well the clip supports THIS narration line:
 4  = right animal but the required detail/action is not visible (generic shot).
 0  = wrong animal, no animal, or misleading.
 Deduct 3 if there is burned-in text, logo or watermark. Deduct 2 if blurry or very dark.
+Deduct 3 if the required animal/subject is missing from any of the frames (e.g. runs out of frame), since the clip will be cropped vertically to 9:16.
 Score 0 if any other animal species is the main subject.
 
 Reply JSON only: {{"score": <int 0-10>, "animal_ok": <bool>, "shows_required": <bool>,
@@ -125,7 +128,7 @@ def generate_image(prompt: str, aspect: str = "9:16") -> bytes | None:
     from google.genai import types
 
     models = CFG["llm"].get("image_models") or [CFG["llm"].get("image_model")]
-    for attempt, model in enumerate([m for m in models for _ in range(2)], 1):
+    for attempt, model in enumerate([m for m in models for _ in range(3)], 1):
         try:
             with _client() as client:
                 response = client.models.generate_content(
@@ -136,12 +139,15 @@ def generate_image(prompt: str, aspect: str = "9:16") -> bytes | None:
                         image_config=types.ImageConfig(aspect_ratio=aspect),
                     ),
                 )
-            for part in response.candidates[0].content.parts:
+            cands = getattr(response, "candidates", None) or []
+            parts = getattr(getattr(cands[0], "content", None), "parts", None) if cands else None
+            for part in parts or []:
                 if part.inline_data and part.inline_data.data:
                     return part.inline_data.data
+            raise RuntimeError("response contained no image data")
         except Exception as exc:
             log(f"[warn] image gen {model} attempt {attempt}: {str(exc)[:200]}")
-            time.sleep(2)
+            time.sleep(2.5)
     return None
 
 

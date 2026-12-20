@@ -4,8 +4,8 @@
 [llm]
 # Script, storyboard, fact check and titles.
 script_model = "gemini-4-neon"
-# Frame relevance scoring (vision). Neon also works; a flash model is faster.
-vision_model = "gemini-4-neon"
+# Frame relevance scoring (vision). Flash is faster and avoids spend-cap rate limits on bulk scoring.
+vision_model = "gemini-3.5-flash"
 # Ken Burns fallback stills (AI close-up when no stock clip passes).
 image_models = ["gemini-nano-banana-3", "gemini-3.1-flash-image"]
 # Background music generation when assets/bgm/<mood>/ is empty.

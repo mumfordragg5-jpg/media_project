@@ -1,0 +1,1156 @@
+{
+  "mode": "deep",
+  "animal_en": "dog",
+  "animal_zh": "狗",
+  "angle": "Dogs wag their tails wider to the right when happy and shift the wag to the left when nervous or cautious.",
+  "topic_key": "dog-tail-wag-direction",
+  "evidence": {
+    "type": "study",
+    "citation": "Quaranta, Siniscalchi, & Vallortigara, Current Biology, 2007",
+    "confidence": 10
+  },
+  "fact_check": {
+    "ok": false,
+    "notes": "Quaranta et al. (2007) is real, but dogs were filmed from above, wagging is a bias, and unfamiliar humans still triggered right wags (unfamiliar dominant dogs triggered left). Fixed overstatements and EN/ZH mismatches.",
+    "fixed_lines": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+    ]
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "durations": {
+    "zh": 48.66,
+    "en": 38.17
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\dog-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\dog-en.mp4"
+  },
+  "titles": {
+    "youtube_title": "Does Your Dog Wag Left or Right? Here's What It Means",
+    "youtube_description": "Dogs tend to wag wider to the right when happy and noticeably to the left when feeling cautious. Because each half of a dog's brain handles different emotions and controls muscles on the opposite side, seeing their owner pulls the wag right while facing an unfamiliar dominant dog steers it left.\n\nTry it: Watch your dog from behind while a family member offers a favorite treat, then compare when they spot an unfamiliar dog through a window.",
+    "youtube_tags": [
+      "shorts",
+      "dog behavior",
+      "dog tail wagging",
+      "animal facts",
+      "dogs",
+      "dog body language"
+    ],
+    "douyin_title": "狗狗摇尾巴偏左偏右大不同！原来左右脑在悄悄泄密",
+    "douyin_desc": "原来狗狗摇尾巴还分左右！开心看到主人时尾巴更容易偏右，面对强势陌生狗则会明显偏左，这其实是左右脑侧重不同情绪、控制对侧肌肉的结果。快让家人递块零食，你站背后仔细看看，你家狗子尾巴偏左还是偏右？",
+    "kuaishou_desc": "【狗狗摇尾巴居然还分左右？】你知道吗，狗狗开心和警惕时，尾巴甩动的方向居然不一样！有研究从上方拍摄发现：1.看到主人开心时，尾巴会明显往右边甩得更开；2.面对强势的陌生狗感到警惕时，尾巴会明显偏向左边；3.左脑处理积极情绪并控制右侧肌肉，右脑负责警惕并把尾巴拉向左边。快让家人递喜欢的零食，再对比隔窗看到陌生狗时的反应，站背后仔细看，你家狗子偏向哪一边？",
+    "zh_tags": [
+      "动物冷知识",
+      "狗狗行为",
+      "萌宠科普",
+      "养狗知识",
+      "宠物冷知识"
+    ],
+    "pinned_comment_en": "Try watching from behind during treat time and when they spot an unfamiliar dog through the window—which side did your dog's tail lean toward?",
+    "pinned_comment_zh": "快去站背后测一测！递零食和隔窗看到陌生狗时，你家狗子的尾巴分别是偏左还是偏右？评论区聊聊！"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "Dogs tend to wag wider to the right when happy, and left when cautious.",
+      "zh": "狗狗开心时尾巴偏右摇，警惕紧张时更容易偏左！",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up from behind of a golden retriever's fluffy tail wagging briskly back and forth in bright daylight.",
+      "must_show": "wagging tail",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_00_1.png",
+        "score": 9,
+        "reason": "AI still + Ken Burns: Close-up from behind of a golden retriever's fluffy tail swung to the side in bright daylight.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:37130",
+            "score": 5,
+            "reason": "Wide front shot of short-haired dog with stick; wagging tail is visible in background, not a close-up from behind."
+          },
+          {
+            "clip": "pixabay:203929",
+            "score": 5,
+            "reason": "Wide front shot of a white dog; tail movement is visible, but framing is not a close-up from behind."
+          },
+          {
+            "clip": "pixabay:110228",
+            "score": 4,
+            "reason": "Front close-up of a dog's face; the tail is blurry in the background, not clearly wagging side-to-side."
+          },
+          {
+            "clip": "pixabay:223629",
+            "score": 4,
+            "reason": "Generic wide side shot of a small dog; not a close-up from behind and wagging tail is not clearly shown."
+          },
+          {
+            "clip": "pixabay:109817",
+            "score": 4,
+            "reason": "Front full shot of running dog; not a close-up from behind and does not clearly show tail wagging."
+          },
+          {
+            "clip": "pixabay:14869",
+            "score": 4,
+            "reason": "Wide shot of dog standing still; tail stays curled up without clear wagging, not a close-up."
+          },
+          {
+            "clip": "pixabay:117640",
+            "score": 3,
+            "reason": "Side view walking shot, not close-up from behind; tail poorly framed and dog leaves frame."
+          },
+          {
+            "clip": "pixabay:45144",
+            "score": 3,
+            "reason": "Generic walking shot of a husky; not a close-up from behind and no clear wagging tail."
+          },
+          {
+            "clip": "pixabay:202576",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          },
+          {
+            "clip": "pixabay:251873",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "Researchers filmed dogs from above while showing them people and other animals.",
+      "zh": "有研究从上方拍狗狗，让它们看不同的人和其他动物。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot from behind a yellow Labrador sitting alertly indoors, looking forward across a bright room while its tail rests ready.",
+      "must_show": "dog from behind",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_01_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Clear medium shot from behind and slightly above a yellow Labrador sitting indoors, matching all requirements.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:111928",
+            "score": 6,
+            "reason": "Shows a dog from behind looking forward, but outdoors, closer framing without tail, and not filmed from above."
+          },
+          {
+            "clip": "pixabay:119587",
+            "score": 4,
+            "reason": "Shows a small dog from the front rather than a dog from behind."
+          },
+          {
+            "clip": "pixabay:15305",
+            "score": 4,
+            "reason": "Front close-up of a dog lying down; does not show a dog from behind or sitting alertly."
+          },
+          {
+            "clip": "pixabay:5631",
+            "score": 3,
+            "reason": "Shows a black-and-white dog from the front eating from a bowl, not a dog from behind."
+          },
+          {
+            "clip": "pixabay:251873",
+            "score": 3,
+            "reason": "Shows a brown dog from the front outdoors in snow, not a dog from behind indoors."
+          },
+          {
+            "clip": "pixabay:189876",
+            "score": 1,
+            "reason": "Extreme wide snowy forest shot with tiny distant dog; fails medium indoor framing and required detail."
+          },
+          {
+            "clip": "pixabay:45972",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          },
+          {
+            "clip": "pixabay:200622",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          },
+          {
+            "clip": "pixabay:98827",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          },
+          {
+            "clip": "pixabay:156318",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "Seeing their owner made the tail swing wider to the right.",
+      "zh": "一看到主人，狗狗的尾巴明显往右边甩得更开。",
+      "emphasis_en": "to the right",
+      "emphasis_zh": "往右边甩",
+      "visual": "Medium shot of an excited dog trotting toward its smiling owner at a front door, tail wagging wide and loose toward the right.",
+      "must_show": "dog and owner",
+      "framing": "medium",
+      "animal_sound": "pant",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_02_1.png",
+        "score": 7,
+        "reason": "AI still + Ken Burns: Dog approaches smiling owner with tail swinging right in a park, matching the required action and narration.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 4,
+      "role": "observation",
+      "en": "Facing an unfamiliar dominant dog pulled the wag noticeably to the left.",
+      "zh": "可面对强势的陌生狗，尾巴就会明显偏向左边。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Wide shot in a park of a dog pausing stiffly on a leash, staring warily at a larger unfamiliar dog nearby with its tail angled to the left.",
+      "must_show": "two dogs meeting",
+      "framing": "wide",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_03_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Matches wide shot of two dogs facing each other in park with dog's tail angled to the left.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "Each half of a dog's brain leans toward different emotional responses.",
+      "zh": "这是因为狗狗的左右脑，侧重处理不同的情绪反应。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up portrait of a dog tilting its head curiously toward the camera, eyes bright and ears lifted.",
+      "must_show": "dog head and eyes",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_87875_hd.mp4",
+        "score": 9,
+        "reason": "Close-up shows dog turning curiously toward camera with a slight head tilt and bright, clear eyes.",
+        "clip": {
+          "source": "pixabay",
+          "id": "87875",
+          "page_url": "https://pixabay.com/videos/id-87875/",
+          "author": "avva4yashua",
+          "tags": "dog, puppy, pet, canine, animal, portrait, close-up, head-turn, gaze, alert, floppy-ear, short-haired, brindle, muzzle, outdoor, woodland, bokeh, black-and-white, grayscale, calm",
+          "duration": 15.0,
+          "width": 1920,
+          "height": 1080,
+          "preview_url": "https://cdn.pixabay.com/video/2021/09/09/87875-602894506_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/09/09/87875-602894506_large.mp4",
+          "hd_width": 2560,
+          "hd_height": 1440,
+          "query": "dog head tilt closeup"
+        },
+        "focus_time": 10.5128331,
+        "subject_x": 0.48,
+        "tried": [
+          {
+            "clip": "pixabay:87875",
+            "score": 9,
+            "reason": "Close-up shows dog turning curiously toward camera with a slight head tilt and bright, clear eyes."
+          },
+          {
+            "clip": "pixabay:233673",
+            "score": 8,
+            "reason": "Crisp close-up of dog's head, bright eyes, and lifted ears; turns head rather than tilting curiously."
+          },
+          {
+            "clip": "pixabay:251873",
+            "score": 4,
+            "reason": "Dog looks away in profile instead of tilting head curiously toward camera with bright eyes."
+          },
+          {
+            "clip": "pixabay:22946",
+            "score": 3,
+            "reason": "Close-up dog portrait, but very dark B&W with shadowed eyes, droopy ears, and no curious head tilt."
+          },
+          {
+            "clip": "pixabay:62911",
+            "score": 0,
+            "reason": "Shows a gray wolf in side profile, not a domestic dog tilting its head toward camera."
+          }
+        ],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "The left brain handles positive feelings and controls muscles on the right side.",
+      "zh": "左脑主要处理积极情绪，恰好控制着身体右边的肌肉。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot of a joyful golden retriever trotting happily through green grass in sunshine, mouth open and tail sweeping freely to the right.",
+      "must_show": "happy dog body and tail",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_05_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Joyful golden retriever trotting in green grass with open mouth and tail sweeping to the right.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 7,
+      "role": "explanation",
+      "en": "The right brain handles caution, steering the tail toward the left.",
+      "zh": "右脑负责警惕，自然就把尾巴往左边拉了过去。",
+      "emphasis_en": "right brain",
+      "emphasis_zh": "右脑",
+      "visual": "Medium shot of an alert shepherd standing still outdoors with ears perked forward, watching cautiously into the distance.",
+      "must_show": "alert dog face and posture",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_171030_hd.mp4",
+        "score": 9,
+        "reason": "Alert shepherd outdoors with ears perked forward, watching cautiously; clear face and upper posture, sharp quality.",
+        "clip": {
+          "source": "pixabay",
+          "id": "171030",
+          "page_url": "https://pixabay.com/videos/id-171030/",
+          "author": "brixiv",
+          "tags": "dog, border collie, pet, canine, mammal, animal, portrait, looking, alert, outdoors, dog face, side profile, fur, tricolor, black, white, brown, bokeh, sunlight, nature",
+          "duration": 41.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2023/07/10/171030-844787760_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2023/07/10/171030-844787760_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "serious dog portrait"
+        },
+        "focus_time": 12.462,
+        "subject_x": 0.46,
+        "tried": [
+          {
+            "clip": "pixabay:171030",
+            "score": 9,
+            "reason": "Alert shepherd outdoors with ears perked forward, watching cautiously; clear face and upper posture, sharp quality."
+          },
+          {
+            "clip": "pixabay:251873",
+            "score": 7,
+            "reason": "Alert dog watching cautiously outdoors with clear expression, though a floppy-eared pointer rather than a standing shepherd."
+          },
+          {
+            "clip": "pixabay:87875",
+            "score": 4,
+            "reason": "Black-and-white close-up of a floppy-eared dog; standing posture is hidden and it lacks an alert look."
+          },
+          {
+            "clip": "pixabay:106733",
+            "score": 2,
+            "reason": "Close-up of aggressive barking Rottweiler behind bars; lacks outdoor medium framing and cautious standing posture."
+          },
+          {
+            "clip": "pixabay:45973",
+            "score": 2,
+            "reason": "Very dark indoor close-up of a barking Doberman; lacks outdoor setting, full posture, and cautious alert demeanor."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Watch your dog from behind while a family member offers a favorite treat.",
+      "zh": "让家人给狗子递喜欢的零食，你站背后仔细看它的尾巴。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot from behind a dog in a living room as a person kneels in front offering a biscuit treat, the dog's tail swinging eagerly.",
+      "must_show": "dog getting treat",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_07_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Exact match: clear medium shot from behind a dog in a living room being offered a biscuit treat.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:251873",
+            "score": 4,
+            "reason": "Generic outdoor shot of a dog in snow; missing person, treat, living room, and view from behind."
+          },
+          {
+            "clip": "pixabay:132355",
+            "score": 4,
+            "reason": "Close-up of dog's face only; missing rear view, person, treat, and wagging tail."
+          },
+          {
+            "clip": "pixabay:108132",
+            "score": 4,
+            "reason": "Close-up of a sleepy dog's face; does not show a person, treat, or view from behind."
+          },
+          {
+            "clip": "pixabay:111254",
+            "score": 4,
+            "reason": "Generic front shot of dog lying in a sweater; no rear view, person, or treat shown."
+          },
+          {
+            "clip": "pixabay:5631",
+            "score": 3,
+            "reason": "Front close-up of a dog eating from a bowl; does not show dog from behind or person offering a treat."
+          },
+          {
+            "clip": "pixabay:135025",
+            "score": 3,
+            "reason": "Studio side-profile of dog giving high-five; missing treat, rear view, tail, and living room setting."
+          },
+          {
+            "clip": "pixabay:109611",
+            "score": 3,
+            "reason": "Dog is being petted upside down on a beach; does not show a dog getting a treat from behind."
+          },
+          {
+            "clip": "pixabay:111252",
+            "score": 3,
+            "reason": "Dog is lying upside down in a bed; no person, treat, or view from behind is shown."
+          },
+          {
+            "clip": "pixabay:111250",
+            "score": 3,
+            "reason": "Close-up of dog's face on beach; does not show dog from behind, living room, person, or treat."
+          },
+          {
+            "clip": "pixabay:45973",
+            "score": 2,
+            "reason": "Very dark front close-up of a barking leashed dog; no treat, person, or rear view shown."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 9,
+      "role": "try_it",
+      "en": "Then check again when they spot an unfamiliar dog through a window.",
+      "zh": "再对比一下，它隔窗看到陌生狗时尾巴往哪边偏。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Medium shot from behind a dog standing on a couch peering intensely out a bright window toward the street while its tail twitches stiffly.",
+      "must_show": "dog looking out window",
+      "framing": "medium",
+      "animal_sound": "bark",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-20_dog_deep\\_work\\still_08_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Exact match: clear medium shot from behind a dog standing on a couch looking intensely out a bright window.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:213195",
+            "score": 4,
+            "reason": "Generic shot of two puppies sitting on grass; does not show a dog looking out a window."
+          },
+          {
+            "clip": "pixabay:179837",
+            "score": 4,
+            "reason": "Dogs are outside looking into a house through a glass door, not looking out a window."
+          },
+          {
+            "clip": "pixabay:133959",
+            "score": 4,
+            "reason": "Close-up of two dogs outdoors; does not show a dog on a couch looking out a window."
+          },
+          {
+            "clip": "pixabay:171030",
+            "score": 4,
+            "reason": "Shows an alert dog outdoors from the front, not standing on a couch looking out a window."
+          },
+          {
+            "clip": "pixabay:111254",
+            "score": 4,
+            "reason": "Dog in sweater lying down looking at camera; does not show dog looking out a window."
+          },
+          {
+            "clip": "pixabay:108132",
+            "score": 3,
+            "reason": "Close-up of a sleepy dog facing camera; no window or peering action shown."
+          },
+          {
+            "clip": "pixabay:14869",
+            "score": 3,
+            "reason": "Dog is outdoors on a patio looking at a yard, not indoors peering out a window."
+          },
+          {
+            "clip": "pixabay:45973",
+            "score": 2,
+            "reason": "Right animal, but dark close-up of leashed dog barking indoors; does not show dog looking out a window."
+          },
+          {
+            "clip": "pixabay:237987",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          },
+          {
+            "clip": "pixabay:45144",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 10,
+      "role": "question",
+      "en": "Which side did your dog's tail lean toward?",
+      "zh": "你家狗子的尾巴，刚才偏左还是偏右？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "Close-up of a friendly dog sitting on a sunny lawn, looking back over its shoulder at the camera while its tail wags gently.",
+      "must_show": "dog looking back and tail",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_110228_hd.mp4",
+        "score": 7,
+        "reason": "Close-up of friendly dog on grass with visible moving tail, though facing front rather than looking over shoulder.",
+        "clip": {
+          "source": "pixabay",
+          "id": "110228",
+          "page_url": "https://pixabay.com/videos/id-110228/",
+          "author": "Edward_Everidge",
+          "tags": "dog, pet, canine, animal, mammal, mixed-breed, gray, close-up, portrait, looking-up, attentive, curious, playful, tail-wagging, outdoors, grass, garden, collar, brown-eye, ear",
+          "duration": 14.0,
+          "width": 1280,
+          "height": 720,
+          "preview_url": "https://cdn.pixabay.com/video/2022/03/09/110228-688187404_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2022/03/09/110228-688187404_large.mp4",
+          "hd_width": 1920,
+          "hd_height": 1080,
+          "query": "dog wagging tail sitting"
+        },
+        "focus_time": 4.1941899,
+        "subject_x": 0.45,
+        "tried": [
+          {
+            "clip": "pixabay:110228",
+            "score": 7,
+            "reason": "Close-up of friendly dog on grass with visible moving tail, though facing front rather than looking over shoulder."
+          },
+          {
+            "clip": "pixabay:109817",
+            "score": 4,
+            "reason": "Dog is running forward in full shot; not sitting or looking back over shoulder, though tail is visible."
+          },
+          {
+            "clip": "pixabay:111925",
+            "score": 3,
+            "reason": "Wide shot of a dark dog walking; not a close-up, not sitting, and not looking back."
+          },
+          {
+            "clip": "pixabay:22946",
+            "score": 2,
+            "reason": "Dark black-and-white close-up of a dog's face; no tail visible and not looking back."
+          },
+          {
+            "clip": "pixabay:25094",
+            "score": 0,
+            "reason": "scoring failed: Gemini call failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violatio"
+          }
+        ],
+        "has_audio": false
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 19.82,
+          "mood": "suspense"
+        },
+        {
+          "start": 19.82,
+          "end": 33.73,
+          "mood": "curious"
+        },
+        {
+          "start": 33.73,
+          "end": 48.66,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 5.37,
+          "kind": "whoosh"
+        },
+        {
+          "time": 13.1,
+          "kind": "pop"
+        },
+        {
+          "time": 19.82,
+          "kind": "riser"
+        },
+        {
+          "time": 29.3,
+          "kind": "pop"
+        },
+        {
+          "time": 33.61,
+          "kind": "whoosh"
+        },
+        {
+          "time": 44.08,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 15.91,
+          "mood": "suspense"
+        },
+        {
+          "start": 15.91,
+          "end": 28.33,
+          "mood": "curious"
+        },
+        {
+          "start": 28.33,
+          "end": 38.17,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 4.22,
+          "kind": "whoosh"
+        },
+        {
+          "time": 10.69,
+          "kind": "pop"
+        },
+        {
+          "time": 15.91,
+          "kind": "riser"
+        },
+        {
+          "time": 24.75,
+          "kind": "pop"
+        },
+        {
+          "time": 28.21,
+          "kind": "whoosh"
+        },
+        {
+          "time": 35.44,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": []
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 1.77,
+        "text": "狗狗开心时尾巴偏",
+        "emphasis": false
+      },
+      {
+        "start": 1.77,
+        "end": 2.53,
+        "text": "右摇",
+        "emphasis": false
+      },
+      {
+        "start": 2.53,
+        "end": 3.96,
+        "text": "警惕紧张时更容易",
+        "emphasis": false
+      },
+      {
+        "start": 3.96,
+        "end": 4.68,
+        "text": "偏左",
+        "emphasis": false
+      },
+      {
+        "start": 5.58,
+        "end": 6.81,
+        "text": "有研究从上方拍",
+        "emphasis": false
+      },
+      {
+        "start": 6.81,
+        "end": 7.66,
+        "text": "狗狗",
+        "emphasis": false
+      },
+      {
+        "start": 7.66,
+        "end": 8.49,
+        "text": "让它们看不同的",
+        "emphasis": false
+      },
+      {
+        "start": 8.49,
+        "end": 9.91,
+        "text": "人和其他动物",
+        "emphasis": false
+      },
+      {
+        "start": 10.67,
+        "end": 11.84,
+        "text": "一看到主人",
+        "emphasis": false
+      },
+      {
+        "start": 11.84,
+        "end": 13.1,
+        "text": "狗狗的尾巴明显",
+        "emphasis": false
+      },
+      {
+        "start": 13.1,
+        "end": 13.75,
+        "text": "往右边甩",
+        "emphasis": true
+      },
+      {
+        "start": 13.75,
+        "end": 14.53,
+        "text": "得更开",
+        "emphasis": false
+      },
+      {
+        "start": 15.27,
+        "end": 16.13,
+        "text": "可面对强势的",
+        "emphasis": false
+      },
+      {
+        "start": 16.13,
+        "end": 17.07,
+        "text": "陌生狗",
+        "emphasis": false
+      },
+      {
+        "start": 17.07,
+        "end": 18.33,
+        "text": "尾巴就会明显偏向",
+        "emphasis": false
+      },
+      {
+        "start": 18.33,
+        "end": 19.03,
+        "text": "左边",
+        "emphasis": false
+      },
+      {
+        "start": 19.92,
+        "end": 20.8,
+        "text": "这是因为狗狗的",
+        "emphasis": false
+      },
+      {
+        "start": 20.8,
+        "end": 21.48,
+        "text": "左右脑",
+        "emphasis": false
+      },
+      {
+        "start": 21.48,
+        "end": 22.49,
+        "text": "侧重处理不同的",
+        "emphasis": false
+      },
+      {
+        "start": 22.49,
+        "end": 23.39,
+        "text": "情绪反应",
+        "emphasis": false
+      },
+      {
+        "start": 24.14,
+        "end": 25.43,
+        "text": "左脑主要处理积极",
+        "emphasis": false
+      },
+      {
+        "start": 25.43,
+        "end": 26.19,
+        "text": "情绪",
+        "emphasis": false
+      },
+      {
+        "start": 26.19,
+        "end": 27.5,
+        "text": "恰好控制着身体",
+        "emphasis": false
+      },
+      {
+        "start": 27.5,
+        "end": 28.54,
+        "text": "右边的肌肉",
+        "emphasis": false
+      },
+      {
+        "start": 29.3,
+        "end": 29.74,
+        "text": "右脑",
+        "emphasis": true
+      },
+      {
+        "start": 29.74,
+        "end": 30.75,
+        "text": "负责警惕",
+        "emphasis": false
+      },
+      {
+        "start": 30.75,
+        "end": 31.73,
+        "text": "自然就把尾巴往",
+        "emphasis": false
+      },
+      {
+        "start": 31.73,
+        "end": 32.93,
+        "text": "左边拉了过去",
+        "emphasis": false
+      },
+      {
+        "start": 33.82,
+        "end": 34.88,
+        "text": "让家人给狗子递",
+        "emphasis": false
+      },
+      {
+        "start": 34.88,
+        "end": 36.08,
+        "text": "喜欢的零食",
+        "emphasis": false
+      },
+      {
+        "start": 36.08,
+        "end": 37.71,
+        "text": "你站背后仔细看它",
+        "emphasis": false
+      },
+      {
+        "start": 37.71,
+        "end": 38.49,
+        "text": "的尾巴",
+        "emphasis": false
+      },
+      {
+        "start": 39.24,
+        "end": 40.44,
+        "text": "再对比一下",
+        "emphasis": false
+      },
+      {
+        "start": 40.44,
+        "end": 41.64,
+        "text": "它隔窗看到陌生狗",
+        "emphasis": false
+      },
+      {
+        "start": 41.64,
+        "end": 43.42,
+        "text": "时尾巴往哪边偏",
+        "emphasis": false
+      },
+      {
+        "start": 44.3,
+        "end": 45.82,
+        "text": "你家狗子的尾巴",
+        "emphasis": false
+      },
+      {
+        "start": 45.82,
+        "end": 47.7,
+        "text": "刚才偏左还是偏右",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 1.06,
+        "text": "Dogs tend to wag",
+        "emphasis": false
+      },
+      {
+        "start": 1.06,
+        "end": 1.88,
+        "text": "wider to the right",
+        "emphasis": false
+      },
+      {
+        "start": 1.88,
+        "end": 2.66,
+        "text": "when happy",
+        "emphasis": false
+      },
+      {
+        "start": 2.66,
+        "end": 4.01,
+        "text": "and left when cautious",
+        "emphasis": false
+      },
+      {
+        "start": 4.44,
+        "end": 5.82,
+        "text": "Researchers filmed dogs from",
+        "emphasis": false
+      },
+      {
+        "start": 5.82,
+        "end": 6.77,
+        "text": "above while showing them",
+        "emphasis": false
+      },
+      {
+        "start": 6.77,
+        "end": 8.39,
+        "text": "people and other animals",
+        "emphasis": false
+      },
+      {
+        "start": 8.68,
+        "end": 9.68,
+        "text": "Seeing their owner made",
+        "emphasis": false
+      },
+      {
+        "start": 9.68,
+        "end": 10.69,
+        "text": "the tail swing wider",
+        "emphasis": false
+      },
+      {
+        "start": 10.69,
+        "end": 11.53,
+        "text": "TO THE RIGHT",
+        "emphasis": true
+      },
+      {
+        "start": 11.82,
+        "end": 13.24,
+        "text": "Facing an unfamiliar dominant",
+        "emphasis": false
+      },
+      {
+        "start": 13.24,
+        "end": 14.19,
+        "text": "dog pulled the wag",
+        "emphasis": false
+      },
+      {
+        "start": 14.19,
+        "end": 15.59,
+        "text": "noticeably to the left",
+        "emphasis": false
+      },
+      {
+        "start": 16.01,
+        "end": 16.61,
+        "text": "Each half of a",
+        "emphasis": false
+      },
+      {
+        "start": 16.61,
+        "end": 17.94,
+        "text": "dog's brain leans toward",
+        "emphasis": false
+      },
+      {
+        "start": 17.94,
+        "end": 19.75,
+        "text": "different emotional responses",
+        "emphasis": false
+      },
+      {
+        "start": 20.04,
+        "end": 21.16,
+        "text": "The left brain handles",
+        "emphasis": false
+      },
+      {
+        "start": 21.16,
+        "end": 22.76,
+        "text": "positive feelings and controls",
+        "emphasis": false
+      },
+      {
+        "start": 22.76,
+        "end": 23.58,
+        "text": "muscles on the right",
+        "emphasis": false
+      },
+      {
+        "start": 23.58,
+        "end": 24.29,
+        "text": "side",
+        "emphasis": false
+      },
+      {
+        "start": 24.57,
+        "end": 24.82,
+        "text": "The",
+        "emphasis": false
+      },
+      {
+        "start": 24.75,
+        "end": 25.2,
+        "text": "RIGHT BRAIN",
+        "emphasis": true
+      },
+      {
+        "start": 25.2,
+        "end": 26.29,
+        "text": "handles caution",
+        "emphasis": false
+      },
+      {
+        "start": 26.29,
+        "end": 27.27,
+        "text": "steering the tail toward",
+        "emphasis": false
+      },
+      {
+        "start": 27.27,
+        "end": 28.01,
+        "text": "the left",
+        "emphasis": false
+      },
+      {
+        "start": 28.43,
+        "end": 29.22,
+        "text": "Watch your dog from",
+        "emphasis": false
+      },
+      {
+        "start": 29.22,
+        "end": 30.26,
+        "text": "behind while a family",
+        "emphasis": false
+      },
+      {
+        "start": 30.26,
+        "end": 31.33,
+        "text": "member offers a favorite",
+        "emphasis": false
+      },
+      {
+        "start": 31.33,
+        "end": 31.99,
+        "text": "treat",
+        "emphasis": false
+      },
+      {
+        "start": 32.26,
+        "end": 33.06,
+        "text": "Then check again when",
+        "emphasis": false
+      },
+      {
+        "start": 33.06,
+        "end": 34.08,
+        "text": "they spot an unfamiliar",
+        "emphasis": false
+      },
+      {
+        "start": 34.08,
+        "end": 35.24,
+        "text": "dog through a window",
+        "emphasis": false
+      },
+      {
+        "start": 35.66,
+        "end": 36.32,
+        "text": "Which side did your",
+        "emphasis": false
+      },
+      {
+        "start": 36.32,
+        "end": 37.69,
+        "text": "dog's tail lean toward",
+        "emphasis": false
+      }
+    ]
+  }
+}
