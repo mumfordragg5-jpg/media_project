@@ -149,11 +149,11 @@ def load_sfx(path: Path) -> np.ndarray:
 
 # ---------------------------------------------------------------- BGM
 
-def ensure_bgm(mood: str) -> Path | None:
+def ensure_bgm(mood: str, allow_api: bool = True) -> Path | None:
     folder = BGM_DIR / mood
     folder.mkdir(parents=True, exist_ok=True)
     files = sorted(p for p in folder.iterdir() if p.suffix.lower() in {".mp3", ".wav", ".m4a", ".ogg"})
-    if not files:
+    if not files and allow_api:
         log(f"  [bgm] no '{mood}' track in {folder}, generating one with {CFG['llm'].get('music_model')}")
         result = gemini.generate_music(MOODS[mood])
         if result:
@@ -226,7 +226,7 @@ def voice_envelope(voice: np.ndarray) -> np.ndarray:
 
 def mix(total: float, voice_parts: list[tuple[float, Path]], bgm_segments: list[tuple[float, float, str]],
         sfx_events: list[tuple[float, str]], animal_events: list[tuple[float, np.ndarray]],
-        out_wav: Path) -> dict:
+        out_wav: Path, allow_bgm_api: bool = True) -> dict:
     conf = CFG["audio"]
     n = int(total * SR) + SR
     voice = np.zeros((n, 2), dtype=np.float32)
@@ -240,7 +240,7 @@ def mix(total: float, voice_parts: list[tuple[float, Path]], bgm_segments: list[
     fade = int(SR * 0.6)
     used_tracks = {}
     for idx, (start, end, mood) in enumerate(bgm_segments):
-        path = used_tracks.get(mood) or ensure_bgm(mood)
+        path = used_tracks.get(mood) or ensure_bgm(mood, allow_api=allow_bgm_api)
         if path is None:
             continue
         used_tracks[mood] = path

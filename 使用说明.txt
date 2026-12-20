@@ -1,6 +1,17 @@
-动物冷知识短视频 · 一键生成说明（普通模式 + 深度模式）
+动物冷知识短视频 · 一键生成说明（普通模式 + 深度模式 + Antigravity 额度版）
 
-【怎么用】
+【一、在 Antigravity 内使用（推荐：0 消耗你的 Gemini API Key 额度）】
+直接在 Antigravity 对话中说：
+- “用 Antigravity 额度生成一条 rabbit 深度视频”
+- “按发布计划用 Antigravity 额度做下一期”
+
+原理：
+- 脚本/分镜/二次事实核查/视觉选片/后置标题 -> 由 Antigravity 自身完成（走 Antigravity 额度）
+- 特写静图兜底 -> 调用 Antigravity 内置 image-generator（Nano Banana，走 Antigravity 额度）
+- Edge TTS 配音 / Pixabay+Pexels 素材 / 本地 SFX 与缓存分段 BGM / FFmpeg+MoviePy 渲染 -> 全部本地脚本 scripts\deep_agy.py 免费执行，0 次调用你的 gemini_api_key。
+- 工作区技能位置：.agents\skills\animal-deep-agy\SKILL.md
+
+【二、脱离 Antigravity 独立运行（双击批处理，消耗你自己的 Gemini API Key 额度）】
 1. 双击 D:\work_file\media_project\make_animal.bat（或在终端直接带参数调用）
 2. 输入动物名和模式，回车：
    - cat                                -> 中文普通模式（5个冷知识）+ 英文深度模式（单点讲透）
@@ -14,17 +25,6 @@
    - <动物>-titles.txt   根据最终文案生成的标题、简介、标签和置顶评论
    - storyboard.json     深度模式完整分镜、素材视觉评分、音效与配乐记录
 
-【深度模式做了什么】
-1. 固定 5 段结构（35~45秒）：反常识钩子 -> 实验/观察 -> 原理解释 -> 观众小测试 -> 互动提问
-2. 防重与防幻觉：记录 output\_topic_history.json 避免重复选题；内置二次事实核查，不编造不存在的论文或大学
-3. 多源素材 + 视觉验收：Pixabay + Pexels 搜索，FFmpeg 抽帧交 Gemini 按分镜打分（0-10，<7 过滤）；特写实在搜不到时自动触发“AI 特写静图 + FFmpeg Ken Burns 推拉”兜底
-4. 本地音效与分段 BGM：
-   - assets\sfx\{whoosh,pop,riser}\  自动踩点转场/关键词弹出/悬疑推进并音量归一化
-   - assets\bgm\{suspense,curious,playful}\  按段落情绪切换配乐，人声自动闪避，成品 -14 LUFS 归一化
-   - assets\animal_sounds\<animal>\<sound>\  动物原声宁缺毋滥，可放合法素材
-5. 字幕排版：左右留 15% 安全区，英文每屏 2~4 词，关键词自动变色放大弹跳
-6. 可插拔 TTS：默认 Edge TTS（en-US-AndrewNeural / zh-CN-YunxiNeural），可在 scripts\deep_config.toml 切换 [tts] provider
-
 【补充 Pexels 素材源】
 在 MoneyPrinterTurbo\config.toml 的 pexels_api_keys 里填入免费 Pexels API Key，
-或设置环境变量 PEXELS_API_KEY，深度模式就会自动启用 Pixabay + Pexels 双源检索。
+或设置环境变量 PEXELS_API_KEY，两种深度模式都会自动启用 Pixabay + Pexels 双源检索。
