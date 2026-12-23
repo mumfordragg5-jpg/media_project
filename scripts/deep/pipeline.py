@@ -181,10 +181,11 @@ def run(
     for i, ln in enumerate(lines):
         log(f"    {i + 1}. [{ln['role']}] {ln['en']}")
 
-    # 2. TTS per line per language
-    log(f"[2/6] Synthesizing voiceover ({provider.name})...")
+    # 2. TTS per line per language (with FFmpeg leading-silence trim)
+    log(f"[2/6] Synthesizing voiceover ({provider.name}, trimming leading silence)...")
     timelines: dict[str, list[dict]] = {}
     totals: dict[str, float] = {}
+    trim_reports: dict[str, dict] = {}
     for lang in langs:
         speeches: list[tts.Speech] = []
         for i, ln in enumerate(lines):
@@ -194,7 +195,20 @@ def run(
         tl, total = _build_timeline(lines, speeches)
         timelines[lang] = tl
         totals[lang] = total
-        log(f"  {lang}: {total:.1f}s total ({provider.voice_for(lang)})")
+        s0 = speeches[0]
+        raw_sum = sum(s.raw_duration or s.duration for s in speeches)
+        trim_sum = sum(s.duration for s in speeches)
+        trim_reports[lang] = {
+            "line1_raw_sec": round(s0.raw_duration or s0.duration, 3),
+            "line1_trimmed_sec": round(s0.duration, 3),
+            "line1_cut_ms": int(round(s0.trimmed_leading * 1000)),
+            "all_lines_raw_sec": round(raw_sum, 3),
+            "all_lines_trimmed_sec": round(trim_sum, 3),
+            "all_lines_cut_ms": int(round((raw_sum - trim_sum) * 1000)),
+        }
+        log(f"  {lang}: {total:.1f}s total ({provider.voice_for(lang)}) | "
+            f"line1 silence trim: {trim_reports[lang]['line1_raw_sec']:.3f}s -> "
+            f"{trim_reports[lang]['line1_trimmed_sec']:.3f}s (-{trim_reports[lang]['line1_cut_ms']}ms)")
 
     # 3. Multi-source footage + Gemini visual scoring + Ken Burns fallback
     log("[3/6] Searching Pixabay/Pexels and visually scoring clips...")
@@ -247,11 +261,14 @@ def run(
                 else:
                     sfx_events.append((max(0.0, t0 - 0.12), "whoosh"))
 
-            # Captions for this line (offset into global timeline)
+            # Captions for this line (offset into global timeline; line 0 forces early yellow highlight <=1.5s)
             phrase = line.get(f"emphasis_{lang}", "")
-            local_chunks = captions.build_chunks(sp.words, line[lang], phrase, lang, entry["dur"])
+            local_chunks = captions.build_chunks(
+                sp.words, line[lang], phrase, lang, entry["dur"],
+                force_early_emphasis=(i == 0),
+            )
             for ci, ch in enumerate(local_chunks):
-                start = 0.0 if (i == 0 and ci == 0 and t0 + ch.start < 0.35) else t0 + ch.start
+                start = 0.0 if (i == 0 and ci == 0) else t0 + ch.start
                 end = min(t0 + ch.end, entry["end"])
                 shifted = captions.Chunk(start, max(end, start + 0.2), ch.text, ch.emphasis)
                 all_chunks.append(shifted)
@@ -310,6 +327,7 @@ def run(
         "evidence": sc.get("evidence", {}),
         "fact_check": sc.get("fact_check", {}),
         "tts": {"provider": provider.name, "voices": {l: provider.voice_for(l) for l in langs}},
+        "silence_trim": trim_reports,
         "durations": {l: round(totals[l], 2) for l in langs},
         "outputs": outputs,
         "titles": title_data,
@@ -337,5 +355,29 @@ def run(
 
     if record:
         script.record_history(animal_en, sc, out_dir, title_data)
+
+    # Print concise first-3s retention acceptance summary
+    log("\n================ [QA 验收摘要] ================")
+    for lang in langs:
+        tr = trim_reports[lang]
+        log(f"  [{lang}] 开头静音裁剪：第1句 {tr['line1_raw_sec']:.3f}s -> {tr['line1_trimmed_sec']:.3f}s "
+            f"(裁掉 {tr['line1_cut_ms']}ms) | 全片语音 {tr['all_lines_raw_sec']:.3f}s -> {tr['all_lines_trimmed_sec']:.3f}s "
+            f"(共裁掉 {tr['all_lines_cut_ms']}ms)")
+    p0 = picks[0]
+    if p0.kind == "video" and p0.clip:
+        log(f"  [第一镜 0-3s] 真实动态视频 ({p0.clip['source']} #{p0.clip['id']}, score={p0.score}) - {p0.reason}")
+    else:
+        log(f"  [第一镜 0-3s] {p0.kind} 兜底 (score={p0.score}) - {p0.reason}")
+    for lang in langs:
+        caps = caption_reports[lang]
+        first_emph = next(((idx + 1, c) for idx, c in enumerate(caps) if c["emphasis"]), None)
+        first_cap_t = caps[0]["start"] if caps else -1
+        if first_emph:
+            idx1, c = first_emph
+            status = "PASS <=1.5s" if c["start"] <= 1.5 else "WARN >1.5s"
+            log(f"  [{lang}] 首屏字幕 @{first_cap_t:.2f}s | 首个黄色高亮词：\"{c['text']}\" @{c['start']:.2f}s (第{idx1}屏, {status})")
+        else:
+            log(f"  [{lang}] 首屏字幕 @{first_cap_t:.2f}s | 未找到黄色高亮词")
+    log("===============================================")
     log(f"[done] deep pipeline finished -> {out_dir}")
     return report

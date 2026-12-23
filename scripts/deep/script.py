@@ -20,8 +20,14 @@ Animal: {animal_en} ({animal_zh})
 {history_block}
 
 STRUCTURE (lines in this order; each line is one shot):
-1. hook (exactly 1 line, max 9 English words, ~0-3 s): a counter-intuitive question or claim
-   about ONE specific behaviour or body feature. Do not start with "Did you know".
+1. hook (exactly 1 line, STRICTLY <= 10 English words, ~0-3 s): a punchy, counter-intuitive
+   shock statement or myth-buster that breaks a stereotype (e.g. "Carrots are basically candy
+   to a rabbit." or "An owl cannot move its eyes at all.").
+   FORBIDDEN hook openers: flat textbook definitions or hedged statements like "Dogs tend to...",
+   "Owls are birds that...", "Cats usually...", "Did you know...".
+   MANDATORY: hook MUST have a non-empty "emphasis_en" (1-3 words appearing verbatim inside the
+   FIRST 5 WORDS of the hook so it flashes yellow within 0.0-1.5 s) and a non-empty "emphasis_zh"
+   in the first half of the Chinese hook.
 2. observation (2-3 lines, ~3-12 s): a concrete experiment or an observation the viewer can
    picture. Describe what is actually seen.
 3. explanation (2-3 lines, ~12-25 s): why it happens (mechanism / evolution), plain words.
@@ -48,17 +54,25 @@ English line ("emphasis_en") and ONE (2-5 characters) that appears VERBATIM in t
 line ("emphasis_zh"). It will flash big on screen. Use emphasis on 4-6 lines, not all.
 
 STORYBOARD per line (what must be ON SCREEN while that line is spoken):
-- "visual": concrete shot description, e.g. "close-up of a cat's ears rotating toward a
-  sound while the cat stays lying down".
-- "must_show": the body part / action that must be visible (e.g. "ears", "paw pads",
-  "nose", "tail", "eyes", "whole cat walking", "cat and owner").
-- "framing": "close-up" | "medium" | "wide".
+- SHOT 1 (hook, 0-3 s) MUST target a vivid, full-color REAL stock video where the {animal_en}
+  fills >= 50% of the frame with obvious motion or a tight close-up (e.g. eyes blinking, head
+  turning, wings flaring, tentacles curling). Its "queries" MUST favor tight close-up / dynamic
+  action stock titles (e.g. "{animal_en} close up", "{animal_en} eyes close up", "{animal_en}
+  head turning", "{animal_en} portrait").
+- "visual": concrete shot description, e.g. "close-up of an owl's huge golden eyes blinking
+  and turning its head sharply".
+- "must_show": the body part / action that must be visible (e.g. "eyes", "ears", "paw pads",
+  "nose", "tail", "tentacles", "head turning").
+- "framing": "close-up" | "medium" | "wide" (shot 1 MUST be "close-up").
 - "queries": 4 stock-footage search queries (2-4 words, always include "{animal_en}"),
-  from specific to generic, phrased like Pixabay/Pexels titles ("cat ears close up").
-- "still_prompt": a prompt to generate a photorealistic vertical still of exactly this
-  shot if no stock video exists (no text, natural light, real photography look).
+  from specific to generic, phrased like Pixabay/Pexels titles ("{animal_en} eyes close up").
+- "still_prompt": a prompt to generate a full-color photorealistic vertical still of this shot
+  if no stock video exists (no text, natural light, real photography look).
+  IMPORTANT FOR STILL PROMPTS: NEVER describe inanimate objects floating, suspended in mid-air,
+  or mid-fall (e.g. treats or food frozen mid-drop); inanimate props must rest naturally on a
+  surface or be held steadily so slow Ken Burns zoom looks completely natural.
 - "animal_sound": a natural sound the animal makes that would genuinely fit this line
-  ("meow", "purr", "hiss", "chirp", "bark", ...) or "none". Use it on at most 2 lines.
+  ("meow", "purr", "hiss", "chirp", "bark", "hoot", ...) or "none". Use it on at most 2 lines.
 Prefer visuals that stock libraries actually have (common behaviours, faces, paws, eyes,
 walking, sleeping, playing, owner interaction).
 
@@ -175,6 +189,12 @@ def _clean(script: dict) -> dict:
     return script
 
 
+FLAT_HOOK_RE = re.compile(
+    r"^(did you know|[a-z]+s?\s+(tend to|usually|generally|often)\b|[a-z]+s?\s+(are|is)\s+(a|an)\s+(type|kind|species|animal|bird|mammal)\b)",
+    re.I,
+)
+
+
 def generate(animal_en: str, animal_zh: str, topic: str | None) -> dict:
     past = [h for h in load_history() if h.get("animal") == animal_en]
     history_block = ""
@@ -196,6 +216,10 @@ def generate(animal_en: str, animal_zh: str, topic: str | None) -> dict:
         roles = [ln["role"] for ln in script["lines"]]
         if len(script["lines"]) < 7 or roles[0] != "hook" or roles[-1] != "question":
             log(f"[warn] script structure off ({roles}), regenerating ({attempt}/3)")
+            continue
+        hook_en = script["lines"][0]["en"].strip()
+        if len(hook_en.split()) > 11 or FLAT_HOOK_RE.match(hook_en):
+            log(f"[warn] weak/flat hook ('{hook_en}'), regenerating ({attempt}/3)")
             continue
         repeat = None if topic else is_repeat(script.get("angle", ""), script.get("topic_key", ""), past)
         if repeat:

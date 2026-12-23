@@ -67,6 +67,11 @@ def score_frames(frames: list[bytes], shot: dict, animal: str) -> dict:
     """Relevance of a clip (as 1-2 JPEG frames) to one storyboard shot, 0-10."""
     from google.genai import types
 
+    hook_rule = (
+        "\nHOOK SHOT (0-3s) EXTRA REQUIREMENT: The animal MUST fill >= 50% of the frame with strong "
+        "close-up presence or clear dynamic motion; deduct 3 if the animal is tiny or distant."
+        if shot.get("is_hook") else ""
+    )
     prompt = f"""You are a strict video editor checking stock footage for an animal Shorts video.
 The frames below come from ONE candidate clip (sampled at different times).
 
@@ -75,19 +80,22 @@ Storyboard shot the clip must illustrate:
 - Narration over this shot: "{shot.get('line', '')}"
 - Required visual: {shot.get('visual', '')}
 - Must clearly show: {shot.get('must_show', '')}
-- Framing: {shot.get('framing', '')}
+- Framing: {shot.get('framing', '')}{hook_rule}
 
 Score 0-10 how well the clip supports THIS narration line:
-10 = exactly the required subject/body part/action, clearly visible, good quality.
-7  = clearly the right animal AND the required subject/action is visible, acceptable framing.
+10 = exactly the required subject/body part/action, clearly visible, vivid natural color, good quality.
+7  = clearly the right animal AND the required subject/action is visible, natural full color, acceptable framing.
 4  = right animal but the required detail/action is not visible (generic shot).
 0  = wrong animal, no animal, or misleading.
+COLOR CONSISTENCY RULE (strict): Set "is_color_vivid": false and score AT MOST 2 if the clip is
+black-and-white, grayscale, monochrome, sepia, or has a heavy desaturated/washed-out gray filter.
 Deduct 3 if there is burned-in text, logo or watermark. Deduct 2 if blurry or very dark.
 Deduct 3 if the required animal/subject is missing from any of the frames (e.g. runs out of frame), since the clip will be cropped vertically to 9:16.
 Score 0 if any other animal species is the main subject.
 
 Reply JSON only: {{"score": <int 0-10>, "animal_ok": <bool>, "shows_required": <bool>,
-"has_text_or_watermark": <bool>, "best_frame": <int 1-based index of best matching frame>,
+"is_color_vivid": <bool>, "has_text_or_watermark": <bool>,
+"best_frame": <int 1-based index of best matching frame>,
 "subject_x": <float 0.0-1.0 horizontal centre of the required subject in that frame; 0.5 if unsure>,
 "reason": "<max 20 words>"}}"""
     parts: list = [types.Part.from_bytes(data=f, mime_type="image/jpeg") for f in frames]
@@ -95,7 +103,7 @@ Reply JSON only: {{"score": <int 0-10>, "animal_ok": <bool>, "shows_required": <
     try:
         data = generate_json(parts, model=CFG["llm"]["vision_model"], temperature=0.1)
         data["score"] = int(round(float(data.get("score", 0))))
-        if data.get("animal_ok") is False:
+        if data.get("animal_ok") is False or data.get("is_color_vivid") is False:
             data["score"] = min(data["score"], 2)
         return data
     except Exception as exc:

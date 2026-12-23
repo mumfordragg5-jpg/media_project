@@ -30,9 +30,11 @@ class Word:
 
 @dataclass
 class Speech:
-    audio: Path          # 44.1 kHz mono WAV
+    audio: Path          # 44.1 kHz mono WAV (leading silence trimmed)
     duration: float
     words: list[Word] = field(default_factory=list)
+    raw_duration: float = 0.0
+    trimmed_leading: float = 0.0
 
 
 class TTSProvider:
@@ -49,9 +51,47 @@ class TTSProvider:
         raise NotImplementedError
 
 
-def _to_wav(src: Path, dst: Path) -> float:
-    settings.run_ffmpeg(["-i", str(src), "-ac", "1", "-ar", "44100", str(dst)])
-    return settings.probe(dst)["duration"]
+SILENCE_FILTER = "silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB"
+
+
+def _to_wav(src: Path, dst: Path) -> tuple[float, float, float]:
+    """Decode to 44.1 kHz mono WAV and trim leading silence via FFmpeg.
+
+    Returns (trimmed_duration, raw_duration, trimmed_leading_seconds).
+    """
+    raw_wav = dst.with_name(dst.stem + "_raw.wav")
+    settings.run_ffmpeg(["-i", str(src), "-ac", "1", "-ar", "44100", str(raw_wav)])
+    raw_dur = settings.probe(raw_wav)["duration"]
+    try:
+        settings.run_ffmpeg([
+            "-i", str(raw_wav), "-af", SILENCE_FILTER,
+            "-ac", "1", "-ar", "44100", str(dst),
+        ])
+        trimmed_dur = settings.probe(dst)["duration"]
+    except Exception as exc:
+        log(f"[warn] silenceremove failed ({str(exc)[:100]}), keeping untrimmed audio")
+        trimmed_dur = 0.0
+    if trimmed_dur < 0.15 or trimmed_dur > raw_dur + 0.05:
+        raw_wav.replace(dst)
+        return raw_dur, raw_dur, 0.0
+    try:
+        raw_wav.unlink()
+    except OSError:
+        pass
+    trimmed = max(0.0, raw_dur - trimmed_dur)
+    return trimmed_dur, raw_dur, trimmed
+
+
+def _shift_words(words: list[Word], offset: float, duration: float) -> list[Word]:
+    """Shift word timings backward by the trimmed leading silence so captions match 0.0s."""
+    if not words:
+        return []
+    out: list[Word] = []
+    for w in words:
+        s = max(0.0, w.start - offset)
+        e = min(duration, max(s + 0.05, w.end - offset))
+        out.append(Word(s, e, w.text))
+    return out
 
 
 def _estimate_words(text: str, lang: str, duration: float) -> list[Word]:
@@ -111,9 +151,10 @@ class EdgeTTS(TTSProvider):
                     asyncio.wait_for(self._fetch(text, voice, rate, proxy), timeout=30)
                 )
                 mp3.write_bytes(audio)
-                duration = _to_wav(mp3, out_wav)
+                duration, raw_dur, trimmed = _to_wav(mp3, out_wav)
+                aligned = _shift_words(words, trimmed, duration) if words else _estimate_words(text, lang, duration)
                 time.sleep(0.35)
-                return Speech(out_wav, duration, words or _estimate_words(text, lang, duration))
+                return Speech(out_wav, duration, aligned, raw_duration=raw_dur, trimmed_leading=trimmed)
             except Exception as exc:
                 last = exc
                 via = "proxy" if proxy else "direct"
@@ -137,7 +178,7 @@ class MoneyPrinterTTS(TTSProvider):
         sub_maker = mpt_voice.tts(text, self.voice_for(lang), self.rate, str(raw))
         if sub_maker is None or not raw.exists():
             raise RuntimeError(f"MoneyPrinterTurbo TTS failed for voice {self.voice_for(lang)}")
-        duration = _to_wav(raw, out_wav)
+        duration, raw_dur, trimmed = _to_wav(raw, out_wav)
         words: list[Word] = []
         for cue in getattr(sub_maker, "cues", None) or []:
             start = cue.start.total_seconds()
@@ -146,7 +187,9 @@ class MoneyPrinterTTS(TTSProvider):
         # Sentence-level cues are not word timings; estimate instead.
         if len(words) < max(2, len(text.split()) // 3):
             words = _estimate_words(text, lang, duration)
-        return Speech(out_wav, duration, words)
+        else:
+            words = _shift_words(words, trimmed, duration)
+        return Speech(out_wav, duration, words, raw_duration=raw_dur, trimmed_leading=trimmed)
 
 
 PROVIDERS: dict[str, type[TTSProvider]] = {

@@ -259,6 +259,17 @@ def cmd_prepare(args: argparse.Namespace) -> int:
             speeches.append(sp)
         tl, total = pipeline._build_timeline(lines, speeches)
         tts_meta["totals"][lang] = round(total, 3)
+        s0 = speeches[0]
+        raw_sum = sum(s.raw_duration or s.duration for s in speeches)
+        trim_sum = sum(s.duration for s in speeches)
+        tts_meta.setdefault("silence_trim", {})[lang] = {
+            "line1_raw_sec": round(s0.raw_duration or s0.duration, 3),
+            "line1_trimmed_sec": round(s0.duration, 3),
+            "line1_cut_ms": int(round(s0.trimmed_leading * 1000)),
+            "all_lines_raw_sec": round(raw_sum, 3),
+            "all_lines_trimmed_sec": round(trim_sum, 3),
+            "all_lines_cut_ms": int(round((raw_sum - trim_sum) * 1000)),
+        }
         tts_meta["timelines"][lang] = [
             {
                 "index": e["index"],
@@ -445,9 +456,12 @@ def cmd_render(args: argparse.Namespace) -> int:
 
             words = [tts.Word(**w) for w in entry["words"]]
             phrase = line.get(f"emphasis_{lang}", "")
-            local_chunks = captions.build_chunks(words, line[lang], phrase, lang, entry["dur"])
+            local_chunks = captions.build_chunks(
+                words, line[lang], phrase, lang, entry["dur"],
+                force_early_emphasis=(i == 0),
+            )
             for ci, ch in enumerate(local_chunks):
-                start = 0.0 if (i == 0 and ci == 0 and t0 + ch.start < 0.35) else t0 + ch.start
+                start = 0.0 if (i == 0 and ci == 0) else t0 + ch.start
                 end = min(t0 + ch.end, float(entry["end"]))
                 shifted = captions.Chunk(start, max(end, start + 0.2), ch.text, ch.emphasis)
                 all_chunks.append(shifted)

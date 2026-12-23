@@ -35,6 +35,7 @@ ANIMAL_TAG_SYNONYMS = {
     "bird": {"bird", "birds", "avian"},
     "parrot": {"parrot", "parrots", "macaw", "cockatoo", "budgie", "parakeet"},
     "owl": {"owl", "owls"},
+    "octopus": {"octopus", "octopuses", "cephalopod", "tentacle", "tentacles"},
     "bee": {"bee", "bees", "bumblebee", "honeybee"},
     "fox": {"fox", "foxes"},
     "wolf": {"wolf", "wolves"},
@@ -277,13 +278,35 @@ def _save_score(key: str, value: dict) -> None:
         SCORE_FILE.write_text(json.dumps(scores, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def _shot_hash(line: dict) -> str:
-    text = "|".join([line.get("en", ""), line.get("visual", ""), line.get("must_show", "")])
+def _is_desaturated(frames: list[bytes]) -> bool:
+    """Fast local check: reject black-and-white, grayscale, or heavily desaturated clips."""
+    import numpy as np
+    from PIL import Image
+
+    if not frames:
+        return False
+    means, p95s = [], []
+    for raw in frames:
+        try:
+            hsv = np.asarray(Image.open(io.BytesIO(raw)).convert("HSV"), dtype=np.float32)
+            sat = hsv[:, :, 1]
+            means.append(float(np.mean(sat)))
+            p95s.append(float(np.percentile(sat, 95)))
+        except Exception:
+            return False
+    return bool(means) and max(means) < 16.0 and max(p95s) < 32.0
+
+
+def _shot_hash(line: dict, is_hook: bool = False) -> str:
+    text = "|".join([
+        line.get("en", ""), line.get("visual", ""), line.get("must_show", ""),
+        "hook_color_v2" if is_hook else "color_v2",
+    ])
     return hashlib.md5(text.encode()).hexdigest()[:10]
 
 
-def score_clip(clip: Clip, line: dict, animal: str) -> dict:
-    key = f"{clip.key}|{_shot_hash(line)}"
+def score_clip(clip: Clip, line: dict, animal: str, is_hook: bool = False) -> dict:
+    key = f"{clip.key}|{_shot_hash(line, is_hook=is_hook)}"
     cached = _load_scores().get(key)
     if cached and not str(cached.get("reason", "")).startswith(("download/frames failed", "scoring failed")):
         return cached
@@ -295,8 +318,17 @@ def score_clip(clip: Clip, line: dict, animal: str) -> dict:
     except Exception as exc:
         # Never cache transient network errors as permanent score 0.
         return {"score": 0, "reason": f"download/frames failed: {str(exc)[:80]}"}
+    if _is_desaturated([f for _, f in frames]):
+        result = {
+            "score": 1, "animal_ok": True, "is_color_vivid": False,
+            "focus_time": frames[0][0], "subject_x": 0.5,
+            "reason": "filtered out: black-and-white or heavily desaturated clip",
+        }
+        _save_score(key, result)
+        return result
     shot = {"line": line["en"], "visual": line["visual"],
-            "must_show": line["must_show"], "framing": line.get("framing", "")}
+            "must_show": line["must_show"], "framing": line.get("framing", ""),
+            "is_hook": is_hook}
     result = gemini.score_frames([f for _, f in frames], shot, animal)
     best = int(result.get("best_frame") or 1) - 1
     best = min(max(best, 0), len(frames) - 1)
@@ -313,9 +345,11 @@ def score_clip(clip: Clip, line: dict, animal: str) -> dict:
 # ---------------------------------------------------------------- Ken Burns fallback
 
 def kenburns_still(line: dict, animal: str, out_dir: Path, index: int) -> ShotPick | None:
-    prompt = (f"{line.get('still_prompt') or line['visual']}. Photorealistic photograph of a real "
-              f"{animal}, vertical 9:16 composition, the {line['must_show']} clearly in frame, "
-              "natural light, sharp focus, no text, no watermark, no other animals.")
+    prompt = (f"{line.get('still_prompt') or line['visual']}. Full natural color photorealistic "
+              f"photograph of a real {animal}, vertical 9:16 composition, the {line['must_show']} "
+              "clearly in frame, natural light, sharp focus, strictly NO inanimate objects "
+              "floating, suspended, or frozen mid-fall (like treats dropped in mid-air), "
+              "no text, no watermark, no black-and-white filter, no other animals.")
     for attempt in range(1, 3):
         data = gemini.generate_image(prompt)
         if not data:
@@ -339,8 +373,19 @@ def kenburns_still(line: dict, animal: str, out_dir: Path, index: int) -> ShotPi
 
 # ---------------------------------------------------------------- selection
 
+def _hook_synonym_groups(animal: str, line: dict) -> list[list[str]]:
+    """Extra close-up / dynamic query groups tried before ever falling back to AI still on Shot 1."""
+    must = re.sub(r"[^a-z\s]", "", line.get("must_show", "").lower()).strip()
+    must_words = [w for w in must.split() if w != animal.lower() and len(w) > 2][:2]
+    detail = " ".join(must_words)
+    g1 = [q for q in [f"{animal} {detail} close up".strip(), f"{animal} face close up", f"{animal} eyes close up"] if q]
+    g2 = [f"{animal} close up", f"{animal} portrait", f"{animal} moving"]
+    g3 = [f"{animal} wildlife close up", f"{animal} nature", f"{animal}"]
+    return [g1, g2, g3]
+
+
 def pick_footage(lines: list[dict], animal: str, durations: list[float], work: Path) -> list[ShotPick]:
-    """One verified shot per narration line."""
+    """One verified shot per narration line (Shot 1 strictly prefers vivid real dynamic video)."""
     conf = CFG["footage"]
     min_score, per_shot = conf["min_score"], conf["max_candidates"]
     cands = [candidates_for(ln, animal, d) for ln, d in zip(lines, durations)]
@@ -351,7 +396,10 @@ def pick_footage(lines: list[dict], animal: str, durations: list[float], work: P
 
     def run_batch(batch: list[tuple[int, Clip]]):
         with ThreadPoolExecutor(conf["score_workers"]) as pool:
-            results = list(pool.map(lambda item: (item[0], item[1], score_clip(item[1], lines[item[0]], animal)), batch))
+            results = list(pool.map(
+                lambda item: (item[0], item[1], score_clip(item[1], lines[item[0]], animal, is_hook=(item[0] == 0))),
+                batch,
+            ))
         for i, clip, res in results:
             scored[i].append((clip, res))
 
@@ -363,10 +411,29 @@ def pick_footage(lines: list[dict], animal: str, durations: list[float], work: P
         log(f"  round 2: scoring {len(retry)} more candidates for weak shots")
         run_batch(retry)
 
+    # Hook protection (0-3s): force trying up to 3 synonym/close-up query groups for Shot 1
+    # before ever allowing AI still fallback.
+    if lines and not any(r["score"] >= min_score for _, r in scored[0]):
+        tried_keys = {c.key for c, _ in scored[0]}
+        for gi, group in enumerate(_hook_synonym_groups(animal, lines[0]), 1):
+            extra_line = {**lines[0], "queries": group}
+            fresh = [c for c in candidates_for(extra_line, animal, durations[0]) if c.key not in tried_keys][:4]
+            if not fresh:
+                continue
+            log(f"  [hook] shot 1 extra real-video search group {gi}/3 ({', '.join(group)}): scoring {len(fresh)} clips")
+            for c in fresh:
+                tried_keys.add(c.key)
+            run_batch([(0, c) for c in fresh])
+            if any(r["score"] >= min_score for _, r in scored[0]):
+                log(f"  [hook] shot 1 matched real colorful video in extra group {gi}/3!")
+                break
+
     picks: list[ShotPick | None] = [None] * len(lines)
     used: set[str] = set()
-    # Hardest shots (fewest passing clips) choose first so they get unique footage.
-    order = sorted(range(len(lines)), key=lambda i: sum(r["score"] >= min_score for _, r in scored[i]))
+    # Shot 1 (hook) ALWAYS picks first so it gets the strongest colorful real video;
+    # remaining shots pick from hardest (fewest passing clips) to easiest.
+    rest = sorted(range(1, len(lines)), key=lambda i: sum(r["score"] >= min_score for _, r in scored[i]))
+    order = ([0] if lines else []) + rest
     for i in order:
         passing = sorted((x for x in scored[i] if x[1]["score"] >= min_score and x[0].key not in used),
                          key=lambda x: -x[1]["score"])

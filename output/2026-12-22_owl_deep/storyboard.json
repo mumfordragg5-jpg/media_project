@@ -1,0 +1,1227 @@
+{
+  "mode": "deep",
+  "animal_en": "owl",
+  "animal_zh": "猫头鹰",
+  "angle": "Owls fly in near-total silence because serrated front feathers and velvety plumage break up air turbulence and absorb wind noise.",
+  "topic_key": "owl-silent-flight-feathers",
+  "evidence": {
+    "type": "observation",
+    "citation": "",
+    "confidence": 9
+  },
+  "fact_check": {
+    "ok": false,
+    "notes": "Line 0 overstates near-silent flight as completely inaudible. Line 2 Chinese reverses the microphone position. Line 8 Chinese diverges from the English question.",
+    "fixed_lines": [
+      0,
+      2,
+      8
+    ]
+  },
+  "tts": {
+    "provider": "edge",
+    "voices": {
+      "zh": "zh-CN-YunxiNeural",
+      "en": "en-US-AndrewNeural"
+    }
+  },
+  "silence_trim": {
+    "zh": {
+      "line1_raw_sec": 4.608,
+      "line1_trimmed_sec": 4.464,
+      "line1_cut_ms": 144,
+      "all_lines_raw_sec": 42.864,
+      "all_lines_trimmed_sec": 41.51,
+      "all_lines_cut_ms": 1354
+    },
+    "en": {
+      "line1_raw_sec": 2.616,
+      "line1_trimmed_sec": 2.43,
+      "line1_cut_ms": 186,
+      "all_lines_raw_sec": 30.504,
+      "all_lines_trimmed_sec": 28.838,
+      "all_lines_cut_ms": 1667
+    }
+  },
+  "durations": {
+    "zh": 43.64,
+    "en": 30.97
+  },
+  "outputs": {
+    "zh": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\owl-zh.mp4",
+    "en": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\owl-en.mp4"
+  },
+  "titles": {
+    "youtube_title": "Why Microphones Barely Pick Up a Flying Owl",
+    "youtube_description": "While pigeons and hawks take off loudly, most owls swoop past with a nearly flat sound line on microphones. Comb-like teeth on their front wing feathers break up rough air, and a velvety coat muffles leftover wind noise so they can hear tiny mice beneath grass or snow.\nTry it: Next time you watch an owl clip, look closely at its front wing for the jagged fringe and compare its sound to a pigeon.",
+    "youtube_tags": [
+      "shorts",
+      "owl",
+      "silent flight",
+      "bird facts",
+      "wildlife",
+      "animal facts"
+    ],
+    "douyin_title": "飞过麦克风几乎没声音？猫头鹰静音飞行的秘密在这",
+    "douyin_desc": "鸽子和老鹰起飞拍打空气特别响，可猫头鹰飞过麦克风，音轨几乎是一条直线！原来它翅膀前缘有细小锯齿打散气流，表面绒毛还能吸收风声，让它听清草丛或雪下的老鼠。你看清那排锯齿边了吗？",
+    "kuaishou_desc": "【猫头鹰飞过麦克风竟几乎没声】鸽子或老鹰起飞时，翅膀拍打空气特别响，可大多数猫头鹰从身边掠过几乎听不见，下方麦克风的音轨甚至几乎是一条直线！秘密全在羽毛上：一是翅膀前缘带着细小锯齿，能打散粗糙气流；二是表面有天鹅绒般的绒毛，能吸收多余风声。靠这招静音飞行，它在空中也能听清草丛或雪下的老鼠。下次看视频记得盯住翅膀前缘，找找锯齿边，再和鸽子的声音比一比！",
+    "zh_tags": [
+      "动物冷知识",
+      "猫头鹰",
+      "鸟类科普",
+      "自然奇观",
+      "动物世界"
+    ],
+    "pinned_comment_en": "Next time you see an owl clip, look closely at the front edge of its wing—did you spot the jagged fringe, or notice how quiet it sounds compared to a pigeon?",
+    "pinned_comment_zh": "下次刷到猫头鹰视频，记得仔细盯住它翅膀的前缘！你看出那排细小的锯齿边，或注意到它比鸽子安静得多的翅膀了吗？"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "role": "hook",
+      "en": "You can barely hear most owls swoop right past you.",
+      "zh": "大多数猫头鹰从你身边掠过时，你几乎听不见声音。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "tight close-up of a great horned owl's intense golden eyes blinking as it turns its head sharply toward the camera",
+      "must_show": "eyes and head turning",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_80954_hd.mp4",
+        "score": 9,
+        "reason": "Tight close-up of an owl with intense golden eyes turning its head in clear, vivid colors.",
+        "clip": {
+          "source": "pixabay",
+          "id": "80954",
+          "page_url": "https://pixabay.com/videos/id-80954/",
+          "author": "mda621326",
+          "tags": "owl, eagle-owl, bird, raptor, beak, feather, plumage, ear-tuft, orange-eye, close-up, portrait, wildlife, nature, forest, green-background, alert, gaze, head-turn, camouflage, brown-feather",
+          "duration": 17.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2021/07/10/80954-573471403_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/07/10/80954-573471403_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "owl eyes close up"
+        },
+        "focus_time": 4.9854999,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:80954",
+            "score": 9,
+            "reason": "Tight close-up of an owl with intense golden eyes turning its head in clear, vivid colors."
+          },
+          {
+            "clip": "pixabay:80153",
+            "score": 4,
+            "reason": "Generic owl close-up lacking golden eyes and sharp head-turning action."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Owl shot is static looking sideways; does not turn head sharply toward camera as required."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Snowy owl with eyes closed turning away; missing requested golden eyes and head turn toward camera."
+          },
+          {
+            "clip": "pixabay:15469",
+            "score": 0,
+            "reason": "Black-and-white silhouette shot; missing close-up of owl's golden eyes turning sharply toward camera."
+          }
+        ],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 2,
+      "role": "observation",
+      "en": "When pigeons or hawks take off, their wings slap the air loudly.",
+      "zh": "鸽子或老鹰起飞时，翅膀拍打空气的声音特别响。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "medium shot of a large barn owl spreading its broad wings smoothly from a wooden fence post at dusk",
+      "must_show": "spreading wings",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_01_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Barn owl spreading broad wings on wooden post in golden dusk light, perfectly matching the required shot.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:56136",
+            "score": 4,
+            "reason": "Owl flying with wings spread, but features green forest background instead of fence post at dusk; watermark present."
+          },
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Shows an owl close-up, but does not show wings spreading or taking off."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 4,
+            "reason": "Owl is visible, but perched statically without spreading wings as required."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 4,
+            "reason": "Barn owl is perched, but does not spread its wings as required."
+          },
+          {
+            "clip": "pixabay:93235",
+            "score": 4,
+            "reason": "Barn owl is present, but stays static and does not spread its wings."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Perched snowy owl close-up; does not show the owl spreading its wings."
+          },
+          {
+            "clip": "pixabay:81032",
+            "score": 4,
+            "reason": "Snowy owl portrait shot; does not show spreading wings as required."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Snowy owl is present, but it stays perched with folded wings and does not spread them."
+          },
+          {
+            "clip": "pixabay:91186",
+            "score": 2,
+            "reason": "Owl remains perched on a branch without spreading wings; shot is very dark."
+          },
+          {
+            "clip": "pixabay:15469",
+            "score": 0,
+            "reason": "Black and white video of a perched small bird, not a barn owl spreading wings."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 3,
+      "role": "observation",
+      "en": "Put microphones under a flying owl, and the sound line stays nearly flat.",
+      "zh": "在飞过的猫头鹰下方放麦克风，音轨却几乎是一条直线。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "wide slow-motion shot of a barn owl gliding smoothly and effortlessly across a quiet dusky field",
+      "must_show": "gliding wings",
+      "framing": "wide",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "reuse",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_80954_hd.mp4",
+        "score": 9,
+        "reason": "reused verified clip (no match found)",
+        "clip": {
+          "source": "pixabay",
+          "id": "80954",
+          "page_url": "https://pixabay.com/videos/id-80954/",
+          "author": "mda621326",
+          "tags": "owl, eagle-owl, bird, raptor, beak, feather, plumage, ear-tuft, orange-eye, close-up, portrait, wildlife, nature, forest, green-background, alert, gaze, head-turn, camouflage, brown-feather",
+          "duration": 17.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2021/07/10/80954-573471403_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/07/10/80954-573471403_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "owl eyes close up"
+        },
+        "focus_time": 4.9854999,
+        "subject_x": 0.5,
+        "tried": [],
+        "has_audio": true
+      }
+    },
+    {
+      "index": 4,
+      "role": "explanation",
+      "en": "Its front wing feathers have tiny comb-like teeth that break up rough air.",
+      "zh": "它翅膀前缘的羽毛带着细小锯齿，能打散粗糙的气流。",
+      "emphasis_en": "comb-like teeth",
+      "emphasis_zh": "细小锯齿",
+      "visual": "close-up shot focusing on the serrated comb-like leading edge of an owl's wing feathers",
+      "must_show": "wing edge feathers",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_03_2.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Perfect close-up shot showing the comb-like serrated edge of an owl's wing feather.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:80290",
+            "score": 4,
+            "reason": "Owl portrait shot; missing required close-up detail of wing edge feathers."
+          },
+          {
+            "clip": "pixabay:204010",
+            "score": 4,
+            "reason": "Shows an owl, but lacks the close-up of serrated wing edge feathers requested by narration."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 4,
+            "reason": "Shows owl head portrait, but lacks required close-up of wing edge feathers."
+          },
+          {
+            "clip": "pixabay:116657",
+            "score": 4,
+            "reason": "Shows an owl head close-up, but does not show the wing edge feathers required."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Shows a snowy owl, but lacks a close-up of the comb-like leading edge of wing feathers."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 4,
+            "reason": "Barn owl is shown perched, but there is no close-up showing comb-like wing feather edges."
+          },
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Shows owl head portrait, but lacks the required wing feather details."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Generic shot of owl's head and chest; wing edge feathers are not shown."
+          },
+          {
+            "clip": "pixabay:56136",
+            "score": 1,
+            "reason": "Generic front shot of flying owl; wing edge serrations not visible, and contains watermark."
+          },
+          {
+            "clip": "pixabay:2475",
+            "score": 0,
+            "reason": "The clip shows butterflies eating fruit, not an owl or owl wing feathers."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 5,
+      "role": "explanation",
+      "en": "A velvety coat on top of the feathers muffles leftover wind noise.",
+      "zh": "羽毛表面还有一层天鹅绒般的绒毛，能吸收多余风声。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "tight close-up of the soft velvety plumage on the upper wing and back of a tawny owl",
+      "must_show": "soft velvety feathers",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_04_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Extreme close-up clearly shows the soft, velvety plumage of an owl in sharp detail.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:204010",
+            "score": 4,
+            "reason": "Generic shot of full owl perching, not a tight close-up of wing or back plumage."
+          },
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Frontal headshot of an eagle owl; does not show the requested upper wing or back velvety feathers."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 4,
+            "reason": "Shows owl's face and chest instead of tight close-up of upper wing and back feathers."
+          },
+          {
+            "clip": "pixabay:272801",
+            "score": 4,
+            "reason": "Medium shot of an owl among cherry blossoms, not a tight close-up of wing velvety feathers."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Shows a snowy owl instead of tawny owl, and lacks a tight close-up of velvety feather texture."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 4,
+            "reason": "Barn owl obscured by tree branch; medium shot instead of tight close-up of velvety plumage."
+          },
+          {
+            "clip": "pixabay:80954",
+            "score": 4,
+            "reason": "Shows owl head portrait, but missing required close-up of upper wing and back plumage."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Snowy owl showing head/chest rather than a close-up of wing/back velvety plumage."
+          },
+          {
+            "clip": "pixabay:93235",
+            "score": 4,
+            "reason": "Full body front view of a barn owl, lacking tight close-up of wing or back feathers."
+          },
+          {
+            "clip": "pixabay:56136",
+            "score": 1,
+            "reason": "Front view of flying owl with watermark; lacks close-up of upper wing and back velvety feathers."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 6,
+      "role": "explanation",
+      "en": "Silent wings let owls hear tiny mice moving beneath grass or snow.",
+      "zh": "静音飞行让猫头鹰在空中也能听清草丛或雪下的老鼠。",
+      "emphasis_en": "Silent wings",
+      "emphasis_zh": "静音飞行",
+      "visual": "medium shot of a snowy owl perched on a winter stump, tilting its head down intently to listen to the snow below",
+      "must_show": "head tilted listening",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_05_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Perfect medium shot of a snowy owl perched on a stump tilting its head down intently listening.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Owl is visible looking forward, but does not tilt head down to listen and lacks snow background."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Snowy owl is shown, but it rests and turns its head back rather than tilting down intently to listen."
+          },
+          {
+            "clip": "pixabay:81032",
+            "score": 4,
+            "reason": "Snowy owl shown, but does not tilt head down intently to listen to snow below."
+          },
+          {
+            "clip": "pixabay:173436",
+            "score": 4,
+            "reason": "Generic owl perched on post; does not show head tilted down listening intently or winter setting."
+          },
+          {
+            "clip": "pixabay:116657",
+            "score": 4,
+            "reason": "Eagle owl instead of snowy owl; lacks the head-tilt listening action on a winter stump."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Snowy owl present, but head is upright looking sideways rather than tilting down intently to listen."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 4,
+            "reason": "Barn owl on a branch, does not show a snowy owl tilting head down intently to listen."
+          },
+          {
+            "clip": "pixabay:107839",
+            "score": 4,
+            "reason": "Snowy owl is present, but it does not tilt its head down intently to listen to the ground."
+          },
+          {
+            "clip": "pixabay:95059",
+            "score": 4,
+            "reason": "Great grey owl on black background; missing required snowy owl, winter stump, and head tilting to listen."
+          },
+          {
+            "clip": "pixabay:88067",
+            "score": 4,
+            "reason": "Generic owl shot; not a snowy owl and lacks head tilted down listening to snow."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 7,
+      "role": "try_it",
+      "en": "Next time you watch an owl clip, look closely at its front wing.",
+      "zh": "下次看猫头鹰视频时，仔细盯住它翅膀的前缘。",
+      "emphasis_en": "front wing",
+      "emphasis_zh": "翅膀的前缘",
+      "visual": "close-up slow-motion shot of an owl extending its wing wide so the jagged front edge stands out clearly",
+      "must_show": "front wing edge",
+      "framing": "close-up",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_06_1.png",
+        "score": 8,
+        "reason": "AI still + Ken Burns: Barn owl clearly extending its wing wide with vivid color and visible feather details.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:80290",
+            "score": 4,
+            "reason": "Owl is present, but it does not extend its wing to show the front wing edge."
+          },
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Owl headshot shown, but no wing extension or front wing edge is visible."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 4,
+            "reason": "Barn owl is perched with wings folded; does not extend wing to show the front edge."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 4,
+            "reason": "Owl is present, but wing extending or front wing edge is not shown."
+          },
+          {
+            "clip": "pixabay:91186",
+            "score": 4,
+            "reason": "Perched owl with folded wings; does not extend wing to show front edge."
+          },
+          {
+            "clip": "pixabay:93235",
+            "score": 4,
+            "reason": "Shows a barn owl perched, but the wing is folded and not extended to show the front edge."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Owl rests with wings tucked; does not extend wing to reveal the front edge."
+          },
+          {
+            "clip": "pixabay:81032",
+            "score": 4,
+            "reason": "Shows an owl, but wings remain folded so the front wing edge is not clearly displayed."
+          },
+          {
+            "clip": "pixabay:146699",
+            "score": 4,
+            "reason": "Owl is shown in close-up, but wing extension and front edge are not visible."
+          },
+          {
+            "clip": "pixabay:56136",
+            "score": 3,
+            "reason": "Frontal flight shot lacks clear close-up of jagged wing edge; contains watermark in bottom right corner."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 8,
+      "role": "try_it",
+      "en": "Look for the jagged fringe, then compare its sound to a pigeon.",
+      "zh": "找找那排锯齿边，再把它的声音和鸽子对比一下。",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "medium shot of a tawny owl standing on a mossy stone wall with its broad wings lightly fanned out",
+      "must_show": "fanned wing fringe",
+      "framing": "medium",
+      "animal_sound": "none",
+      "pick": {
+        "kind": "kenburns",
+        "path": "D:\\work_file\\media_project\\output\\2026-12-22_owl_deep\\_work\\still_07_1.png",
+        "score": 10,
+        "reason": "AI still + Ken Burns: Perfect medium shot of a tawny owl on a mossy stone wall with fanned wings showing feather fringe.",
+        "clip": null,
+        "focus_time": 0.0,
+        "subject_x": 0.5,
+        "tried": [
+          {
+            "clip": "pixabay:80290",
+            "score": 4,
+            "reason": "Owl is present, but wings are not fanned out to show the required wing fringe detail."
+          },
+          {
+            "clip": "pixabay:18244",
+            "score": 4,
+            "reason": "Owl head portrait; does not show fanned wing fringe or mossy wall as required."
+          },
+          {
+            "clip": "pixabay:91186",
+            "score": 4,
+            "reason": "Owl is perched with folded wings on a branch; does not show fanned wing fringe."
+          },
+          {
+            "clip": "pixabay:272801",
+            "score": 4,
+            "reason": "Owl is perched in cherry blossoms with wings folded; fanned wing fringe and stone wall are missing."
+          },
+          {
+            "clip": "pixabay:81032",
+            "score": 4,
+            "reason": "Owl wings are folded, so the required fanned wing fringe is not shown."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 4,
+            "reason": "Correct animal (owl), but wings and fanned fringe are not shown in this portrait shot."
+          },
+          {
+            "clip": "pixabay:102626",
+            "score": 4,
+            "reason": "Snowy owl with folded wings; does not show fanned wing fringe or tawny owl."
+          },
+          {
+            "clip": "pixabay:93235",
+            "score": 4,
+            "reason": "Owl is present, but wings are folded and fanned wing fringe is not visible."
+          },
+          {
+            "clip": "pixabay:56136",
+            "score": 1,
+            "reason": "Owl is flying instead of standing on a stone wall; clip contains watermark text."
+          },
+          {
+            "clip": "pixabay:7593",
+            "score": 0,
+            "reason": "Birds (likely kestrels/chicks in wall) do not show fanned wing fringe as required."
+          }
+        ],
+        "has_audio": false
+      }
+    },
+    {
+      "index": 9,
+      "role": "question",
+      "en": "Did you spot the jagged edges or notice the quiet wings?",
+      "zh": "你看出那排锯齿边，或注意到那双安静的翅膀了吗？",
+      "emphasis_en": "",
+      "emphasis_zh": "",
+      "visual": "tight portrait close-up of a barn owl perched on a branch, blinking slowly and tilting its head curiously at the camera",
+      "must_show": "curious face and eyes",
+      "framing": "close-up",
+      "animal_sound": "hoot",
+      "pick": {
+        "kind": "video",
+        "path": "D:\\work_file\\media_project\\cache\\deep\\clips\\pixabay_93235_hd.mp4",
+        "score": 9,
+        "reason": "Clear portrait shot of a barn owl looking towards the camera, well-centered for 9:16 vertical crop.",
+        "clip": {
+          "source": "pixabay",
+          "id": "93235",
+          "page_url": "https://pixabay.com/videos/id-93235/",
+          "author": "NickyPe",
+          "tags": "barn owl, owl, bird, wildlife, animal, feather, plumage, facial disc, heart-shaped face, perched, perch, portrait, close-up, gaze, nocturnal, raptor, predator, white, brown, dark background, stillness",
+          "duration": 15.0,
+          "width": 2560,
+          "height": 1440,
+          "preview_url": "https://cdn.pixabay.com/video/2021/10/25/93235-639008540_tiny.mp4",
+          "hd_url": "https://cdn.pixabay.com/video/2021/10/25/93235-639008540_large.mp4",
+          "hd_width": 3840,
+          "hd_height": 2160,
+          "query": "barn owl portrait"
+        },
+        "focus_time": 4.6335,
+        "subject_x": 0.47,
+        "tried": [
+          {
+            "clip": "pixabay:93235",
+            "score": 9,
+            "reason": "Clear portrait shot of a barn owl looking towards the camera, well-centered for 9:16 vertical crop."
+          },
+          {
+            "clip": "pixabay:134476",
+            "score": 8,
+            "reason": "Barn owl perched on a branch, looking curiously at the camera with clear facial features and eyes."
+          },
+          {
+            "clip": "pixabay:49532",
+            "score": 7,
+            "reason": "Great Grey Owl instead of Barn Owl, but features tight close-up head tilt and curious eye expression."
+          },
+          {
+            "clip": "pixabay:161402",
+            "score": 7,
+            "reason": "Close-up portrait of an owl clearly showing curious face and eyes in natural color."
+          },
+          {
+            "clip": "pixabay:56136",
+            "score": 1,
+            "reason": "Owl is flying towards camera rather than perched, not a barn owl, and contains a watermark."
+          }
+        ],
+        "has_audio": true
+      }
+    }
+  ],
+  "audio": {
+    "zh": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 14.51,
+          "mood": "suspense"
+        },
+        {
+          "start": 14.51,
+          "end": 29.93,
+          "mood": "curious"
+        },
+        {
+          "start": 29.93,
+          "end": 43.64,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 0.4,
+          "kind": "pop"
+        },
+        {
+          "time": 4.62,
+          "kind": "whoosh"
+        },
+        {
+          "time": 14.51,
+          "kind": "riser"
+        },
+        {
+          "time": 16.1,
+          "kind": "pop"
+        },
+        {
+          "time": 24.64,
+          "kind": "pop"
+        },
+        {
+          "time": 29.81,
+          "kind": "whoosh"
+        },
+        {
+          "time": 32.41,
+          "kind": "pop"
+        },
+        {
+          "time": 38.55,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": [
+        {
+          "shot": 9,
+          "sound": "hoot",
+          "source": "stock_clip"
+        }
+      ]
+    },
+    "en": {
+      "bgm": {
+        "suspense": "D:\\work_file\\media_project\\assets\\bgm\\suspense\\lyria_suspense_1.mp3",
+        "curious": "D:\\work_file\\media_project\\assets\\bgm\\curious\\lyria_curious_1.mp3",
+        "playful": "D:\\work_file\\media_project\\assets\\bgm\\playful\\lyria_playful_1.mp3"
+      },
+      "bgm_segments": [
+        {
+          "start": 0.0,
+          "end": 10.06,
+          "mood": "suspense"
+        },
+        {
+          "start": 10.06,
+          "end": 21.2,
+          "mood": "curious"
+        },
+        {
+          "start": 21.2,
+          "end": 30.97,
+          "mood": "playful"
+        }
+      ],
+      "sfx_events": [
+        {
+          "time": 0.21,
+          "kind": "pop"
+        },
+        {
+          "time": 2.59,
+          "kind": "whoosh"
+        },
+        {
+          "time": 10.06,
+          "kind": "riser"
+        },
+        {
+          "time": 11.47,
+          "kind": "pop"
+        },
+        {
+          "time": 17.4,
+          "kind": "pop"
+        },
+        {
+          "time": 21.08,
+          "kind": "whoosh"
+        },
+        {
+          "time": 23.53,
+          "kind": "pop"
+        },
+        {
+          "time": 27.64,
+          "kind": "whoosh"
+        }
+      ],
+      "animal_sounds": [
+        {
+          "shot": 9,
+          "sound": "hoot",
+          "source": "stock_clip"
+        }
+      ]
+    }
+  },
+  "captions": {
+    "zh": [
+      {
+        "start": 0.0,
+        "end": 0.4,
+        "text": "大多数",
+        "emphasis": false
+      },
+      {
+        "start": 0.4,
+        "end": 1.07,
+        "text": "猫头鹰",
+        "emphasis": true
+      },
+      {
+        "start": 1.07,
+        "end": 2.5,
+        "text": "从你身边掠过时",
+        "emphasis": false
+      },
+      {
+        "start": 2.5,
+        "end": 3.96,
+        "text": "你几乎听不见声音",
+        "emphasis": false
+      },
+      {
+        "start": 4.74,
+        "end": 6.37,
+        "text": "鸽子或老鹰起飞时",
+        "emphasis": false
+      },
+      {
+        "start": 6.37,
+        "end": 7.41,
+        "text": "翅膀拍打空气的",
+        "emphasis": false
+      },
+      {
+        "start": 7.41,
+        "end": 8.6,
+        "text": "声音特别响",
+        "emphasis": false
+      },
+      {
+        "start": 9.26,
+        "end": 10.22,
+        "text": "在飞过的猫头鹰",
+        "emphasis": false
+      },
+      {
+        "start": 10.22,
+        "end": 11.61,
+        "text": "下方放麦克风",
+        "emphasis": false
+      },
+      {
+        "start": 11.61,
+        "end": 13.01,
+        "text": "音轨却几乎是一条",
+        "emphasis": false
+      },
+      {
+        "start": 13.01,
+        "end": 13.7,
+        "text": "直线",
+        "emphasis": false
+      },
+      {
+        "start": 14.51,
+        "end": 15.84,
+        "text": "它翅膀前缘的羽毛",
+        "emphasis": false
+      },
+      {
+        "start": 15.84,
+        "end": 16.1,
+        "text": "带着",
+        "emphasis": false
+      },
+      {
+        "start": 16.1,
+        "end": 17.21,
+        "text": "细小锯齿",
+        "emphasis": true
+      },
+      {
+        "start": 17.21,
+        "end": 18.96,
+        "text": "能打散粗糙的气流",
+        "emphasis": false
+      },
+      {
+        "start": 19.61,
+        "end": 20.99,
+        "text": "羽毛表面还有一层",
+        "emphasis": false
+      },
+      {
+        "start": 20.99,
+        "end": 22.48,
+        "text": "天鹅绒般的绒毛",
+        "emphasis": false
+      },
+      {
+        "start": 22.48,
+        "end": 23.98,
+        "text": "能吸收多余风声",
+        "emphasis": false
+      },
+      {
+        "start": 24.64,
+        "end": 25.54,
+        "text": "静音飞行",
+        "emphasis": true
+      },
+      {
+        "start": 25.54,
+        "end": 26.94,
+        "text": "让猫头鹰在空中也",
+        "emphasis": false
+      },
+      {
+        "start": 26.94,
+        "end": 28.37,
+        "text": "能听清草丛或雪下",
+        "emphasis": false
+      },
+      {
+        "start": 28.37,
+        "end": 29.14,
+        "text": "的老鼠",
+        "emphasis": false
+      },
+      {
+        "start": 29.93,
+        "end": 31.12,
+        "text": "下次看猫头鹰视频",
+        "emphasis": false
+      },
+      {
+        "start": 31.12,
+        "end": 31.65,
+        "text": "时",
+        "emphasis": false
+      },
+      {
+        "start": 31.65,
+        "end": 32.41,
+        "text": "仔细盯住它",
+        "emphasis": false
+      },
+      {
+        "start": 32.41,
+        "end": 33.55,
+        "text": "翅膀的前缘",
+        "emphasis": true
+      },
+      {
+        "start": 34.22,
+        "end": 35.57,
+        "text": "找找那排锯齿边",
+        "emphasis": false
+      },
+      {
+        "start": 35.57,
+        "end": 36.65,
+        "text": "再把它的声音和",
+        "emphasis": false
+      },
+      {
+        "start": 36.65,
+        "end": 37.87,
+        "text": "鸽子对比一下",
+        "emphasis": false
+      },
+      {
+        "start": 38.67,
+        "end": 40.26,
+        "text": "你看出那排锯齿边",
+        "emphasis": false
+      },
+      {
+        "start": 40.26,
+        "end": 41.66,
+        "text": "或注意到那双安静",
+        "emphasis": false
+      },
+      {
+        "start": 41.66,
+        "end": 42.69,
+        "text": "的翅膀了吗",
+        "emphasis": false
+      }
+    ],
+    "en": [
+      {
+        "start": 0.0,
+        "end": 0.25,
+        "text": "You can",
+        "emphasis": false
+      },
+      {
+        "start": 0.21,
+        "end": 0.7,
+        "text": "BARELY HEAR",
+        "emphasis": true
+      },
+      {
+        "start": 0.7,
+        "end": 1.64,
+        "text": "most owls swoop right",
+        "emphasis": false
+      },
+      {
+        "start": 1.64,
+        "end": 2.4,
+        "text": "past you",
+        "emphasis": false
+      },
+      {
+        "start": 2.71,
+        "end": 3.57,
+        "text": "When pigeons or hawks",
+        "emphasis": false
+      },
+      {
+        "start": 3.57,
+        "end": 4.27,
+        "text": "take off",
+        "emphasis": false
+      },
+      {
+        "start": 4.27,
+        "end": 4.97,
+        "text": "their wings slap the",
+        "emphasis": false
+      },
+      {
+        "start": 4.97,
+        "end": 5.85,
+        "text": "air loudly",
+        "emphasis": false
+      },
+      {
+        "start": 6.03,
+        "end": 6.97,
+        "text": "Put microphones under a",
+        "emphasis": false
+      },
+      {
+        "start": 6.97,
+        "end": 7.81,
+        "text": "flying owl",
+        "emphasis": false
+      },
+      {
+        "start": 7.81,
+        "end": 8.44,
+        "text": "and the sound line",
+        "emphasis": false
+      },
+      {
+        "start": 8.44,
+        "end": 9.74,
+        "text": "stays nearly flat",
+        "emphasis": false
+      },
+      {
+        "start": 10.06,
+        "end": 10.95,
+        "text": "Its front wing feathers",
+        "emphasis": false
+      },
+      {
+        "start": 10.95,
+        "end": 11.47,
+        "text": "have tiny",
+        "emphasis": false
+      },
+      {
+        "start": 11.47,
+        "end": 12.23,
+        "text": "COMB-LIKE TEETH",
+        "emphasis": true
+      },
+      {
+        "start": 12.23,
+        "end": 13.03,
+        "text": "that break up rough",
+        "emphasis": false
+      },
+      {
+        "start": 13.03,
+        "end": 13.58,
+        "text": "air",
+        "emphasis": false
+      },
+      {
+        "start": 13.76,
+        "end": 14.64,
+        "text": "A velvety coat on",
+        "emphasis": false
+      },
+      {
+        "start": 14.64,
+        "end": 15.49,
+        "text": "top of the feathers",
+        "emphasis": false
+      },
+      {
+        "start": 15.49,
+        "end": 17.21,
+        "text": "muffles leftover wind noise",
+        "emphasis": false
+      },
+      {
+        "start": 17.4,
+        "end": 18.02,
+        "text": "SILENT WINGS",
+        "emphasis": true
+      },
+      {
+        "start": 18.02,
+        "end": 18.89,
+        "text": "let owls hear tiny",
+        "emphasis": false
+      },
+      {
+        "start": 18.89,
+        "end": 20.13,
+        "text": "mice moving beneath grass",
+        "emphasis": false
+      },
+      {
+        "start": 20.13,
+        "end": 20.89,
+        "text": "or snow",
+        "emphasis": false
+      },
+      {
+        "start": 21.2,
+        "end": 21.87,
+        "text": "Next time you watch",
+        "emphasis": false
+      },
+      {
+        "start": 21.87,
+        "end": 22.73,
+        "text": "an owl clip",
+        "emphasis": false
+      },
+      {
+        "start": 22.73,
+        "end": 23.53,
+        "text": "look closely at its",
+        "emphasis": false
+      },
+      {
+        "start": 23.53,
+        "end": 24.3,
+        "text": "FRONT WING",
+        "emphasis": true
+      },
+      {
+        "start": 24.47,
+        "end": 25.16,
+        "text": "Look for the jagged",
+        "emphasis": false
+      },
+      {
+        "start": 25.16,
+        "end": 25.74,
+        "text": "fringe",
+        "emphasis": false
+      },
+      {
+        "start": 25.74,
+        "end": 26.61,
+        "text": "then compare its sound",
+        "emphasis": false
+      },
+      {
+        "start": 26.61,
+        "end": 27.44,
+        "text": "to a pigeon",
+        "emphasis": false
+      },
+      {
+        "start": 27.76,
+        "end": 28.26,
+        "text": "Did you spot the",
+        "emphasis": false
+      },
+      {
+        "start": 28.26,
+        "end": 29.37,
+        "text": "jagged edges or notice",
+        "emphasis": false
+      },
+      {
+        "start": 29.37,
+        "end": 30.47,
+        "text": "the quiet wings",
+        "emphasis": false
+      }
+    ]
+  }
+}

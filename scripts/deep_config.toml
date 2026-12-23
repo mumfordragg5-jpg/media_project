@@ -36,7 +36,7 @@ kenburns_fallback = true
 [audio]
 voice_lufs = -16.0
 bgm_gain_db = -21.0      # relative to voice
-sfx_gain_db = -10.0
+sfx_gain_db = -17.0      # -7 dB softer so SFX never masks voice tails
 animal_sound_gain_db = -12.0
 final_lufs = -14.0
 

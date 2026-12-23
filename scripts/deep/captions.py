@@ -12,6 +12,11 @@ from .settings import CFG, FONTS
 from .tts import Word
 
 PUNCT_BREAK = set(",.;:!?，。；：！？、")
+EN_STOPWORDS = {
+    "a", "an", "the", "is", "are", "was", "were", "be", "to", "of", "in", "on",
+    "at", "for", "with", "your", "you", "its", "it", "this", "that", "they",
+    "their", "do", "does", "can", "will", "just", "very", "so", "and", "or", "but",
+}
 
 
 @dataclass
@@ -65,11 +70,54 @@ def _punct_after(words: list[Word], text: str) -> list[bool]:
     return flags
 
 
-def build_chunks(words: list[Word], text: str, phrase: str, lang: str, line_end: float) -> list[Chunk]:
+def _fallback_early_span(words: list[Word], lang: str, max_start: float = 1.35) -> tuple[int, int]:
+    """Pick a punchy 1-2 token emphasis span that starts within 0.0-1.35s."""
+    early = [i for i, w in enumerate(words) if w.start <= max_start]
+    if not early:
+        return 0, min(2, len(words))
+    if lang == "en":
+        content = [i for i in early if _norm(words[i].text) not in EN_STOPWORDS and len(_norm(words[i].text)) >= 3]
+        if content:
+            a = content[0]
+            if a > 4:
+                a = early[min(2, len(early) - 1)]
+            b = a + 1
+            if b < len(words) and b <= early[-1] and len(_norm(words[b].text)) >= 3:
+                b += 1
+            return a, b
+        a = min(1, early[-1])
+        return a, min(a + 2, len(words))
+    best_a = min(1, early[-1]) if len(early) > 1 else 0
+    chars, b = 0, best_a
+    while b < len(words) and chars < 4:
+        chars += len(words[b].text)
+        b += 1
+        if chars >= 2:
+            break
+    return best_a, max(best_a + 1, b)
+
+
+def build_chunks(
+    words: list[Word],
+    text: str,
+    phrase: str,
+    lang: str,
+    line_end: float,
+    force_early_emphasis: bool = False,
+) -> list[Chunk]:
     conf = CFG["captions"]
     if not words:
         return []
     span = _emphasis_span(words, phrase, lang)
+    if force_early_emphasis:
+        # Guarantee a yellow highlight chunk inside chunk #1 or #2 and within 0.0-1.5s.
+        max_pre_units = conf["zh_max_chars"] if lang == "zh" else conf["en_max_words"]
+        if span is not None:
+            pre_units = sum(len(w.text) if lang == "zh" else 1 for w in words[:span[0]])
+            if words[span[0]].start > 1.45 or pre_units > max_pre_units:
+                span = None
+        if span is None:
+            span = _fallback_early_span(words, lang)
     breaks = _punct_after(words, text)
     groups: list[tuple[int, int, bool]] = []
     i = 0
@@ -91,7 +139,7 @@ def build_chunks(words: list[Word], text: str, phrase: str, lang: str, line_end:
                 break
             size += unit
             j += 1
-            if breaks[j - 1]:
+            if breaks[j - 1] and not (force_early_emphasis and span and i == 0 and j < span[0]):
                 break
         groups.append((i, j, False))
         i = j
